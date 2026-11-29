@@ -1,0 +1,1261 @@
+Date,Campaign,Keyword,Device,Impressions,Clicks,Cost,Conversions,Revenue,CTR,CPC,Conversion Rate,CPA,ROAS
+2026-01-01,Search - Brand,brand shoes,Mobile,1360,123,1655.31,14,18217.49,9.04%,13.45780488,11.38%,118.24,11.01
+2026-01-01,Search - Brand,company shoes,Mobile,587,58,522,6,5704.62,9.88%,9,10.34%,87.00,10.93
+2026-01-01,Search - Brand,buy brand shoes,Desktop,1305,104,1554.33,12,17405.85,7.97%,14.94548077,11.54%,129.53,11.20
+2026-01-01,Search - Non Brand,running shoes,Mobile,1756,79,1813.37,3,3488.79,4.50%,22.95405063,3.80%,604.46,1.92
+2026-01-01,Search - Non Brand,best running shoes,Mobile,1089,41,944.6,2,3569.82,3.76%,23.03902439,4.88%,472.30,3.78
+2026-01-01,Search - Non Brand,sports shoes,Mobile,2408,135,2324.27,6,10523.98,5.61%,17.21681481,4.44%,387.38,4.53
+2026-01-01,Search - Generic,shoes online,Tablet,1441,52,633.96,1,1116.92,3.61%,12.19153846,1.92%,633.96,1.76
+2026-01-01,Search - Generic,buy shoes online,Desktop,2651,105,1303.33,5,5664.51,3.96%,12.41266667,4.76%,260.67,4.35
+2026-01-01,Search - Generic,affordable shoes,Desktop,2225,84,1217.61,3,2784.55,3.78%,14.49535714,3.57%,405.87,2.29
+2026-01-01,Display - Retargeting,retargeting shoes,Desktop,4079,97,1092.59,5,8648.43,2.38%,11.26381443,5.15%,218.52,7.92
+2026-01-01,Display - Retargeting,shoe visitors,Mobile,6298,106,1243.19,6,9435.53,1.68%,11.72820755,5.66%,207.20,7.59
+2026-01-01,Performance Max,shoes shopping,Mobile,2591,97,1297.01,6,6160.99,3.74%,13.37123711,6.19%,216.17,4.75
+2026-01-01,Performance Max,sports footwear,Desktop,1864,47,708.8,2,2328.28,2.52%,15.08085106,4.26%,354.40,3.28
+2026-01-01,Performance Max,running footwear,Mobile,3322,165,3093.43,12,11599.68,4.97%,18.74806061,7.27%,257.79,3.75
+2026-01-02,Search - Brand,brand shoes,Mobile,540,72,1004.42,7,6901.08,13.33%,13.95027778,9.72%,143.49,6.87
+2026-01-02,Search - Brand,company shoes,Mobile,1304,161,2006.53,21,27824.86,12.35%,12.46291925,13.04%,95.55,13.87
+2026-01-02,Search - Brand,buy brand shoes,Mobile,1142,143,1705.84,18,24199.49,12.52%,11.92895105,12.59%,94.77,14.19
+2026-01-02,Search - Non Brand,running shoes,Mobile,1938,75,1553.35,3,5118.56,3.87%,20.71133333,4.00%,517.78,3.30
+2026-01-02,Search - Non Brand,best running shoes,Mobile,1920,101,2706.63,5,6346.72,5.26%,26.79831683,4.95%,541.33,2.34
+2026-01-02,Search - Non Brand,sports shoes,Desktop,1959,133,3030.44,9,15231.79,6.79%,22.78526316,6.77%,336.72,5.03
+2026-01-02,Search - Generic,shoes online,Desktop,2797,123,2762.28,6,6407.48,4.40%,22.45756098,4.88%,460.38,2.32
+2026-01-02,Search - Generic,buy shoes online,Desktop,2554,88,1184.92,3,5148.44,3.45%,13.465,3.41%,394.97,4.34
+2026-01-02,Search - Generic,affordable shoes,Mobile,2506,94,2050.72,4,3625.03,3.75%,21.81617021,4.26%,512.68,1.77
+2026-01-02,Display - Retargeting,retargeting shoes,Mobile,3148,51,502.2,2,2239.43,1.62%,9.847058824,3.92%,251.10,4.46
+2026-01-02,Display - Retargeting,shoe visitors,Mobile,6243,105,1041.72,5,8873.02,1.68%,9.921142857,4.76%,208.34,8.52
+2026-01-02,Performance Max,shoes shopping,Tablet,4984,150,3295.93,8,14231.63,3.01%,21.97286667,5.33%,411.99,4.32
+2026-01-02,Performance Max,sports footwear,Mobile,2654,92,1922.73,4,4121.62,3.47%,20.89923913,4.35%,480.68,2.14
+2026-01-02,Performance Max,running footwear,Mobile,3495,155,2652.42,6,7396.13,4.43%,17.1123871,3.87%,442.07,2.79
+2026-01-03,Search - Brand,brand shoes,Mobile,793,80,994.09,9,12439.77,10.09%,12.426125,11.25%,110.45,12.51
+2026-01-03,Search - Brand,company shoes,Mobile,1108,98,1132.62,11,18397.75,8.84%,11.55734694,11.22%,102.97,16.24
+2026-01-03,Search - Brand,buy brand shoes,Mobile,902,110,1503.32,11,10852.15,12.20%,13.66654545,10.00%,136.67,7.22
+2026-01-03,Search - Non Brand,running shoes,Tablet,1450,98,1645.2,5,5010.63,6.76%,16.7877551,5.10%,329.04,3.05
+2026-01-03,Search - Non Brand,best running shoes,Tablet,2221,97,2287.24,7,9797.77,4.37%,23.57979381,7.22%,326.75,4.28
+2026-01-03,Search - Non Brand,sports shoes,Mobile,901,62,1708.13,4,6777.49,6.88%,27.55048387,6.45%,427.03,3.97
+2026-01-03,Search - Generic,shoes online,Mobile,2456,87,1801.9,4,6793.51,3.54%,20.71149425,4.60%,450.48,3.77
+2026-01-03,Search - Generic,buy shoes online,Desktop,3143,158,3669.96,7,10514.63,5.03%,23.22759494,4.43%,524.28,2.87
+2026-01-03,Search - Generic,affordable shoes,Mobile,2335,65,1297.53,1,1044.73,2.78%,19.962,1.54%,"1,297.53",0.81
+2026-01-03,Display - Retargeting,retargeting shoes,Mobile,5369,83,992.78,3,2748.8,1.55%,11.96120482,3.61%,330.93,2.77
+2026-01-03,Display - Retargeting,shoe visitors,Mobile,3315,68,649.23,4,5967.41,2.05%,9.5475,5.88%,162.31,9.19
+2026-01-03,Performance Max,shoes shopping,Mobile,2259,96,1693.06,5,7154.42,4.25%,17.63604167,5.21%,338.61,4.23
+2026-01-03,Performance Max,sports footwear,Tablet,2362,132,2319.72,10,13523.73,5.59%,17.57363636,7.58%,231.97,5.83
+2026-01-03,Performance Max,running footwear,Mobile,2759,152,1939.86,9,12733.23,5.51%,12.76223684,5.92%,215.54,6.56
+2026-01-04,Search - Brand,brand shoes,Desktop,516,72,812.85,6,10170.87,13.95%,11.28958333,8.33%,135.48,12.51
+2026-01-04,Search - Brand,company shoes,Desktop,1560,211,2320.43,29,51250.48,13.53%,10.99729858,13.74%,80.01,22.09
+2026-01-04,Search - Brand,buy brand shoes,Desktop,690,67,625.54,6,8020.51,9.71%,9.33641791,8.96%,104.26,12.82
+2026-01-04,Search - Non Brand,running shoes,Mobile,1465,86,1927.33,4,5814.03,5.87%,22.41081395,4.65%,481.83,3.02
+2026-01-04,Search - Non Brand,best running shoes,Tablet,1861,81,1525.94,4,6655.21,4.35%,18.83876543,4.94%,381.49,4.36
+2026-01-04,Search - Non Brand,sports shoes,Mobile,1145,54,1016.1,3,4887.31,4.72%,18.81666667,5.56%,338.70,4.81
+2026-01-04,Search - Generic,shoes online,Desktop,1724,47,566.92,2,2149.69,2.73%,12.06212766,4.26%,283.46,3.79
+2026-01-04,Search - Generic,buy shoes online,Mobile,1599,42,950.86,1,1420.98,2.63%,22.63952381,2.38%,950.86,1.49
+2026-01-04,Search - Generic,affordable shoes,Mobile,3182,82,1442.15,3,3473.66,2.58%,17.58719512,3.66%,480.72,2.41
+2026-01-04,Display - Retargeting,retargeting shoes,Mobile,5913,72,379.57,3,4150.12,1.22%,5.271805556,4.17%,126.52,10.93
+2026-01-04,Display - Retargeting,shoe visitors,Mobile,4811,101,657.59,5,4884.06,2.10%,6.510792079,4.95%,131.52,7.43
+2026-01-04,Performance Max,shoes shopping,Mobile,4731,186,3421.31,8,8155.77,3.93%,18.39413978,4.30%,427.66,2.38
+2026-01-04,Performance Max,sports footwear,Tablet,2929,106,2071.48,5,6475.37,3.62%,19.54226415,4.72%,414.30,3.13
+2026-01-04,Performance Max,running footwear,Mobile,2540,79,866.67,4,6078.6,3.11%,10.97050633,5.06%,216.67,7.01
+2026-01-05,Search - Brand,brand shoes,Mobile,1133,101,984.92,11,16974.5,8.91%,9.751683168,10.89%,89.54,17.23
+2026-01-05,Search - Brand,company shoes,Desktop,1396,191,2514.57,21,30461.52,13.68%,13.16528796,10.99%,119.74,12.11
+2026-01-05,Search - Brand,buy brand shoes,Mobile,1599,182,1658.12,15,18115.38,11.38%,9.110549451,8.24%,110.54,10.93
+2026-01-05,Search - Non Brand,running shoes,Mobile,1970,71,1854.59,4,5307.03,3.60%,26.12098592,5.63%,463.65,2.86
+2026-01-05,Search - Non Brand,best running shoes,Mobile,1331,84,1638.16,5,7423.98,6.31%,19.50190476,5.95%,327.63,4.53
+2026-01-05,Search - Non Brand,sports shoes,Mobile,2023,74,1470.38,4,5411.29,3.66%,19.87,5.41%,367.60,3.68
+2026-01-05,Search - Generic,shoes online,Desktop,2548,115,2229.87,6,10498.96,4.51%,19.39017391,5.22%,371.65,4.71
+2026-01-05,Search - Generic,buy shoes online,Desktop,1359,72,1361.21,2,2957.92,5.30%,18.90569444,2.78%,680.61,2.17
+2026-01-05,Search - Generic,affordable shoes,Mobile,1890,93,1814.55,4,5945.35,4.92%,19.51129032,4.30%,453.64,3.28
+2026-01-05,Display - Retargeting,retargeting shoes,Mobile,2784,25,142.64,0,0,0.90%,5.7056,0.00%,0.00,0.00
+2026-01-05,Display - Retargeting,shoe visitors,Desktop,5396,103,792.87,6,7239.37,1.91%,7.69776699,5.83%,132.15,9.13
+2026-01-05,Performance Max,shoes shopping,Mobile,2625,129,2263.6,10,15615.64,4.91%,17.54728682,7.75%,226.36,6.90
+2026-01-05,Performance Max,sports footwear,Desktop,4608,203,3061.58,13,18438.32,4.41%,15.08167488,6.40%,235.51,6.02
+2026-01-05,Performance Max,running footwear,Desktop,3371,128,2472.57,7,12163.77,3.80%,19.31695313,5.47%,353.22,4.92
+2026-01-06,Search - Brand,brand shoes,Desktop,778,97,846.02,13,17611.45,12.47%,8.72185567,13.40%,65.08,20.82
+2026-01-06,Search - Brand,company shoes,Desktop,896,119,1276.2,9,15433.59,13.28%,10.72436975,7.56%,141.80,12.09
+2026-01-06,Search - Brand,buy brand shoes,Mobile,954,131,1668.6,14,18812.12,13.73%,12.73740458,10.69%,119.19,11.27
+2026-01-06,Search - Non Brand,running shoes,Mobile,1992,90,1734.54,6,9462.82,4.52%,19.27266667,6.67%,289.09,5.46
+2026-01-06,Search - Non Brand,best running shoes,Desktop,1468,57,1544.82,4,7185.35,3.88%,27.10210526,7.02%,386.21,4.65
+2026-01-06,Search - Non Brand,sports shoes,Mobile,2086,137,2679.98,6,6172.16,6.57%,19.56189781,4.38%,446.66,2.30
+2026-01-06,Search - Generic,shoes online,Desktop,1691,86,1897.31,3,3300.96,5.09%,22.06174419,3.49%,632.44,1.74
+2026-01-06,Search - Generic,buy shoes online,Mobile,1994,92,1193.81,2,3575.95,4.61%,12.97619565,2.17%,596.91,3.00
+2026-01-06,Search - Generic,affordable shoes,Mobile,3056,157,2329.91,8,11461.6,5.14%,14.84019108,5.10%,291.24,4.92
+2026-01-06,Display - Retargeting,retargeting shoes,Mobile,5823,54,563.76,2,2563.6,0.93%,10.44,3.70%,281.88,4.55
+2026-01-06,Display - Retargeting,shoe visitors,Desktop,2538,39,264.26,1,1414.33,1.54%,6.775897436,2.56%,264.26,5.35
+2026-01-06,Performance Max,shoes shopping,Desktop,2255,65,1156.38,5,7125.16,2.88%,17.79046154,7.69%,231.28,6.16
+2026-01-06,Performance Max,sports footwear,Tablet,3014,125,1374.34,8,10341.62,4.15%,10.99472,6.40%,171.79,7.52
+2026-01-06,Performance Max,running footwear,Desktop,2484,146,1535.62,12,16499.17,5.88%,10.51794521,8.22%,127.97,10.74
+2026-01-07,Search - Brand,brand shoes,Tablet,546,64,823.7,6,8788.81,11.72%,12.8703125,9.38%,137.28,10.67
+2026-01-07,Search - Brand,company shoes,Mobile,1155,143,2060.17,19,18089.47,12.38%,14.40678322,13.29%,108.43,8.78
+2026-01-07,Search - Brand,buy brand shoes,Mobile,1167,116,1065.78,13,16242.74,9.94%,9.187758621,11.21%,81.98,15.24
+2026-01-07,Search - Non Brand,running shoes,Mobile,1439,54,1494.03,4,6113.38,3.75%,27.66722222,7.41%,373.51,4.09
+2026-01-07,Search - Non Brand,best running shoes,Mobile,1828,90,2055.25,4,4079.47,4.92%,22.83611111,4.44%,513.81,1.98
+2026-01-07,Search - Non Brand,sports shoes,Mobile,1289,87,2125.79,5,6382.09,6.75%,24.43436782,5.75%,425.16,3.00
+2026-01-07,Search - Generic,shoes online,Tablet,2465,102,1425.76,3,4799.53,4.14%,13.97803922,2.94%,475.25,3.37
+2026-01-07,Search - Generic,buy shoes online,Mobile,2462,72,1377.33,2,3545.85,2.92%,19.12958333,2.78%,688.67,2.57
+2026-01-07,Search - Generic,affordable shoes,Desktop,2684,72,895.81,2,1824.61,2.68%,12.44180556,2.78%,447.91,2.04
+2026-01-07,Display - Retargeting,retargeting shoes,Mobile,2975,64,767.87,4,5599.55,2.15%,11.99796875,6.25%,191.97,7.29
+2026-01-07,Display - Retargeting,shoe visitors,Desktop,5224,109,833.3,4,4338.16,2.09%,7.644954128,3.67%,208.33,5.21
+2026-01-07,Performance Max,shoes shopping,Mobile,2484,114,1452.78,8,11650.52,4.59%,12.74368421,7.02%,181.60,8.02
+2026-01-07,Performance Max,sports footwear,Mobile,4943,127,2029.2,8,13185.87,2.57%,15.97795276,6.30%,253.65,6.50
+2026-01-07,Performance Max,running footwear,Mobile,3784,167,2794.12,14,17683.88,4.41%,16.73125749,8.38%,199.58,6.33
+2026-01-08,Search - Brand,brand shoes,Mobile,1418,177,2184.56,21,22925.02,12.48%,12.34214689,11.86%,104.03,10.49
+2026-01-08,Search - Brand,company shoes,Mobile,1263,175,2144.91,20,27986.68,13.86%,12.25662857,11.43%,107.25,13.05
+2026-01-08,Search - Brand,buy brand shoes,Mobile,748,82,1105.82,8,11679.02,10.96%,13.48560976,9.76%,138.23,10.56
+2026-01-08,Search - Non Brand,running shoes,Desktop,1032,64,1342.18,4,6368.1,6.20%,20.9715625,6.25%,335.55,4.74
+2026-01-08,Search - Non Brand,best running shoes,Mobile,968,67,1434.07,3,4410.18,6.92%,21.40402985,4.48%,478.02,3.08
+2026-01-08,Search - Non Brand,sports shoes,Mobile,1010,39,649.92,1,1024.94,3.86%,16.66461538,2.56%,649.92,1.58
+2026-01-08,Search - Generic,shoes online,Desktop,1559,71,1202.74,3,4091.14,4.55%,16.94,4.23%,400.91,3.40
+2026-01-08,Search - Generic,buy shoes online,Tablet,1260,38,474.64,1,1150.73,3.02%,12.49052632,2.63%,474.64,2.42
+2026-01-08,Search - Generic,affordable shoes,Mobile,2628,108,1988.61,3,5114.39,4.11%,18.41305556,2.78%,662.87,2.57
+2026-01-08,Display - Retargeting,retargeting shoes,Mobile,4253,83,437.84,5,7325.55,1.95%,5.275180723,6.02%,87.57,16.73
+2026-01-08,Display - Retargeting,shoe visitors,Mobile,4897,52,397.33,1,1681.47,1.06%,7.640961538,1.92%,397.33,4.23
+2026-01-08,Performance Max,shoes shopping,Mobile,3690,116,1451.41,6,8016.42,3.14%,12.51215517,5.17%,241.90,5.52
+2026-01-08,Performance Max,sports footwear,Desktop,3925,161,3054.11,6,6763.16,4.10%,18.96962733,3.73%,509.02,2.21
+2026-01-08,Performance Max,running footwear,Desktop,3446,187,3552.14,7,11763.45,5.43%,18.99540107,3.74%,507.45,3.31
+2026-01-09,Search - Brand,brand shoes,Mobile,1538,132,1737.36,12,16890.82,8.58%,13.16181818,9.09%,144.78,9.72
+2026-01-09,Search - Brand,company shoes,Desktop,585,58,512.62,7,10039.63,9.91%,8.838275862,12.07%,73.23,19.58
+2026-01-09,Search - Brand,buy brand shoes,Desktop,566,67,760.92,7,10941.98,11.84%,11.35701493,10.45%,108.70,14.38
+2026-01-09,Search - Non Brand,running shoes,Mobile,2292,125,2490.51,7,11967.78,5.45%,19.92408,5.60%,355.79,4.81
+2026-01-09,Search - Non Brand,best running shoes,Desktop,2366,112,3116.37,7,7794.53,4.73%,27.82473214,6.25%,445.20,2.50
+2026-01-09,Search - Non Brand,sports shoes,Mobile,2426,126,3283.64,6,9751.67,5.19%,26.06063492,4.76%,547.27,2.97
+2026-01-09,Search - Generic,shoes online,Mobile,2360,64,1170.82,2,3568.28,2.71%,18.2940625,3.13%,585.41,3.05
+2026-01-09,Search - Generic,buy shoes online,Mobile,2545,107,2461.94,2,3555.12,4.20%,23.00878505,1.87%,"1,230.97",1.44
+2026-01-09,Search - Generic,affordable shoes,Mobile,2146,106,2185.88,4,5315.83,4.94%,20.62150943,3.77%,546.47,2.43
+2026-01-09,Display - Retargeting,retargeting shoes,Desktop,4168,46,334.22,2,2713.7,1.10%,7.265652174,4.35%,167.11,8.12
+2026-01-09,Display - Retargeting,shoe visitors,Mobile,3058,61,632.84,2,2710.99,1.99%,10.37442623,3.28%,316.42,4.28
+2026-01-09,Performance Max,shoes shopping,Tablet,4692,204,2166.86,11,11230.71,4.35%,10.62186275,5.39%,196.99,5.18
+2026-01-09,Performance Max,sports footwear,Mobile,4019,128,2331.5,5,5124.71,3.18%,18.21484375,3.91%,466.30,2.20
+2026-01-09,Performance Max,running footwear,Mobile,4624,211,3304.03,12,14567.78,4.56%,15.65890995,5.69%,275.34,4.41
+2026-01-10,Search - Brand,brand shoes,Tablet,817,101,1096.82,13,23293.87,12.36%,10.85960396,12.87%,84.37,21.24
+2026-01-10,Search - Brand,company shoes,Mobile,1012,125,1502.66,16,16412.72,12.35%,12.02128,12.80%,93.92,10.92
+2026-01-10,Search - Brand,buy brand shoes,Desktop,769,98,1350.04,8,8896.98,12.74%,13.77591837,8.16%,168.76,6.59
+2026-01-10,Search - Non Brand,running shoes,Desktop,1473,70,1848.25,4,6539.76,4.75%,26.40357143,5.71%,462.06,3.54
+2026-01-10,Search - Non Brand,best running shoes,Mobile,2449,162,3744.36,10,12948.7,6.61%,23.11333333,6.17%,374.44,3.46
+2026-01-10,Search - Non Brand,sports shoes,Mobile,1044,69,1379.35,4,6863.3,6.61%,19.99057971,5.80%,344.84,4.98
+2026-01-10,Search - Generic,shoes online,Desktop,3170,120,1919.25,5,7621.73,3.79%,15.99375,4.17%,383.85,3.97
+2026-01-10,Search - Generic,buy shoes online,Mobile,2846,124,2281.79,6,9658.42,4.36%,18.40153226,4.84%,380.30,4.23
+2026-01-10,Search - Generic,affordable shoes,Mobile,2320,107,2283.69,3,3252.27,4.61%,21.3428972,2.80%,761.23,1.42
+2026-01-10,Display - Retargeting,retargeting shoes,Desktop,3016,69,510.23,4,3998.27,2.29%,7.394637681,5.80%,127.56,7.84
+2026-01-10,Display - Retargeting,shoe visitors,Desktop,4763,87,740.89,4,5350.89,1.83%,8.515977011,4.60%,185.22,7.22
+2026-01-10,Performance Max,shoes shopping,Mobile,1929,49,841.88,3,4633.68,2.54%,17.18122449,6.12%,280.63,5.50
+2026-01-10,Performance Max,sports footwear,Mobile,3483,109,2278.25,7,8825.36,3.13%,20.90137615,6.42%,325.46,3.87
+2026-01-10,Performance Max,running footwear,Mobile,4149,193,4041.85,9,8916.44,4.65%,20.94222798,4.66%,449.09,2.21
+2026-01-11,Search - Brand,brand shoes,Mobile,1327,153,1333.47,20,32221.52,11.53%,8.715490196,13.07%,66.67,24.16
+2026-01-11,Search - Brand,company shoes,Mobile,626,55,661.87,6,7690.31,8.79%,12.034,10.91%,110.31,11.62
+2026-01-11,Search - Brand,buy brand shoes,Desktop,1278,136,1195.8,18,29790.15,10.64%,8.792647059,13.24%,66.43,24.91
+2026-01-11,Search - Non Brand,running shoes,Mobile,1724,80,1523.9,4,5788.42,4.64%,19.04875,5.00%,380.98,3.80
+2026-01-11,Search - Non Brand,best running shoes,Mobile,2232,104,2645.46,4,4800.6,4.66%,25.43711538,3.85%,661.37,1.81
+2026-01-11,Search - Non Brand,sports shoes,Mobile,1436,93,2510.86,5,6663.77,6.48%,26.99849462,5.38%,502.17,2.65
+2026-01-11,Search - Generic,shoes online,Desktop,1839,58,1010.9,1,1058.75,3.15%,17.42931034,1.72%,"1,010.90",1.05
+2026-01-11,Search - Generic,buy shoes online,Mobile,1909,49,771.15,2,2299.66,2.57%,15.7377551,4.08%,385.58,2.98
+2026-01-11,Search - Generic,affordable shoes,Mobile,3105,139,1964.96,7,7236.58,4.48%,14.13640288,5.04%,280.71,3.68
+2026-01-11,Display - Retargeting,retargeting shoes,Mobile,5023,85,534.76,3,3536.83,1.69%,6.291294118,3.53%,178.25,6.61
+2026-01-11,Display - Retargeting,shoe visitors,Mobile,4982,57,643.32,2,2143.24,1.14%,11.28631579,3.51%,321.66,3.33
+2026-01-11,Performance Max,shoes shopping,Mobile,2085,113,1926.59,6,9255.92,5.42%,17.04946903,5.31%,321.10,4.80
+2026-01-11,Performance Max,sports footwear,Mobile,4349,175,2591.6,11,11436.88,4.02%,14.80914286,6.29%,235.60,4.41
+2026-01-11,Performance Max,running footwear,Mobile,4772,131,2494.1,7,11953.81,2.75%,19.0389313,5.34%,356.30,4.79
+2026-01-12,Search - Brand,brand shoes,Mobile,586,81,1124.16,10,12671.86,13.82%,13.87851852,12.35%,112.42,11.27
+2026-01-12,Search - Brand,company shoes,Mobile,942,103,1253.03,10,14124.99,10.93%,12.16533981,9.71%,125.30,11.27
+2026-01-12,Search - Brand,buy brand shoes,Desktop,1506,185,2522.88,25,36071.94,12.28%,13.63718919,13.51%,100.92,14.30
+2026-01-12,Search - Non Brand,running shoes,Desktop,1351,91,1531.9,5,5957.96,6.74%,16.83406593,5.49%,306.38,3.89
+2026-01-12,Search - Non Brand,best running shoes,Mobile,1229,46,814.32,2,2126.58,3.74%,17.7026087,4.35%,407.16,2.61
+2026-01-12,Search - Non Brand,sports shoes,Mobile,1599,95,2549.62,6,7213.68,5.94%,26.83810526,6.32%,424.94,2.83
+2026-01-12,Search - Generic,shoes online,Desktop,1906,81,1232.56,3,3805.41,4.25%,15.21679012,3.70%,410.85,3.09
+2026-01-12,Search - Generic,buy shoes online,Mobile,2449,124,1814.63,6,9610.7,5.06%,14.6341129,4.84%,302.44,5.30
+2026-01-12,Search - Generic,affordable shoes,Mobile,2381,94,2137.05,4,5130.77,3.95%,22.73457447,4.26%,534.26,2.40
+2026-01-12,Display - Retargeting,retargeting shoes,Mobile,5073,104,1028.76,5,5481.1,2.05%,9.891923077,4.81%,205.75,5.33
+2026-01-12,Display - Retargeting,shoe visitors,Desktop,5041,124,1076.3,5,5725.38,2.46%,8.67983871,4.03%,215.26,5.32
+2026-01-12,Performance Max,shoes shopping,Mobile,3975,115,1945.59,6,8392.56,2.89%,16.91817391,5.22%,324.27,4.31
+2026-01-12,Performance Max,sports footwear,Desktop,3201,160,1804.63,7,7961.21,5.00%,11.2789375,4.38%,257.80,4.41
+2026-01-12,Performance Max,running footwear,Mobile,2530,116,1995.92,8,8462.67,4.58%,17.2062069,6.90%,249.49,4.24
+2026-01-13,Search - Brand,brand shoes,Desktop,1421,148,1982.66,15,18277.26,10.42%,13.39635135,10.14%,132.18,9.22
+2026-01-13,Search - Brand,company shoes,Tablet,1318,112,1500.45,9,14880.34,8.50%,13.396875,8.04%,166.72,9.92
+2026-01-13,Search - Brand,buy brand shoes,Mobile,1175,144,1451.5,16,21255.13,12.26%,10.07986111,11.11%,90.72,14.64
+2026-01-13,Search - Non Brand,running shoes,Desktop,1657,65,1383.77,3,4157.58,3.92%,21.28876923,4.62%,461.26,3.00
+2026-01-13,Search - Non Brand,best running shoes,Mobile,2167,79,1694.77,5,6004.1,3.65%,21.45278481,6.33%,338.95,3.54
+2026-01-13,Search - Non Brand,sports shoes,Desktop,2424,114,2230.98,6,9206.6,4.70%,19.57,5.26%,371.83,4.13
+2026-01-13,Search - Generic,shoes online,Mobile,1224,39,851.34,1,1525.23,3.19%,21.82923077,2.56%,851.34,1.79
+2026-01-13,Search - Generic,buy shoes online,Mobile,2065,58,914.96,2,3531.78,2.81%,15.77517241,3.45%,457.48,3.86
+2026-01-13,Search - Generic,affordable shoes,Desktop,2792,107,1521.71,4,6742.61,3.83%,14.22158879,3.74%,380.43,4.43
+2026-01-13,Display - Retargeting,retargeting shoes,Desktop,5208,108,1087.42,6,10695.11,2.07%,10.0687037,5.56%,181.24,9.84
+2026-01-13,Display - Retargeting,shoe visitors,Desktop,3791,44,524.2,2,1870.97,1.16%,11.91363636,4.55%,262.10,3.57
+2026-01-13,Performance Max,shoes shopping,Desktop,2510,150,2500.45,9,10634.12,5.98%,16.66966667,6.00%,277.83,4.25
+2026-01-13,Performance Max,sports footwear,Mobile,1936,61,694.39,3,4847.42,3.15%,11.38344262,4.92%,231.46,6.98
+2026-01-13,Performance Max,running footwear,Desktop,4219,230,3180.72,18,16799.52,5.45%,13.82921739,7.83%,176.71,5.28
+2026-01-14,Search - Brand,brand shoes,Mobile,1494,169,1921.1,22,30299.25,11.31%,11.36745562,13.02%,87.32,15.77
+2026-01-14,Search - Brand,company shoes,Mobile,1482,124,1265.67,13,20951.46,8.37%,10.20701613,10.48%,97.36,16.55
+2026-01-14,Search - Brand,buy brand shoes,Mobile,1221,135,1483.34,17,21687.84,11.06%,10.9877037,12.59%,87.26,14.62
+2026-01-14,Search - Non Brand,running shoes,Mobile,1445,51,1344.93,3,5235.48,3.53%,26.37117647,5.88%,448.31,3.89
+2026-01-14,Search - Non Brand,best running shoes,Desktop,1962,69,1082.26,3,2801.51,3.52%,15.68492754,4.35%,360.75,2.59
+2026-01-14,Search - Non Brand,sports shoes,Mobile,1171,76,2112.27,5,6379.95,6.49%,27.79302632,6.58%,422.45,3.02
+2026-01-14,Search - Generic,shoes online,Mobile,1588,74,890.97,2,2334.61,4.66%,12.04013514,2.70%,445.49,2.62
+2026-01-14,Search - Generic,buy shoes online,Desktop,1345,43,537.72,1,1788.95,3.20%,12.50511628,2.33%,537.72,3.33
+2026-01-14,Search - Generic,affordable shoes,Mobile,2016,74,998.5,3,4854.57,3.67%,13.49324324,4.05%,332.83,4.86
+2026-01-14,Display - Retargeting,retargeting shoes,Mobile,5951,89,992.69,6,7923.97,1.50%,11.15382022,6.74%,165.45,7.98
+2026-01-14,Display - Retargeting,shoe visitors,Desktop,5724,118,643.68,5,8270.22,2.06%,5.454915254,4.24%,128.74,12.85
+2026-01-14,Performance Max,shoes shopping,Mobile,3189,105,1272.43,5,5338.97,3.29%,12.11838095,4.76%,254.49,4.20
+2026-01-14,Performance Max,sports footwear,Desktop,3596,169,2128.71,11,15813.01,4.70%,12.59591716,6.51%,193.52,7.43
+2026-01-14,Performance Max,running footwear,Mobile,3714,144,2750.24,10,10385.06,3.88%,19.09888889,6.94%,275.02,3.78
+2026-01-15,Search - Brand,brand shoes,Desktop,1280,119,1399.3,13,18487.01,9.30%,11.75882353,10.92%,107.64,13.21
+2026-01-15,Search - Brand,company shoes,Mobile,1451,139,1238.02,18,31681.55,9.58%,8.906618705,12.95%,68.78,25.59
+2026-01-15,Search - Brand,buy brand shoes,Desktop,1020,101,1466.63,12,13839.02,9.90%,14.52108911,11.88%,122.22,9.44
+2026-01-15,Search - Non Brand,running shoes,Mobile,937,41,1000.58,2,1945.88,4.38%,24.40439024,4.88%,500.29,1.94
+2026-01-15,Search - Non Brand,best running shoes,Mobile,1872,124,3458.26,5,8473.08,6.62%,27.88919355,4.03%,691.65,2.45
+2026-01-15,Search - Non Brand,sports shoes,Mobile,1014,64,1249.38,4,5636.64,6.31%,19.5215625,6.25%,312.35,4.51
+2026-01-15,Search - Generic,shoes online,Mobile,2485,100,2241.79,3,3124.82,4.02%,22.4179,3.00%,747.26,1.39
+2026-01-15,Search - Generic,buy shoes online,Mobile,1980,99,2016.6,4,5827,5.00%,20.36969697,4.04%,504.15,2.89
+2026-01-15,Search - Generic,affordable shoes,Desktop,1206,62,1459.22,2,3382.33,5.14%,23.53580645,3.23%,729.61,2.32
+2026-01-15,Display - Retargeting,retargeting shoes,Mobile,5219,71,724.52,2,3272.34,1.36%,10.20450704,2.82%,362.26,4.52
+2026-01-15,Display - Retargeting,shoe visitors,Desktop,4512,55,349.36,2,2387.58,1.22%,6.352,3.64%,174.68,6.83
+2026-01-15,Performance Max,shoes shopping,Mobile,2159,73,1285.39,4,6407.44,3.38%,17.60808219,5.48%,321.35,4.98
+2026-01-15,Performance Max,sports footwear,Mobile,4261,109,1655.37,8,10023.49,2.56%,15.18688073,7.34%,206.92,6.06
+2026-01-15,Performance Max,running footwear,Mobile,3884,111,2358.39,8,7688.43,2.86%,21.24675676,7.21%,294.80,3.26
+2026-01-16,Search - Brand,brand shoes,Mobile,1540,194,2514.24,21,19994.7,12.60%,12.96,10.82%,119.73,7.95
+2026-01-16,Search - Brand,company shoes,Mobile,709,93,1377.74,12,18896.24,13.12%,14.8144086,12.90%,114.81,13.72
+2026-01-16,Search - Brand,buy brand shoes,Mobile,880,90,761.34,11,13581.15,10.23%,8.459333333,12.22%,69.21,17.84
+2026-01-16,Search - Non Brand,running shoes,Desktop,1358,80,1663.74,4,7189.65,5.89%,20.79675,5.00%,415.94,4.32
+2026-01-16,Search - Non Brand,best running shoes,Mobile,1296,84,1835.51,6,7011.22,6.48%,21.85130952,7.14%,305.92,3.82
+2026-01-16,Search - Non Brand,sports shoes,Desktop,1873,80,1336.59,6,10601.48,4.27%,16.707375,7.50%,222.77,7.93
+2026-01-16,Search - Generic,shoes online,Mobile,2188,116,1976.26,5,6289.17,5.30%,17.03672414,4.31%,395.25,3.18
+2026-01-16,Search - Generic,buy shoes online,Mobile,2610,89,1410.55,4,6285.01,3.41%,15.8488764,4.49%,352.64,4.46
+2026-01-16,Search - Generic,affordable shoes,Mobile,2208,98,1609.39,4,5303.56,4.44%,16.42234694,4.08%,402.35,3.30
+2026-01-16,Display - Retargeting,retargeting shoes,Tablet,4977,57,321.37,2,2616.65,1.15%,5.638070175,3.51%,160.69,8.14
+2026-01-16,Display - Retargeting,shoe visitors,Mobile,4746,88,520.85,3,5186.29,1.85%,5.91875,3.41%,173.62,9.96
+2026-01-16,Performance Max,shoes shopping,Desktop,2326,97,1106.55,4,6068.04,4.17%,11.40773196,4.12%,276.64,5.48
+2026-01-16,Performance Max,sports footwear,Mobile,3501,115,1371.94,8,9546.66,3.28%,11.92991304,6.96%,171.49,6.96
+2026-01-16,Performance Max,running footwear,Mobile,2383,85,1314.32,3,2895.61,3.57%,15.46258824,3.53%,438.11,2.20
+2026-01-17,Search - Brand,brand shoes,Mobile,1106,136,1713.45,17,29875.52,12.30%,12.59889706,12.50%,100.79,17.44
+2026-01-17,Search - Brand,company shoes,Desktop,1278,139,1214.1,13,23243.95,10.88%,8.734532374,9.35%,93.39,19.15
+2026-01-17,Search - Brand,buy brand shoes,Mobile,1091,118,1117.75,11,17580.47,10.82%,9.472457627,9.32%,101.61,15.73
+2026-01-17,Search - Non Brand,running shoes,Tablet,901,48,1270.7,2,3284.13,5.33%,26.47291667,4.17%,635.35,2.58
+2026-01-17,Search - Non Brand,best running shoes,Mobile,2026,80,1790.24,5,8102.64,3.95%,22.378,6.25%,358.05,4.53
+2026-01-17,Search - Non Brand,sports shoes,Mobile,1786,104,2846.5,5,8533,5.82%,27.37019231,4.81%,569.30,3.00
+2026-01-17,Search - Generic,shoes online,Mobile,2296,60,1109.73,2,3367.74,2.61%,18.4955,3.33%,554.87,3.03
+2026-01-17,Search - Generic,buy shoes online,Desktop,2541,123,2379.69,4,5978.95,4.84%,19.34707317,3.25%,594.92,2.51
+2026-01-17,Search - Generic,affordable shoes,Mobile,2613,129,2248.19,5,6868.81,4.94%,17.42782946,3.88%,449.64,3.06
+2026-01-17,Display - Retargeting,retargeting shoes,Desktop,3470,70,640.71,4,5325.4,2.02%,9.153,5.71%,160.18,8.31
+2026-01-17,Display - Retargeting,shoe visitors,Desktop,5718,140,1030.16,5,8053.64,2.45%,7.358285714,3.57%,206.03,7.82
+2026-01-17,Performance Max,shoes shopping,Desktop,2106,64,656.02,4,4796.33,3.04%,10.2503125,6.25%,164.01,7.31
+2026-01-17,Performance Max,sports footwear,Mobile,2882,137,1698.05,10,9649.79,4.75%,12.39452555,7.30%,169.81,5.68
+2026-01-17,Performance Max,running footwear,Mobile,2152,117,1414.57,10,12743.17,5.44%,12.09034188,8.55%,141.46,9.01
+2026-01-18,Search - Brand,brand shoes,Desktop,1304,131,1388.24,18,16849.77,10.05%,10.59725191,13.74%,77.12,12.14
+2026-01-18,Search - Brand,company shoes,Desktop,1107,127,1042.13,13,18792.41,11.47%,8.205748031,10.24%,80.16,18.03
+2026-01-18,Search - Brand,buy brand shoes,Mobile,1431,150,1490.67,17,29259.16,10.48%,9.9378,11.33%,87.69,19.63
+2026-01-18,Search - Non Brand,running shoes,Mobile,2160,110,2845.48,5,7992,5.09%,25.868,4.55%,569.10,2.81
+2026-01-18,Search - Non Brand,best running shoes,Mobile,1377,56,1012.93,4,4251.52,4.07%,18.08803571,7.14%,253.23,4.20
+2026-01-18,Search - Non Brand,sports shoes,Desktop,1904,95,1545.28,5,7168.13,4.99%,16.26610526,5.26%,309.06,4.64
+2026-01-18,Search - Generic,shoes online,Mobile,2307,98,1368.3,3,5317.41,4.25%,13.9622449,3.06%,456.10,3.89
+2026-01-18,Search - Generic,buy shoes online,Mobile,2452,61,1162.72,2,2513.99,2.49%,19.06098361,3.28%,581.36,2.16
+2026-01-18,Search - Generic,affordable shoes,Mobile,1486,47,605.45,1,1367.8,3.16%,12.88191489,2.13%,605.45,2.26
+2026-01-18,Display - Retargeting,retargeting shoes,Mobile,3361,35,285.11,1,1753.73,1.04%,8.146,2.86%,285.11,6.15
+2026-01-18,Display - Retargeting,shoe visitors,Mobile,5433,58,304.89,3,4492.27,1.07%,5.256724138,5.17%,101.63,14.73
+2026-01-18,Performance Max,shoes shopping,Mobile,3455,183,3115.44,15,16278.86,5.30%,17.0242623,8.20%,207.70,5.23
+2026-01-18,Performance Max,sports footwear,Mobile,4181,112,1833.89,9,8418.68,2.68%,16.37401786,8.04%,203.77,4.59
+2026-01-18,Performance Max,running footwear,Mobile,1997,62,685.89,2,2852.41,3.10%,11.06274194,3.23%,342.95,4.16
+2026-01-19,Search - Brand,brand shoes,Desktop,775,107,1578.87,8,14053.04,13.81%,14.75579439,7.48%,197.36,8.90
+2026-01-19,Search - Brand,company shoes,Desktop,1562,167,1938.73,18,27003.2,10.69%,11.60916168,10.78%,107.71,13.93
+2026-01-19,Search - Brand,buy brand shoes,Mobile,883,77,693.37,10,15596.09,8.72%,9.004805195,12.99%,69.34,22.49
+2026-01-19,Search - Non Brand,running shoes,Mobile,2264,86,2041.97,5,8406.64,3.80%,23.74383721,5.81%,408.39,4.12
+2026-01-19,Search - Non Brand,best running shoes,Mobile,2116,136,3710.08,9,12127.12,6.43%,27.28,6.62%,412.23,3.27
+2026-01-19,Search - Non Brand,sports shoes,Desktop,1202,66,1016.07,5,7602.87,5.49%,15.395,7.58%,203.21,7.48
+2026-01-19,Search - Generic,shoes online,Desktop,2370,126,2762.18,5,7097.33,5.32%,21.92206349,3.97%,552.44,2.57
+2026-01-19,Search - Generic,buy shoes online,Mobile,3185,175,2201.25,9,11395.95,5.49%,12.57857143,5.14%,244.58,5.18
+2026-01-19,Search - Generic,affordable shoes,Desktop,1784,49,757.75,1,1485.46,2.75%,15.46428571,2.04%,757.75,1.96
+2026-01-19,Display - Retargeting,retargeting shoes,Desktop,4167,80,852.39,4,6472.13,1.92%,10.654875,5.00%,213.10,7.59
+2026-01-19,Display - Retargeting,shoe visitors,Mobile,3854,55,389.29,3,3586.63,1.43%,7.078,5.45%,129.76,9.21
+2026-01-19,Performance Max,shoes shopping,Desktop,2510,112,1631.28,7,10057.86,4.46%,14.565,6.25%,233.04,6.17
+2026-01-19,Performance Max,sports footwear,Mobile,4138,136,1479.46,9,13512.52,3.29%,10.87838235,6.62%,164.38,9.13
+2026-01-19,Performance Max,running footwear,Desktop,4789,203,3351.2,17,28261.66,4.24%,16.50837438,8.37%,197.13,8.43
+2026-01-20,Search - Brand,brand shoes,Desktop,1164,119,1284.22,13,17943.15,10.22%,10.79176471,10.92%,98.79,13.97
+2026-01-20,Search - Brand,company shoes,Desktop,1443,163,2156.19,20,27382.21,11.30%,13.22815951,12.27%,107.81,12.70
+2026-01-20,Search - Brand,buy brand shoes,Desktop,1118,89,1115.38,11,12310.47,7.96%,12.53235955,12.36%,101.40,11.04
+2026-01-20,Search - Non Brand,running shoes,Tablet,1223,82,1604.83,3,4011.85,6.70%,19.57109756,3.66%,534.94,2.50
+2026-01-20,Search - Non Brand,best running shoes,Mobile,2487,145,3927.31,9,12805.55,5.83%,27.08489655,6.21%,436.37,3.26
+2026-01-20,Search - Non Brand,sports shoes,Mobile,1569,94,1743.15,5,5048.49,5.99%,18.54414894,5.32%,348.63,2.90
+2026-01-20,Search - Generic,shoes online,Mobile,2574,130,2807.66,3,3497.25,5.05%,21.59738462,2.31%,935.89,1.25
+2026-01-20,Search - Generic,buy shoes online,Desktop,1644,53,1248.42,2,3250.79,3.22%,23.55509434,3.77%,624.21,2.60
+2026-01-20,Search - Generic,affordable shoes,Mobile,2599,106,1414.85,2,2948.37,4.08%,13.34764151,1.89%,707.43,2.08
+2026-01-20,Display - Retargeting,retargeting shoes,Mobile,3743,44,285.31,2,2539.85,1.18%,6.484318182,4.55%,142.66,8.90
+2026-01-20,Display - Retargeting,shoe visitors,Desktop,5131,108,960.82,4,4687.42,2.10%,8.896481481,3.70%,240.21,4.88
+2026-01-20,Performance Max,shoes shopping,Desktop,4931,239,4711.73,18,18625.2,4.85%,19.71435146,7.53%,261.76,3.95
+2026-01-20,Performance Max,sports footwear,Mobile,2380,73,1375.5,6,6570.39,3.07%,18.84246575,8.22%,229.25,4.78
+2026-01-20,Performance Max,running footwear,Mobile,4652,220,3802.73,14,15522.53,4.73%,17.28513636,6.36%,271.62,4.08
+2026-01-21,Search - Brand,brand shoes,Mobile,1008,84,755.36,8,11498.74,8.33%,8.992380952,9.52%,94.42,15.22
+2026-01-21,Search - Brand,company shoes,Desktop,1136,139,1785.74,19,19295.54,12.24%,12.84705036,13.67%,93.99,10.81
+2026-01-21,Search - Brand,buy brand shoes,Mobile,1053,141,1890.58,13,19249.89,13.39%,13.40836879,9.22%,145.43,10.18
+2026-01-21,Search - Non Brand,running shoes,Mobile,972,45,807.59,2,1924.96,4.63%,17.94644444,4.44%,403.80,2.38
+2026-01-21,Search - Non Brand,best running shoes,Mobile,1855,116,2092.44,7,11844.5,6.25%,18.03827586,6.03%,298.92,5.66
+2026-01-21,Search - Non Brand,sports shoes,Desktop,1913,82,1717.01,4,3788.42,4.29%,20.93914634,4.88%,429.25,2.21
+2026-01-21,Search - Generic,shoes online,Mobile,1813,75,1557.59,2,1908.26,4.14%,20.76786667,2.67%,778.80,1.23
+2026-01-21,Search - Generic,buy shoes online,Mobile,2771,149,2923.31,7,7374.01,5.38%,19.6195302,4.70%,417.62,2.52
+2026-01-21,Search - Generic,affordable shoes,Mobile,1869,71,1496.25,2,2996.84,3.80%,21.07394366,2.82%,748.13,2.00
+2026-01-21,Display - Retargeting,retargeting shoes,Desktop,4179,60,350.33,4,3672.09,1.44%,5.838833333,6.67%,87.58,10.48
+2026-01-21,Display - Retargeting,shoe visitors,Desktop,3771,64,697.23,3,4383.68,1.70%,10.89421875,4.69%,232.41,6.29
+2026-01-21,Performance Max,shoes shopping,Mobile,3566,197,3408.46,12,12520.48,5.52%,17.30182741,6.09%,284.04,3.67
+2026-01-21,Performance Max,sports footwear,Mobile,2280,75,1057.51,4,4846.76,3.29%,14.10013333,5.33%,264.38,4.58
+2026-01-21,Performance Max,running footwear,Mobile,4296,153,2258.86,9,12964.81,3.56%,14.76379085,5.88%,250.98,5.74
+2026-01-22,Search - Brand,brand shoes,Mobile,905,99,1479.57,12,13051.91,10.94%,14.94515152,12.12%,123.30,8.82
+2026-01-22,Search - Brand,company shoes,Tablet,541,60,743.74,7,9654.63,11.09%,12.39566667,11.67%,106.25,12.98
+2026-01-22,Search - Brand,buy brand shoes,Desktop,1590,202,2046.82,17,21465.6,12.70%,10.13277228,8.42%,120.40,10.49
+2026-01-22,Search - Non Brand,running shoes,Mobile,1029,44,1207.59,2,3478.92,4.28%,27.44522727,4.55%,603.80,2.88
+2026-01-22,Search - Non Brand,best running shoes,Mobile,1152,75,2024.69,4,5782.51,6.51%,26.99586667,5.33%,506.17,2.86
+2026-01-22,Search - Non Brand,sports shoes,Desktop,1280,59,1615.8,4,5998.7,4.61%,27.38644068,6.78%,403.95,3.71
+2026-01-22,Search - Generic,shoes online,Mobile,2116,54,735.59,2,2789.15,2.55%,13.62203704,3.70%,367.80,3.79
+2026-01-22,Search - Generic,buy shoes online,Tablet,2831,121,2811.72,6,6899.86,4.27%,23.23735537,4.96%,468.62,2.45
+2026-01-22,Search - Generic,affordable shoes,Desktop,1871,58,1127.23,2,2073.64,3.10%,19.435,3.45%,563.62,1.84
+2026-01-22,Display - Retargeting,retargeting shoes,Mobile,6038,67,434.31,3,4736.48,1.11%,6.482238806,4.48%,144.77,10.91
+2026-01-22,Display - Retargeting,shoe visitors,Desktop,3986,98,654.08,3,3027.74,2.46%,6.674285714,3.06%,218.03,4.63
+2026-01-22,Performance Max,shoes shopping,Mobile,2682,83,1518.85,5,7349.35,3.09%,18.29939759,6.02%,303.77,4.84
+2026-01-22,Performance Max,sports footwear,Mobile,3948,183,2502.53,13,17866.39,4.64%,13.67502732,7.10%,192.50,7.14
+2026-01-22,Performance Max,running footwear,Mobile,4934,260,3862.97,18,21938.63,5.27%,14.85757692,6.92%,214.61,5.68
+2026-01-23,Search - Brand,brand shoes,Mobile,1481,192,2521.98,24,21838.28,12.96%,13.1353125,12.50%,105.08,8.66
+2026-01-23,Search - Brand,company shoes,Mobile,904,73,716.76,9,9210.59,8.08%,9.818630137,12.33%,79.64,12.85
+2026-01-23,Search - Brand,buy brand shoes,Mobile,564,56,775.05,6,6473.82,9.93%,13.84017857,10.71%,129.18,8.35
+2026-01-23,Search - Non Brand,running shoes,Mobile,1571,81,1330.55,5,6544.7,5.16%,16.42654321,6.17%,266.11,4.92
+2026-01-23,Search - Non Brand,best running shoes,Desktop,1082,43,716.1,3,3357.39,3.97%,16.65348837,6.98%,238.70,4.69
+2026-01-23,Search - Non Brand,sports shoes,Desktop,2150,103,2073.2,6,9639.09,4.79%,20.12815534,5.83%,345.53,4.65
+2026-01-23,Search - Generic,shoes online,Desktop,1304,36,716.56,1,1628,2.76%,19.90444444,2.78%,716.56,2.27
+2026-01-23,Search - Generic,buy shoes online,Mobile,2320,116,1445.49,6,7891.98,5.00%,12.46112069,5.17%,240.92,5.46
+2026-01-23,Search - Generic,affordable shoes,Desktop,2001,73,1270.31,2,3400.9,3.65%,17.40150685,2.74%,635.16,2.68
+2026-01-23,Display - Retargeting,retargeting shoes,Mobile,5744,60,609.72,3,4536.62,1.04%,10.162,5.00%,203.24,7.44
+2026-01-23,Display - Retargeting,shoe visitors,Mobile,6076,125,1201.66,7,6963.82,2.06%,9.61328,5.60%,171.67,5.80
+2026-01-23,Performance Max,shoes shopping,Mobile,1947,98,1395.42,5,6073.66,5.03%,14.23897959,5.10%,279.08,4.35
+2026-01-23,Performance Max,sports footwear,Desktop,3214,168,2395.36,10,13946.54,5.23%,14.25809524,5.95%,239.54,5.82
+2026-01-23,Performance Max,running footwear,Desktop,4367,149,1527.45,6,10626.44,3.41%,10.25134228,4.03%,254.58,6.96
+2026-01-24,Search - Brand,brand shoes,Mobile,859,100,1067.36,9,9083.23,11.64%,10.6736,9.00%,118.60,8.51
+2026-01-24,Search - Brand,company shoes,Desktop,668,91,1032.65,12,14279.93,13.62%,11.3478022,13.19%,86.05,13.83
+2026-01-24,Search - Brand,buy brand shoes,Mobile,1269,147,1775.31,18,29350.67,11.58%,12.07693878,12.24%,98.63,16.53
+2026-01-24,Search - Non Brand,running shoes,Desktop,1422,51,838.47,3,2956.53,3.59%,16.44058824,5.88%,279.49,3.53
+2026-01-24,Search - Non Brand,best running shoes,Mobile,1745,87,1998.23,6,6699.74,4.99%,22.96816092,6.90%,333.04,3.35
+2026-01-24,Search - Non Brand,sports shoes,Mobile,2211,115,1744.01,9,13538.78,5.20%,15.16530435,7.83%,193.78,7.76
+2026-01-24,Search - Generic,shoes online,Mobile,1238,62,1427.68,2,3159.08,5.01%,23.02709677,3.23%,713.84,2.21
+2026-01-24,Search - Generic,buy shoes online,Mobile,3127,148,2766.68,4,3793.89,4.73%,18.69378378,2.70%,691.67,1.37
+2026-01-24,Search - Generic,affordable shoes,Mobile,1861,101,2348.11,2,2096.67,5.43%,23.24861386,1.98%,"1,174.06",0.89
+2026-01-24,Display - Retargeting,retargeting shoes,Mobile,2962,28,329.17,1,1035.61,0.95%,11.75607143,3.57%,329.17,3.15
+2026-01-24,Display - Retargeting,shoe visitors,Mobile,4825,83,757.99,4,4671.17,1.72%,9.132409639,4.82%,189.50,6.16
+2026-01-24,Performance Max,shoes shopping,Mobile,4260,120,2031.13,10,12904.2,2.82%,16.92608333,8.33%,203.11,6.35
+2026-01-24,Performance Max,sports footwear,Mobile,3976,202,4156.64,10,10745.58,5.08%,20.57742574,4.95%,415.66,2.59
+2026-01-24,Performance Max,running footwear,Desktop,4320,191,3590.2,13,13899.89,4.42%,18.79685864,6.81%,276.17,3.87
+2026-01-25,Search - Brand,brand shoes,Mobile,1536,172,2007.09,22,36431.29,11.20%,11.66912791,12.79%,91.23,18.15
+2026-01-25,Search - Brand,company shoes,Desktop,1537,192,2555.66,23,36354.68,12.49%,13.31072917,11.98%,111.12,14.23
+2026-01-25,Search - Brand,buy brand shoes,Desktop,1593,211,3159.59,21,27378.74,13.25%,14.97436019,9.95%,150.46,8.67
+2026-01-25,Search - Non Brand,running shoes,Desktop,1435,61,1024.29,4,3606.77,4.25%,16.79163934,6.56%,256.07,3.52
+2026-01-25,Search - Non Brand,best running shoes,Mobile,1101,62,1216.53,4,3934.77,5.63%,19.62145161,6.45%,304.13,3.23
+2026-01-25,Search - Non Brand,sports shoes,Mobile,1415,74,1805.92,3,3308.68,5.23%,24.40432432,4.05%,601.97,1.83
+2026-01-25,Search - Generic,shoes online,Desktop,3111,134,2695.76,6,6857.03,4.31%,20.11761194,4.48%,449.29,2.54
+2026-01-25,Search - Generic,buy shoes online,Desktop,3040,134,1847.59,6,9428,4.41%,13.78798507,4.48%,307.93,5.10
+2026-01-25,Search - Generic,affordable shoes,Tablet,2340,113,2057.42,4,4130.83,4.83%,18.20725664,3.54%,514.36,2.01
+2026-01-25,Display - Retargeting,retargeting shoes,Mobile,3706,44,334.4,1,1621.23,1.19%,7.6,2.27%,334.40,4.85
+2026-01-25,Display - Retargeting,shoe visitors,Desktop,6396,152,1443.69,7,10307.92,2.38%,9.497960526,4.61%,206.24,7.14
+2026-01-25,Performance Max,shoes shopping,Desktop,3810,186,4072.19,14,21923.83,4.88%,21.89349462,7.53%,290.87,5.38
+2026-01-25,Performance Max,sports footwear,Tablet,2636,82,1176.44,4,3694.31,3.11%,14.34682927,4.88%,294.11,3.14
+2026-01-25,Performance Max,running footwear,Mobile,4101,186,3417.2,16,25669.18,4.54%,18.37204301,8.60%,213.58,7.51
+2026-01-26,Search - Brand,brand shoes,Mobile,1046,110,1552,14,14944.88,10.52%,14.10909091,12.73%,110.86,9.63
+2026-01-26,Search - Brand,company shoes,Desktop,1597,217,2808.44,25,23621.45,13.59%,12.94211982,11.52%,112.34,8.41
+2026-01-26,Search - Brand,buy brand shoes,Desktop,1430,151,1979.09,19,19817.33,10.56%,13.10655629,12.58%,104.16,10.01
+2026-01-26,Search - Non Brand,running shoes,Desktop,1087,53,1430.69,3,2736.19,4.88%,26.99415094,5.66%,476.90,1.91
+2026-01-26,Search - Non Brand,best running shoes,Mobile,1517,68,1251.35,3,5146.89,4.48%,18.40220588,4.41%,417.12,4.11
+2026-01-26,Search - Non Brand,sports shoes,Mobile,2323,143,2981.07,10,9588.3,6.16%,20.84664336,6.99%,298.11,3.22
+2026-01-26,Search - Generic,shoes online,Mobile,2919,77,1496.6,3,3633.99,2.64%,19.43636364,3.90%,498.87,2.43
+2026-01-26,Search - Generic,buy shoes online,Mobile,2742,75,1113.11,3,4180.47,2.74%,14.84146667,4.00%,371.04,3.76
+2026-01-26,Search - Generic,affordable shoes,Mobile,2143,113,1426.86,4,4536.57,5.27%,12.62707965,3.54%,356.72,3.18
+2026-01-26,Display - Retargeting,retargeting shoes,Desktop,4861,119,715.76,7,7504.5,2.45%,6.014789916,5.88%,102.25,10.48
+2026-01-26,Display - Retargeting,shoe visitors,Mobile,2870,70,648.18,3,3008.06,2.44%,9.259714286,4.29%,216.06,4.64
+2026-01-26,Performance Max,shoes shopping,Mobile,2694,91,1838.87,6,8226.31,3.38%,20.20736264,6.59%,306.48,4.47
+2026-01-26,Performance Max,sports footwear,Mobile,3875,194,2097.53,14,19448.58,5.01%,10.81201031,7.22%,149.82,9.27
+2026-01-26,Performance Max,running footwear,Mobile,1997,109,1650.65,5,7488.85,5.46%,15.14357798,4.59%,330.13,4.54
+2026-01-27,Search - Brand,brand shoes,Mobile,1341,144,1567.06,17,23645.11,10.74%,10.88236111,11.81%,92.18,15.09
+2026-01-27,Search - Brand,company shoes,Mobile,1070,115,961.83,14,15137.18,10.75%,8.36373913,12.17%,68.70,15.74
+2026-01-27,Search - Brand,buy brand shoes,Mobile,1031,116,1543.84,14,12826.12,11.25%,13.30896552,12.07%,110.27,8.31
+2026-01-27,Search - Non Brand,running shoes,Mobile,978,64,1684.32,3,3918.35,6.54%,26.3175,4.69%,561.44,2.33
+2026-01-27,Search - Non Brand,best running shoes,Tablet,1949,106,2351.36,5,6046.48,5.44%,22.18264151,4.72%,470.27,2.57
+2026-01-27,Search - Non Brand,sports shoes,Mobile,2477,129,2111.88,8,13119.14,5.21%,16.37116279,6.20%,263.99,6.21
+2026-01-27,Search - Generic,shoes online,Mobile,3138,119,1707.33,3,2953.9,3.79%,14.34731092,2.52%,569.11,1.73
+2026-01-27,Search - Generic,buy shoes online,Mobile,2520,106,2079.19,5,6281.87,4.21%,19.615,4.72%,415.84,3.02
+2026-01-27,Search - Generic,affordable shoes,Desktop,2327,94,1632.9,3,3148.29,4.04%,17.3712766,3.19%,544.30,1.93
+2026-01-27,Display - Retargeting,retargeting shoes,Desktop,5424,126,874.23,8,8213.12,2.32%,6.938333333,6.35%,109.28,9.39
+2026-01-27,Display - Retargeting,shoe visitors,Mobile,5571,79,800.15,5,5909.23,1.42%,10.12848101,6.33%,160.03,7.39
+2026-01-27,Performance Max,shoes shopping,Desktop,4213,117,2408.91,9,12192.17,2.78%,20.58897436,7.69%,267.66,5.06
+2026-01-27,Performance Max,sports footwear,Tablet,2374,99,1135.45,7,8334.97,4.17%,11.46919192,7.07%,162.21,7.34
+2026-01-27,Performance Max,running footwear,Tablet,3329,133,1588.92,5,7018.9,4.00%,11.94676692,3.76%,317.78,4.42
+2026-01-28,Search - Brand,brand shoes,Mobile,1429,132,1406.22,18,21656.82,9.24%,10.65318182,13.64%,78.12,15.40
+2026-01-28,Search - Brand,company shoes,Mobile,1145,140,1428.06,15,24592.1,12.23%,10.20042857,10.71%,95.20,17.22
+2026-01-28,Search - Brand,buy brand shoes,Mobile,1224,116,1593.24,15,20593.37,9.48%,13.73482759,12.93%,106.22,12.93
+2026-01-28,Search - Non Brand,running shoes,Mobile,1055,67,1092.66,3,3083.32,6.35%,16.30835821,4.48%,364.22,2.82
+2026-01-28,Search - Non Brand,best running shoes,Mobile,1842,76,1746.41,4,5678.1,4.13%,22.97907895,5.26%,436.60,3.25
+2026-01-28,Search - Non Brand,sports shoes,Desktop,1519,78,2162.81,5,5068.19,5.13%,27.72833333,6.41%,432.56,2.34
+2026-01-28,Search - Generic,shoes online,Desktop,2289,78,939.57,3,3151.26,3.41%,12.04576923,3.85%,313.19,3.35
+2026-01-28,Search - Generic,buy shoes online,Desktop,1200,60,921.08,2,3049.47,5.00%,15.35133333,3.33%,460.54,3.31
+2026-01-28,Search - Generic,affordable shoes,Mobile,3029,108,1384.78,5,6337.38,3.57%,12.82203704,4.63%,276.96,4.58
+2026-01-28,Display - Retargeting,retargeting shoes,Desktop,4519,103,1067.33,6,8990.92,2.28%,10.36242718,5.83%,177.89,8.42
+2026-01-28,Display - Retargeting,shoe visitors,Mobile,6308,144,720.19,5,6253.92,2.28%,5.001319444,3.47%,144.04,8.68
+2026-01-28,Performance Max,shoes shopping,Mobile,1941,107,1771.9,6,10674.72,5.51%,16.55981308,5.61%,295.32,6.02
+2026-01-28,Performance Max,sports footwear,Mobile,2395,61,918.5,2,3539.24,2.55%,15.05737705,3.28%,459.25,3.85
+2026-01-28,Performance Max,running footwear,Mobile,1882,111,2210.28,8,13244.12,5.90%,19.91243243,7.21%,276.29,5.99
+2026-01-29,Search - Brand,brand shoes,Tablet,1586,180,2231.58,20,29431.6,11.35%,12.39766667,11.11%,111.58,13.19
+2026-01-29,Search - Brand,company shoes,Mobile,1433,124,1051.32,11,10356.62,8.65%,8.478387097,8.87%,95.57,9.85
+2026-01-29,Search - Brand,buy brand shoes,Mobile,1319,129,1572.32,12,14039.13,9.78%,12.18852713,9.30%,131.03,8.93
+2026-01-29,Search - Non Brand,running shoes,Desktop,967,63,1663.48,3,3619.1,6.51%,26.40444444,4.76%,554.49,2.18
+2026-01-29,Search - Non Brand,best running shoes,Tablet,2178,82,1485.32,5,4656.02,3.76%,18.11365854,6.10%,297.06,3.13
+2026-01-29,Search - Non Brand,sports shoes,Mobile,2499,156,3502.75,10,11270.77,6.24%,22.45352564,6.41%,350.28,3.22
+2026-01-29,Search - Generic,shoes online,Mobile,2907,82,1076.36,4,6009.12,2.82%,13.12634146,4.88%,269.09,5.58
+2026-01-29,Search - Generic,buy shoes online,Desktop,1927,103,1267.08,4,3895.95,5.35%,12.30174757,3.88%,316.77,3.07
+2026-01-29,Search - Generic,affordable shoes,Desktop,1373,66,1268.72,3,3897.13,4.81%,19.2230303,4.55%,422.91,3.07
+2026-01-29,Display - Retargeting,retargeting shoes,Desktop,6390,99,1041.64,5,7543.92,1.55%,10.52161616,5.05%,208.33,7.24
+2026-01-29,Display - Retargeting,shoe visitors,Mobile,3271,47,395.44,2,3510.96,1.44%,8.413617021,4.26%,197.72,8.88
+2026-01-29,Performance Max,shoes shopping,Desktop,4798,285,3769.84,17,28939.64,5.94%,13.22750877,5.96%,221.76,7.68
+2026-01-29,Performance Max,sports footwear,Mobile,4420,183,1930.24,8,9193.06,4.14%,10.54775956,4.37%,241.28,4.76
+2026-01-29,Performance Max,running footwear,Tablet,3940,163,2847.65,10,13027.21,4.14%,17.4702454,6.13%,284.77,4.57
+2026-01-30,Search - Brand,brand shoes,Mobile,1152,129,1803.28,10,16499.85,11.20%,13.97891473,7.75%,180.33,9.15
+2026-01-30,Search - Brand,company shoes,Desktop,1364,136,1852.06,15,20421.01,9.97%,13.61808824,11.03%,123.47,11.03
+2026-01-30,Search - Brand,buy brand shoes,Mobile,881,85,1165.93,8,13091.09,9.65%,13.71682353,9.41%,145.74,11.23
+2026-01-30,Search - Non Brand,running shoes,Mobile,2494,131,3453.8,8,12256.26,5.25%,26.3648855,6.11%,431.73,3.55
+2026-01-30,Search - Non Brand,best running shoes,Tablet,2256,152,2606.44,8,12454.99,6.74%,17.14763158,5.26%,325.81,4.78
+2026-01-30,Search - Non Brand,sports shoes,Desktop,1856,111,2542.21,6,9848.47,5.98%,22.90279279,5.41%,423.70,3.87
+2026-01-30,Search - Generic,shoes online,Tablet,2473,115,2570.78,2,3091.63,4.65%,22.3546087,1.74%,"1,285.39",1.20
+2026-01-30,Search - Generic,buy shoes online,Desktop,2912,125,2529.88,3,3736.36,4.29%,20.23904,2.40%,843.29,1.48
+2026-01-30,Search - Generic,affordable shoes,Mobile,1793,49,938.64,2,3420.58,2.73%,19.15591837,4.08%,469.32,3.64
+2026-01-30,Display - Retargeting,retargeting shoes,Mobile,6326,88,1020.1,5,7554.01,1.39%,11.59204545,5.68%,204.02,7.41
+2026-01-30,Display - Retargeting,shoe visitors,Mobile,4366,79,672.69,3,3012.49,1.81%,8.515063291,3.80%,224.23,4.48
+2026-01-30,Performance Max,shoes shopping,Mobile,2570,129,1476.62,10,9597.99,5.02%,11.44666667,7.75%,147.66,6.50
+2026-01-30,Performance Max,sports footwear,Mobile,4143,222,4071.17,14,18255.55,5.36%,18.3386036,6.31%,290.80,4.48
+2026-01-30,Performance Max,running footwear,Mobile,3798,100,1147.6,6,7253.1,2.63%,11.476,6.00%,191.27,6.32
+2026-01-31,Search - Brand,brand shoes,Desktop,776,94,1034.89,11,12626.27,12.11%,11.00946809,11.70%,94.08,12.20
+2026-01-31,Search - Brand,company shoes,Mobile,1553,165,2242.13,21,35107.93,10.62%,13.58866667,12.73%,106.77,15.66
+2026-01-31,Search - Brand,buy brand shoes,Desktop,1586,136,1934.95,10,12330.47,8.58%,14.22757353,7.35%,193.50,6.37
+2026-01-31,Search - Non Brand,running shoes,Mobile,2303,136,2702.21,6,7724.86,5.91%,19.86919118,4.41%,450.37,2.86
+2026-01-31,Search - Non Brand,best running shoes,Mobile,2491,153,4177.88,8,10924.12,6.14%,27.30640523,5.23%,522.24,2.61
+2026-01-31,Search - Non Brand,sports shoes,Mobile,2342,109,1736.62,6,7080.57,4.65%,15.93229358,5.50%,289.44,4.08
+2026-01-31,Search - Generic,shoes online,Desktop,1524,62,1370.24,2,2807.44,4.07%,22.10064516,3.23%,685.12,2.05
+2026-01-31,Search - Generic,buy shoes online,Mobile,2848,83,1479.65,2,2709.82,2.91%,17.82710843,2.41%,739.83,1.83
+2026-01-31,Search - Generic,affordable shoes,Tablet,2995,83,1204.03,4,5090.94,2.77%,14.50638554,4.82%,301.01,4.23
+2026-01-31,Display - Retargeting,retargeting shoes,Mobile,4809,100,820.97,4,6840.3,2.08%,8.2097,4.00%,205.24,8.33
+2026-01-31,Display - Retargeting,shoe visitors,Mobile,4717,67,557.31,3,5386.12,1.42%,8.318059701,4.48%,185.77,9.66
+2026-01-31,Performance Max,shoes shopping,Mobile,2596,91,1959.56,5,6234.8,3.51%,21.53362637,5.49%,391.91,3.18
+2026-01-31,Performance Max,sports footwear,Mobile,1867,110,1730.8,7,7360.52,5.89%,15.73454545,6.36%,247.26,4.25
+2026-01-31,Performance Max,running footwear,Mobile,4190,169,2303.13,8,8601.29,4.03%,13.62798817,4.73%,287.89,3.73
+2026-02-01,Search - Brand,brand shoes,Mobile,1441,173,1668.63,22,30587.59,12.01%,9.645260116,12.72%,75.85,18.33
+2026-02-01,Search - Brand,company shoes,Mobile,982,87,1193.4,8,12833.2,8.86%,13.71724138,9.20%,149.18,10.75
+2026-02-01,Search - Brand,buy brand shoes,Desktop,603,60,812.86,6,9346.42,9.95%,13.54766667,10.00%,135.48,11.50
+2026-02-01,Search - Non Brand,running shoes,Mobile,1416,73,1610.33,3,5302.88,5.16%,22.05931507,4.11%,536.78,3.29
+2026-02-01,Search - Non Brand,best running shoes,Desktop,1166,55,1152.8,2,3142.55,4.72%,20.96,3.64%,576.40,2.73
+2026-02-01,Search - Non Brand,sports shoes,Mobile,2440,153,2843.5,11,19246.02,6.27%,18.58496732,7.19%,258.50,6.77
+2026-02-01,Search - Generic,shoes online,Mobile,1346,54,708.7,2,2685.48,4.01%,13.12407407,3.70%,354.35,3.79
+2026-02-01,Search - Generic,buy shoes online,Mobile,2451,82,1183.97,3,3743.66,3.35%,14.43865854,3.66%,394.66,3.16
+2026-02-01,Search - Generic,affordable shoes,Mobile,1960,70,1449.6,3,3931.14,3.57%,20.70857143,4.29%,483.20,2.71
+2026-02-01,Display - Retargeting,retargeting shoes,Mobile,4210,88,793.29,6,6482.56,2.09%,9.014659091,6.82%,132.22,8.17
+2026-02-01,Display - Retargeting,shoe visitors,Mobile,2615,21,199.11,0,0,0.80%,9.481428571,0.00%,0.00,0.00
+2026-02-01,Performance Max,shoes shopping,Mobile,3146,128,2064.02,9,15603.7,4.07%,16.12515625,7.03%,229.34,7.56
+2026-02-01,Performance Max,sports footwear,Mobile,4327,248,2570.92,20,27490.07,5.73%,10.3666129,8.06%,128.55,10.69
+2026-02-01,Performance Max,running footwear,Desktop,2076,77,1513.3,4,4358.54,3.71%,19.65324675,5.19%,378.33,2.88
+2026-02-02,Search - Brand,brand shoes,Tablet,518,47,703.24,4,3608.34,9.07%,14.96255319,8.51%,175.81,5.13
+2026-02-02,Search - Brand,company shoes,Mobile,524,61,517.48,4,6973.53,11.64%,8.483278689,6.56%,129.37,13.48
+2026-02-02,Search - Brand,buy brand shoes,Desktop,700,88,1225.09,10,9797.44,12.57%,13.92147727,11.36%,122.51,8.00
+2026-02-02,Search - Non Brand,running shoes,Mobile,1841,82,1962.78,3,3526.57,4.45%,23.93634146,3.66%,654.26,1.80
+2026-02-02,Search - Non Brand,best running shoes,Mobile,1809,114,3114.47,5,8798.02,6.30%,27.31991228,4.39%,622.89,2.82
+2026-02-02,Search - Non Brand,sports shoes,Mobile,2451,144,2371.41,10,11180.08,5.88%,16.468125,6.94%,237.14,4.71
+2026-02-02,Search - Generic,shoes online,Mobile,1521,41,690.21,1,1109.15,2.70%,16.83439024,2.44%,690.21,1.61
+2026-02-02,Search - Generic,buy shoes online,Mobile,2103,71,981.78,2,1839.65,3.38%,13.82788732,2.82%,490.89,1.87
+2026-02-02,Search - Generic,affordable shoes,Mobile,3030,96,1889.83,5,7215.72,3.17%,19.68572917,5.21%,377.97,3.82
+2026-02-02,Display - Retargeting,retargeting shoes,Mobile,5884,123,776.73,7,11761.68,2.09%,6.314878049,5.69%,110.96,15.14
+2026-02-02,Display - Retargeting,shoe visitors,Mobile,6055,112,616.27,6,6706.43,1.85%,5.502410714,5.36%,102.71,10.88
+2026-02-02,Performance Max,shoes shopping,Desktop,2811,100,1347.96,6,6047.75,3.56%,13.4796,6.00%,224.66,4.49
+2026-02-02,Performance Max,sports footwear,Desktop,4623,159,2537.69,8,8163.56,3.44%,15.96031447,5.03%,317.21,3.22
+2026-02-02,Performance Max,running footwear,Desktop,2898,99,1468.11,4,4280.54,3.42%,14.82939394,4.04%,367.03,2.92
+2026-02-03,Search - Brand,brand shoes,Desktop,793,106,1280.78,11,13269.67,13.37%,12.08283019,10.38%,116.43,10.36
+2026-02-03,Search - Brand,company shoes,Tablet,1167,100,1052.16,9,14925.97,8.57%,10.5216,9.00%,116.91,14.19
+2026-02-03,Search - Brand,buy brand shoes,Mobile,1111,149,2175.53,15,18593.73,13.41%,14.60087248,10.07%,145.04,8.55
+2026-02-03,Search - Non Brand,running shoes,Tablet,1590,60,1435.88,3,3746.65,3.77%,23.93133333,5.00%,478.63,2.61
+2026-02-03,Search - Non Brand,best running shoes,Desktop,1531,89,1495.96,4,6751.84,5.81%,16.80853933,4.49%,373.99,4.51
+2026-02-03,Search - Non Brand,sports shoes,Mobile,2459,151,4131.37,10,11682.47,6.14%,27.36006623,6.62%,413.14,2.83
+2026-02-03,Search - Generic,shoes online,Mobile,2178,95,2279.39,2,2697.43,4.36%,23.99357895,2.11%,"1,139.70",1.18
+2026-02-03,Search - Generic,buy shoes online,Mobile,2223,84,1469.36,2,2463.67,3.78%,17.49238095,2.38%,734.68,1.68
+2026-02-03,Search - Generic,affordable shoes,Mobile,2091,106,1508.62,4,5096.87,5.07%,14.23226415,3.77%,377.16,3.38
+2026-02-03,Display - Retargeting,retargeting shoes,Desktop,3148,60,498.36,3,3282.5,1.91%,8.306,5.00%,166.12,6.59
+2026-02-03,Display - Retargeting,shoe visitors,Desktop,3696,31,240.66,2,2026.3,0.84%,7.763225806,6.45%,120.33,8.42
+2026-02-03,Performance Max,shoes shopping,Desktop,4173,198,2918.83,14,15110.11,4.74%,14.74156566,7.07%,208.49,5.18
+2026-02-03,Performance Max,sports footwear,Desktop,2034,77,823.68,3,4092.83,3.79%,10.69714286,3.90%,274.56,4.97
+2026-02-03,Performance Max,running footwear,Mobile,3900,191,2464.41,16,26471.02,4.90%,12.90267016,8.38%,154.03,10.74
+2026-02-04,Search - Brand,brand shoes,Desktop,897,94,1076.3,9,12400.6,10.48%,11.45,9.57%,119.59,11.52
+2026-02-04,Search - Brand,company shoes,Mobile,1040,112,1651.38,12,18117.46,10.77%,14.74446429,10.71%,137.62,10.97
+2026-02-04,Search - Brand,buy brand shoes,Mobile,1283,162,1887.15,22,22285.89,12.63%,11.64907407,13.58%,85.78,11.81
+2026-02-04,Search - Non Brand,running shoes,Mobile,1074,67,1109.7,3,2747.39,6.24%,16.56268657,4.48%,369.90,11.01
+2026-02-04,Search - Non Brand,best running shoes,Mobile,932,56,1002.54,3,4240.75,6.01%,17.9025,5.36%,334.18,11.01
+2026-02-04,Search - Non Brand,sports shoes,Mobile,1272,73,2019.51,5,4606.18,5.74%,27.66452055,6.85%,403.90,11.01
+2026-02-04,Search - Generic,shoes online,Desktop,1424,61,945.12,1,1037.1,4.28%,15.49377049,1.64%,945.12,11.01
+2026-02-04,Search - Generic,buy shoes online,Desktop,3148,100,1495.92,3,4718.1,3.18%,14.9592,3.00%,498.64,11.01
+2026-02-04,Search - Generic,affordable shoes,Mobile,2441,103,2459.9,3,4132.99,4.22%,23.88252427,2.91%,819.97,11.01
+2026-02-04,Display - Retargeting,retargeting shoes,Desktop,5902,143,790.68,6,6617.06,2.42%,5.529230769,4.20%,131.78,11.01
+2026-02-04,Display - Retargeting,shoe visitors,Mobile,4909,114,1246.06,5,5743.07,2.32%,10.93035088,4.39%,249.21,11.01
+2026-02-04,Performance Max,shoes shopping,Tablet,4303,203,2975.57,14,15874.8,4.72%,14.6579803,6.90%,212.54,11.01
+2026-02-04,Performance Max,sports footwear,Mobile,4411,162,3029.36,10,9545.66,3.67%,18.69975309,6.17%,302.94,11.01
+2026-02-04,Performance Max,running footwear,Desktop,4641,139,1403.08,9,11726.15,3.00%,10.09410072,6.47%,155.90,11.01
+2026-02-05,Search - Brand,brand shoes,Mobile,1445,141,1879.19,14,24558.3,9.76%,13.32758865,9.93%,134.23,11.01
+2026-02-05,Search - Brand,company shoes,Tablet,1097,137,1620.44,12,15752.86,12.49%,11.8280292,8.76%,135.04,11.01
+2026-02-05,Search - Brand,buy brand shoes,Mobile,1019,94,784.89,12,21396.88,9.22%,8.349893617,12.77%,65.41,11.01
+2026-02-05,Search - Non Brand,running shoes,Desktop,2446,119,2804.65,5,7364.42,4.87%,23.56848739,4.20%,560.93,11.01
+2026-02-05,Search - Non Brand,best running shoes,Mobile,1595,95,2636.71,6,6801.53,5.96%,27.75484211,6.32%,439.45,11.01
+2026-02-05,Search - Non Brand,sports shoes,Mobile,1942,79,1404.73,3,2738.31,4.07%,17.78139241,3.80%,468.24,11.01
+2026-02-05,Search - Generic,shoes online,Desktop,1996,104,2425.74,5,6846.57,5.21%,23.32442308,4.81%,485.15,11.01
+2026-02-05,Search - Generic,buy shoes online,Tablet,2470,90,2002.56,4,4716,3.64%,22.25066667,4.44%,500.64,11.01
+2026-02-05,Search - Generic,affordable shoes,Mobile,2650,119,1660.34,4,6377.86,4.49%,13.95243697,3.36%,415.09,11.01
+2026-02-05,Display - Retargeting,retargeting shoes,Mobile,2636,58,608.47,2,2793.58,2.20%,10.49086207,3.45%,304.24,11.01
+2026-02-05,Display - Retargeting,shoe visitors,Desktop,4251,92,574.56,4,6509.79,2.16%,6.245217391,4.35%,143.64,11.01
+2026-02-05,Performance Max,shoes shopping,Mobile,4736,185,3836.11,7,11978.71,3.91%,20.73572973,3.78%,548.02,11.01
+2026-02-05,Performance Max,sports footwear,Mobile,2466,144,2294.8,9,12000.55,5.84%,15.93611111,6.25%,254.98,11.01
+2026-02-05,Performance Max,running footwear,Desktop,4251,218,4582.6,19,26968.8,5.13%,21.02110092,8.72%,241.19,11.01
+2026-02-06,Search - Brand,brand shoes,Mobile,773,107,1145.36,12,15288.52,13.84%,10.70429907,11.21%,95.45,11.01
+2026-02-06,Search - Brand,company shoes,Desktop,1581,209,3097.51,17,28149.19,13.22%,14.82062201,8.13%,182.21,11.01
+2026-02-06,Search - Brand,buy brand shoes,Desktop,853,103,986.15,10,15472.44,12.08%,9.574271845,9.71%,98.62,11.01
+2026-02-06,Search - Non Brand,running shoes,Mobile,1560,82,2038.86,4,4870.98,5.26%,24.86414634,4.88%,509.72,11.01
+2026-02-06,Search - Non Brand,best running shoes,Desktop,1226,79,1596.77,5,8204.22,6.44%,20.21227848,6.33%,319.35,11.01
+2026-02-06,Search - Non Brand,sports shoes,Desktop,1653,69,1565.24,3,3595.22,4.17%,22.68463768,4.35%,521.75,11.01
+2026-02-06,Search - Generic,shoes online,Desktop,2123,93,1522.62,3,5074.64,4.38%,16.37225806,3.23%,507.54,11.01
+2026-02-06,Search - Generic,buy shoes online,Mobile,2590,127,2797.8,4,6097.03,4.90%,22.02992126,3.15%,699.45,11.01
+2026-02-06,Search - Generic,affordable shoes,Desktop,2227,65,1463.19,2,2308.45,2.92%,22.51061538,3.08%,731.60,11.01
+2026-02-06,Display - Retargeting,retargeting shoes,Mobile,3080,45,397.21,2,2862.78,1.46%,8.826888889,4.44%,198.61,11.01
+2026-02-06,Display - Retargeting,shoe visitors,Mobile,3849,34,401.59,1,1173.78,0.88%,11.81147059,2.94%,401.59,11.01
+2026-02-06,Performance Max,shoes shopping,Mobile,3338,186,1975.84,9,10611.68,5.57%,10.6227957,4.84%,219.54,11.01
+2026-02-06,Performance Max,sports footwear,Desktop,2219,113,2280.46,6,7035.83,5.09%,20.18106195,5.31%,380.08,11.01
+2026-02-06,Performance Max,running footwear,Mobile,4384,148,1962.07,6,7219.61,3.38%,13.25722973,4.05%,327.01,11.01
+2026-02-07,Search - Brand,brand shoes,Tablet,1003,126,1486.46,11,13668.83,12.56%,11.79730159,8.73%,135.13,11.01
+2026-02-07,Search - Brand,company shoes,Mobile,1437,176,1614.14,22,31358.7,12.25%,9.17125,12.50%,73.37,11.01
+2026-02-07,Search - Brand,buy brand shoes,Tablet,509,55,579.26,7,10282.6,10.81%,10.532,12.73%,82.75,11.01
+2026-02-07,Search - Non Brand,running shoes,Mobile,1768,68,1474.25,4,4929.41,3.85%,21.68014706,5.88%,368.56,11.01
+2026-02-07,Search - Non Brand,best running shoes,Tablet,2011,81,1404.75,3,4869.5,4.03%,17.34259259,3.70%,468.25,11.01
+2026-02-07,Search - Non Brand,sports shoes,Mobile,2301,139,3642.08,7,11384.55,6.04%,26.20201439,5.04%,520.30,11.01
+2026-02-07,Search - Generic,shoes online,Mobile,2364,74,1478.65,2,2013.97,3.13%,19.98175676,2.70%,739.33,11.01
+2026-02-07,Search - Generic,buy shoes online,Desktop,3103,129,3014.1,5,6212.33,4.16%,23.36511628,3.88%,602.82,11.01
+2026-02-07,Search - Generic,affordable shoes,Mobile,2767,101,2310.77,2,3207.91,3.65%,22.87891089,1.98%,"1,155.39",11.01
+2026-02-07,Display - Retargeting,retargeting shoes,Mobile,2577,51,601.38,2,2222.95,1.98%,11.79176471,3.92%,300.69,11.01
+2026-02-07,Display - Retargeting,shoe visitors,Desktop,6422,128,1118.72,6,7719.82,1.99%,8.74,4.69%,186.45,11.01
+2026-02-07,Performance Max,shoes shopping,Mobile,2189,63,1356.9,4,7028.88,2.88%,21.53809524,6.35%,339.23,11.01
+2026-02-07,Performance Max,sports footwear,Mobile,3281,174,3153.89,12,14218.74,5.30%,18.1258046,6.90%,262.82,11.01
+2026-02-07,Performance Max,running footwear,Desktop,2112,111,1443.62,7,9902,5.26%,13.00558559,6.31%,206.23,11.01
+2026-02-08,Search - Brand,brand shoes,Desktop,1094,128,1245.77,11,11750.45,11.70%,9.732578125,8.59%,113.25,11.01
+2026-02-08,Search - Brand,company shoes,Mobile,830,75,816.12,10,12874.86,9.04%,10.8816,13.33%,81.61,11.01
+2026-02-08,Search - Brand,buy brand shoes,Desktop,1592,133,1793.68,12,15473.88,8.35%,13.48631579,9.02%,149.47,11.01
+2026-02-08,Search - Non Brand,running shoes,Desktop,1096,41,724.48,2,3567.69,3.74%,17.6702439,4.88%,362.24,11.01
+2026-02-08,Search - Non Brand,best running shoes,Desktop,1290,73,1283.84,4,6303.38,5.66%,17.58684932,5.48%,320.96,11.01
+2026-02-08,Search - Non Brand,sports shoes,Mobile,1952,90,2451.29,6,5462,4.61%,27.23655556,6.67%,408.55,11.01
+2026-02-08,Search - Generic,shoes online,Mobile,1401,42,993.22,1,1263.24,3.00%,23.64809524,2.38%,993.22,11.01
+2026-02-08,Search - Generic,buy shoes online,Desktop,2697,114,1647.67,4,3866.55,4.23%,14.45324561,3.51%,411.92,11.01
+2026-02-08,Search - Generic,affordable shoes,Desktop,1297,51,776.34,1,1491.08,3.93%,15.22235294,1.96%,776.34,11.01
+2026-02-08,Display - Retargeting,retargeting shoes,Tablet,4462,80,496.38,5,4807.5,1.79%,6.20475,6.25%,99.28,11.01
+2026-02-08,Display - Retargeting,shoe visitors,Mobile,4695,85,796.07,4,4562.65,1.81%,9.365529412,4.71%,199.02,11.01
+2026-02-08,Performance Max,shoes shopping,Mobile,2957,99,1793.12,7,10143.05,3.35%,18.11232323,7.07%,256.16,11.01
+2026-02-08,Performance Max,sports footwear,Mobile,1899,64,641.55,3,3016.08,3.37%,10.02421875,4.69%,213.85,11.01
+2026-02-08,Performance Max,running footwear,Mobile,2620,152,2863.44,12,12988.43,5.80%,18.83842105,7.89%,238.62,11.01
+2026-02-09,Search - Brand,brand shoes,Mobile,1109,113,943.94,13,16211.68,10.19%,8.353451327,11.50%,72.61,11.01
+2026-02-09,Search - Brand,company shoes,Tablet,582,79,852.67,10,10696.87,13.57%,10.79329114,12.66%,85.27,11.01
+2026-02-09,Search - Brand,buy brand shoes,Desktop,675,80,918.9,9,10749.06,11.85%,11.48625,11.25%,102.10,11.01
+2026-02-09,Search - Non Brand,running shoes,Desktop,2264,151,3116.98,8,10327.7,6.67%,20.64225166,5.30%,389.62,11.01
+2026-02-09,Search - Non Brand,best running shoes,Desktop,1814,100,2297.28,6,6706.92,5.51%,22.9728,6.00%,382.88,11.01
+2026-02-09,Search - Non Brand,sports shoes,Desktop,938,39,1029.88,2,1824.74,4.16%,26.40717949,5.13%,514.94,11.01
+2026-02-09,Search - Generic,shoes online,Mobile,2589,85,1272.51,2,2626.09,3.28%,14.97070588,2.35%,636.26,11.01
+2026-02-09,Search - Generic,buy shoes online,Desktop,2537,108,2066.86,3,3599.19,4.26%,19.13759259,2.78%,688.95,11.01
+2026-02-09,Search - Generic,affordable shoes,Desktop,1838,91,2110.52,3,3240.76,4.95%,23.19252747,3.30%,703.51,11.01
+2026-02-09,Display - Retargeting,retargeting shoes,Desktop,5380,66,786.3,2,3187.34,1.23%,11.91363636,3.03%,393.15,11.01
+2026-02-09,Display - Retargeting,shoe visitors,Mobile,5056,90,789.15,3,3694.81,1.78%,8.768333333,3.33%,263.05,11.01
+2026-02-09,Performance Max,shoes shopping,Desktop,2448,64,1244.7,3,5059.05,2.61%,19.4484375,4.69%,414.90,11.01
+2026-02-09,Performance Max,sports footwear,Desktop,2541,101,1546.37,7,12198.57,3.97%,15.31059406,6.93%,220.91,11.01
+2026-02-09,Performance Max,running footwear,Mobile,1862,65,996.26,2,2341.88,3.49%,15.32707692,3.08%,498.13,11.01
+2026-02-10,Search - Brand,brand shoes,Mobile,1374,150,2173.47,12,19055.96,10.92%,14.4898,8.00%,181.12,11.01
+2026-02-10,Search - Brand,company shoes,Mobile,620,59,537.87,5,4817.21,9.52%,9.116440678,8.47%,107.57,11.01
+2026-02-10,Search - Brand,buy brand shoes,Mobile,520,64,834.81,8,10412.65,12.31%,13.04390625,12.50%,104.35,11.01
+2026-02-10,Search - Non Brand,running shoes,Desktop,2052,94,1715.45,5,6909.99,4.58%,18.24946809,5.32%,343.09,11.01
+2026-02-10,Search - Non Brand,best running shoes,Mobile,2242,84,2212.92,6,6566.72,3.75%,26.34428571,7.14%,368.82,11.01
+2026-02-10,Search - Non Brand,sports shoes,Desktop,2312,107,2098.01,6,10482.05,4.63%,19.60757009,5.61%,349.67,11.01
+2026-02-10,Search - Generic,shoes online,Desktop,2436,126,1629.39,6,7284.01,5.17%,12.93166667,4.76%,271.57,11.01
+2026-02-10,Search - Generic,buy shoes online,Mobile,1460,66,1455.62,3,4720.56,4.52%,22.05484848,4.55%,485.21,11.01
+2026-02-10,Search - Generic,affordable shoes,Mobile,1925,65,1138.17,2,3099.47,3.38%,17.51030769,3.08%,569.09,11.01
+2026-02-10,Display - Retargeting,retargeting shoes,Mobile,4147,41,252.44,1,1546.87,0.99%,6.157073171,2.44%,252.44,11.01
+2026-02-10,Display - Retargeting,shoe visitors,Desktop,5589,72,632.85,3,3818.34,1.29%,8.789583333,4.17%,210.95,11.01
+2026-02-10,Performance Max,shoes shopping,Desktop,2298,76,1083.1,3,3300.38,3.31%,14.25131579,3.95%,361.03,11.01
+2026-02-10,Performance Max,sports footwear,Mobile,4882,163,1742.92,9,9997.05,3.34%,10.69276074,5.52%,193.66,11.01
+2026-02-10,Performance Max,running footwear,Mobile,2211,99,2161.66,6,9470.87,4.48%,21.83494949,6.06%,360.28,11.01
+2026-02-11,Search - Brand,brand shoes,Desktop,694,84,1084.86,7,9450.71,12.10%,12.915,8.33%,154.98,11.01
+2026-02-11,Search - Brand,company shoes,Mobile,1257,143,1166.16,19,29012.33,11.38%,8.154965035,13.29%,61.38,11.01
+2026-02-11,Search - Brand,buy brand shoes,Mobile,1424,151,2244.32,16,16045.72,10.60%,14.86304636,10.60%,140.27,11.01
+2026-02-11,Search - Non Brand,running shoes,Desktop,2374,100,2160.15,5,4581.56,4.21%,21.6015,5.00%,432.03,11.01
+2026-02-11,Search - Non Brand,best running shoes,Desktop,2460,144,2924,10,10997.1,5.85%,20.30555556,6.94%,292.40,11.01
+2026-02-11,Search - Non Brand,sports shoes,Desktop,2067,73,1781.55,4,6610.02,3.53%,24.40479452,5.48%,445.39,11.01
+2026-02-11,Search - Generic,shoes online,Desktop,1535,47,635.85,1,1378.42,3.06%,13.5287234,2.13%,635.85,11.01
+2026-02-11,Search - Generic,buy shoes online,Mobile,1858,94,2123.53,3,2904.39,5.06%,22.59074468,3.19%,707.84,11.01
+2026-02-11,Search - Generic,affordable shoes,Mobile,2455,62,952.98,1,937.79,2.53%,15.37064516,1.61%,952.98,11.01
+2026-02-11,Display - Retargeting,retargeting shoes,Mobile,5298,91,1071.66,3,4450.46,1.72%,11.77648352,3.30%,357.22,11.01
+2026-02-11,Display - Retargeting,shoe visitors,Mobile,5381,90,1073.21,3,5244.87,1.67%,11.92455556,3.33%,357.74,11.01
+2026-02-11,Performance Max,shoes shopping,Mobile,4170,136,1932.05,7,6732.9,3.26%,14.20625,5.15%,276.01,11.01
+2026-02-11,Performance Max,sports footwear,Mobile,3330,126,1328.52,7,12154.52,3.78%,10.54380952,5.56%,189.79,11.01
+2026-02-11,Performance Max,running footwear,Mobile,2697,129,2039.22,5,8120.23,4.78%,15.80790698,3.88%,407.84,11.01
+2026-02-12,Search - Brand,brand shoes,Desktop,1218,100,1206.71,10,13932.29,8.21%,12.0671,10.00%,120.67,11.01
+2026-02-12,Search - Brand,company shoes,Mobile,1306,157,2089.59,12,13038.22,12.02%,13.30949045,7.64%,174.13,11.01
+2026-02-12,Search - Brand,buy brand shoes,Desktop,1070,96,899.02,12,18899.76,8.97%,9.364791667,12.50%,74.92,11.01
+2026-02-12,Search - Non Brand,running shoes,Desktop,1626,91,1877.43,6,10003.96,5.60%,20.6310989,6.59%,312.91,11.01
+2026-02-12,Search - Non Brand,best running shoes,Mobile,2497,101,2137.26,7,8006.94,4.04%,21.1609901,6.93%,305.32,11.01
+2026-02-12,Search - Non Brand,sports shoes,Mobile,1982,82,1869.36,6,10090.65,4.14%,22.79707317,7.32%,311.56,11.01
+2026-02-12,Search - Generic,shoes online,Desktop,1594,48,620.34,2,2489.04,3.01%,12.92375,4.17%,310.17,11.01
+2026-02-12,Search - Generic,buy shoes online,Desktop,1857,99,1700.13,4,5519.71,5.33%,17.1730303,4.04%,425.03,11.01
+2026-02-12,Search - Generic,affordable shoes,Desktop,3186,140,2225.18,4,4287.34,4.39%,15.89414286,2.86%,556.30,11.01
+2026-02-12,Display - Retargeting,retargeting shoes,Desktop,6352,121,1302.73,4,6396.45,1.90%,10.76636364,3.31%,325.68,11.01
+2026-02-12,Display - Retargeting,shoe visitors,Desktop,6051,126,795.57,4,6116.22,2.08%,6.314047619,3.17%,198.89,11.01
+2026-02-12,Performance Max,shoes shopping,Mobile,2191,57,747.55,2,3382.53,2.60%,13.11491228,3.51%,373.78,11.01
+2026-02-12,Performance Max,sports footwear,Mobile,3340,157,3186.7,12,15433.04,4.70%,20.29745223,7.64%,265.56,11.01
+2026-02-12,Performance Max,running footwear,Mobile,2254,134,2667.27,11,12365.19,5.94%,19.905,8.21%,242.48,11.01
+2026-02-13,Search - Brand,brand shoes,Mobile,1187,153,2191.21,20,32424.26,12.89%,14.32163399,13.07%,109.56,11.01
+2026-02-13,Search - Brand,company shoes,Desktop,864,93,1115.83,9,10676.65,10.76%,11.99817204,9.68%,123.98,11.01
+2026-02-13,Search - Brand,buy brand shoes,Tablet,958,97,1308.16,11,12996.5,10.13%,13.48618557,11.34%,118.92,11.01
+2026-02-13,Search - Non Brand,running shoes,Desktop,1702,60,913.38,4,6142.17,3.53%,15.223,6.67%,228.35,11.01
+2026-02-13,Search - Non Brand,best running shoes,Mobile,1106,58,874.03,4,5093.33,5.24%,15.06948276,6.90%,218.51,11.01
+2026-02-13,Search - Non Brand,sports shoes,Mobile,1238,68,1895.76,4,5192.26,5.49%,27.87882353,5.88%,473.94,11.01
+2026-02-13,Search - Generic,shoes online,Desktop,2138,90,1695.04,4,4964.86,4.21%,18.83377778,4.44%,423.76,11.01
+2026-02-13,Search - Generic,buy shoes online,Mobile,1739,71,1032.31,3,5349.02,4.08%,14.53957746,4.23%,344.10,11.01
+2026-02-13,Search - Generic,affordable shoes,Desktop,2336,90,2095.13,3,5262.84,3.85%,23.27922222,3.33%,698.38,11.01
+2026-02-13,Display - Retargeting,retargeting shoes,Desktop,5726,111,844.92,7,7354.35,1.94%,7.611891892,6.31%,120.70,11.01
+2026-02-13,Display - Retargeting,shoe visitors,Mobile,3948,74,874.66,2,2798.44,1.87%,11.81972973,2.70%,437.33,11.01
+2026-02-13,Performance Max,shoes shopping,Desktop,4686,215,2612.74,16,20954.48,4.59%,12.15227907,7.44%,163.30,11.01
+2026-02-13,Performance Max,sports footwear,Desktop,1892,110,1180,8,7379.76,5.81%,10.72727273,7.27%,147.50,11.01
+2026-02-13,Performance Max,running footwear,Mobile,2006,108,2120.44,9,12441.07,5.38%,19.6337037,8.33%,235.60,11.01
+2026-02-14,Search - Brand,brand shoes,Mobile,512,45,540.37,4,6916.71,8.79%,12.00822222,8.89%,135.09,11.01
+2026-02-14,Search - Brand,company shoes,Mobile,1375,139,1162.59,11,14091.02,10.11%,8.363956835,7.91%,105.69,11.01
+2026-02-14,Search - Brand,buy brand shoes,Mobile,1139,133,1293.29,16,22993.58,11.68%,9.723984962,12.03%,80.83,11.01
+2026-02-14,Search - Non Brand,running shoes,Mobile,1854,122,2141.89,8,9262.94,6.58%,17.55647541,6.56%,267.74,11.01
+2026-02-14,Search - Non Brand,best running shoes,Desktop,1830,76,1353.63,5,7213.68,4.15%,17.81092105,6.58%,270.73,11.01
+2026-02-14,Search - Non Brand,sports shoes,Desktop,2130,137,2166.12,7,6722.2,6.43%,15.81109489,5.11%,309.45,11.01
+2026-02-14,Search - Generic,shoes online,Tablet,2144,96,2179.46,3,4190.07,4.48%,22.70270833,3.13%,726.49,11.01
+2026-02-14,Search - Generic,buy shoes online,Desktop,2294,71,1047.42,2,2283.41,3.10%,14.75239437,2.82%,523.71,11.01
+2026-02-14,Search - Generic,affordable shoes,Mobile,1763,67,1230.02,3,3148.26,3.80%,18.35850746,4.48%,410.01,11.01
+2026-02-14,Display - Retargeting,retargeting shoes,Mobile,2735,34,359.99,1,1169.45,1.24%,10.58794118,2.94%,359.99,11.01
+2026-02-14,Display - Retargeting,shoe visitors,Mobile,3583,79,597.17,3,3516.69,2.20%,7.559113924,3.80%,199.06,11.01
+2026-02-14,Performance Max,shoes shopping,Tablet,4957,279,5390.74,12,21456.67,5.63%,19.32164875,4.30%,449.23,11.01
+2026-02-14,Performance Max,sports footwear,Mobile,4637,194,2644.03,13,21104.52,4.18%,13.62902062,6.70%,203.39,11.01
+2026-02-14,Performance Max,running footwear,Mobile,2285,119,1623.57,6,5416.96,5.21%,13.64344538,5.04%,270.60,11.01
+2026-02-15,Search - Brand,brand shoes,Mobile,1588,170,1724.69,21,19976.9,10.71%,10.14523529,12.35%,82.13,11.01
+2026-02-15,Search - Brand,company shoes,Mobile,1276,116,1209.81,13,23303.74,9.09%,10.42939655,11.21%,93.06,11.01
+2026-02-15,Search - Brand,buy brand shoes,Desktop,605,59,694.2,7,12533.54,9.75%,11.76610169,11.86%,99.17,11.01
+2026-02-15,Search - Non Brand,running shoes,Desktop,1559,55,1198.77,3,4471.35,3.53%,21.79581818,5.45%,399.59,11.01
+2026-02-15,Search - Non Brand,best running shoes,Mobile,1961,126,2481.98,9,11395.12,6.43%,19.69825397,7.14%,275.78,11.01
+2026-02-15,Search - Non Brand,sports shoes,Mobile,1086,66,1098.11,3,5268.9,6.08%,16.6380303,4.55%,366.04,11.01
+2026-02-15,Search - Generic,shoes online,Mobile,2178,102,1851.79,5,6312.49,4.68%,18.15480392,4.90%,370.36,11.01
+2026-02-15,Search - Generic,buy shoes online,Tablet,2295,82,1635.08,2,2827.58,3.57%,19.94,2.44%,817.54,11.01
+2026-02-15,Search - Generic,affordable shoes,Mobile,2957,149,2665.49,5,8564.36,5.04%,17.88919463,3.36%,533.10,11.01
+2026-02-15,Display - Retargeting,retargeting shoes,Desktop,4969,121,1088.86,4,4948.37,2.44%,8.998842975,3.31%,272.22,11.01
+2026-02-15,Display - Retargeting,shoe visitors,Desktop,2886,66,485.92,3,4247.7,2.29%,7.362424242,4.55%,161.97,11.01
+2026-02-15,Performance Max,shoes shopping,Mobile,2107,102,1289.9,5,8433.32,4.84%,12.64607843,4.90%,257.98,11.01
+2026-02-15,Performance Max,sports footwear,Mobile,4235,105,2147.04,8,11716.77,2.48%,20.448,7.62%,268.38,11.01
+2026-02-15,Performance Max,running footwear,Desktop,3773,129,2148.11,6,6987.33,3.42%,16.6520155,4.65%,358.02,11.01
+2026-02-16,Search - Brand,brand shoes,Mobile,608,83,1018.38,11,17679.55,13.65%,12.26963855,13.25%,92.58,11.01
+2026-02-16,Search - Brand,company shoes,Mobile,655,82,744.68,8,10295.89,12.52%,9.081463415,9.76%,93.09,11.01
+2026-02-16,Search - Brand,buy brand shoes,Mobile,1370,186,1977.3,22,29218.62,13.58%,10.63064516,11.83%,89.88,11.01
+2026-02-16,Search - Non Brand,running shoes,Desktop,1505,63,1223.8,3,4360.85,4.19%,19.42539683,4.76%,407.93,11.01
+2026-02-16,Search - Non Brand,best running shoes,Desktop,1613,100,1660.42,6,6903.74,6.20%,16.6042,6.00%,276.74,11.01
+2026-02-16,Search - Non Brand,sports shoes,Desktop,1548,99,1691.79,4,5216.54,6.40%,17.08878788,4.04%,422.95,11.01
+2026-02-16,Search - Generic,shoes online,Mobile,3006,117,2489.83,6,6421.35,3.89%,21.28059829,5.13%,414.97,11.01
+2026-02-16,Search - Generic,buy shoes online,Tablet,2491,90,1945.56,3,4727.08,3.61%,21.61733333,3.33%,648.52,11.01
+2026-02-16,Search - Generic,affordable shoes,Mobile,1472,46,859.16,2,3303.12,3.13%,18.6773913,4.35%,429.58,11.01
+2026-02-16,Display - Retargeting,retargeting shoes,Tablet,2841,25,128.35,1,1372.26,0.88%,5.134,4.00%,128.35,11.01
+2026-02-16,Display - Retargeting,shoe visitors,Desktop,2726,41,288.95,1,1164.4,1.50%,7.047560976,2.44%,288.95,11.01
+2026-02-16,Performance Max,shoes shopping,Mobile,2670,91,1577.72,6,7114.77,3.41%,17.33758242,6.59%,262.95,11.01
+2026-02-16,Performance Max,sports footwear,Desktop,4990,229,3681.4,13,22381.29,4.59%,16.07598253,5.68%,283.18,11.01
+2026-02-16,Performance Max,running footwear,Mobile,3092,78,1450.22,5,7302.1,2.52%,18.5925641,6.41%,290.04,11.01
+2026-02-17,Search - Brand,brand shoes,Tablet,751,75,641.44,7,7944.61,9.99%,8.552533333,9.33%,91.63,11.01
+2026-02-17,Search - Brand,company shoes,Mobile,1108,150,1395.02,15,26036.51,13.54%,9.300133333,10.00%,93.00,11.01
+2026-02-17,Search - Brand,buy brand shoes,Mobile,636,60,778.26,5,6036.41,9.43%,12.971,8.33%,155.65,11.01
+2026-02-17,Search - Non Brand,running shoes,Mobile,2434,127,2312.23,7,10470.06,5.22%,18.20653543,5.51%,330.32,11.01
+2026-02-17,Search - Non Brand,best running shoes,Desktop,2283,126,3371.34,9,14232.09,5.52%,26.75666667,7.14%,374.59,11.01
+2026-02-17,Search - Non Brand,sports shoes,Mobile,1170,59,1548.43,3,4636.23,5.04%,26.24457627,5.08%,516.14,11.01
+2026-02-17,Search - Generic,shoes online,Desktop,1633,84,1924.45,2,3043.9,5.14%,22.91011905,2.38%,962.23,11.01
+2026-02-17,Search - Generic,buy shoes online,Mobile,2824,132,3073.31,5,8384.11,4.67%,23.28265152,3.79%,614.66,11.01
+2026-02-17,Search - Generic,affordable shoes,Desktop,2692,126,2315.56,4,5374.15,4.68%,18.37746032,3.17%,578.89,11.01
+2026-02-17,Display - Retargeting,retargeting shoes,Mobile,3447,70,659.8,3,3753.32,2.03%,9.425714286,4.29%,219.93,11.01
+2026-02-17,Display - Retargeting,shoe visitors,Mobile,3374,46,466.03,2,3476.8,1.36%,10.13108696,4.35%,233.02,11.01
+2026-02-17,Performance Max,shoes shopping,Desktop,4573,198,3642.46,11,15449.74,4.33%,18.39626263,5.56%,331.13,11.01
+2026-02-17,Performance Max,sports footwear,Tablet,4350,147,2845.9,6,5808.57,3.38%,19.35986395,4.08%,474.32,11.01
+2026-02-17,Performance Max,running footwear,Mobile,2242,132,1660.08,5,7176.81,5.89%,12.57636364,3.79%,332.02,11.01
+2026-02-18,Search - Brand,brand shoes,Desktop,1318,157,1840.99,13,13718.53,11.91%,11.72605096,8.28%,141.61,11.01
+2026-02-18,Search - Brand,company shoes,Mobile,1459,198,2718.77,27,30610,13.57%,13.73116162,13.64%,100.70,11.01
+2026-02-18,Search - Brand,buy brand shoes,Tablet,1173,97,811.83,11,14433.5,8.27%,8.369381443,11.34%,73.80,11.01
+2026-02-18,Search - Non Brand,running shoes,Mobile,1010,55,923.59,3,5123.91,5.45%,16.79254545,5.45%,307.86,11.01
+2026-02-18,Search - Non Brand,best running shoes,Desktop,921,47,919.35,2,3250.29,5.10%,19.5606383,4.26%,459.68,11.01
+2026-02-18,Search - Non Brand,sports shoes,Mobile,1501,60,1550.98,3,5164.81,4.00%,25.84966667,5.00%,516.99,11.01
+2026-02-18,Search - Generic,shoes online,Mobile,2749,100,2170.09,4,4984.6,3.64%,21.7009,4.00%,542.52,11.01
+2026-02-18,Search - Generic,buy shoes online,Mobile,2468,76,927.28,3,2906.73,3.08%,12.20105263,3.95%,309.09,11.01
+2026-02-18,Search - Generic,affordable shoes,Mobile,3153,81,1434.28,3,3135.29,2.57%,17.70716049,3.70%,478.09,11.01
+2026-02-18,Display - Retargeting,retargeting shoes,Desktop,4693,64,735.79,4,4406.34,1.36%,11.49671875,6.25%,183.95,11.01
+2026-02-18,Display - Retargeting,shoe visitors,Mobile,5970,109,1261.06,6,5814.74,1.83%,11.5693578,5.50%,210.18,11.01
+2026-02-18,Performance Max,shoes shopping,Mobile,3435,167,3554.13,7,8313.81,4.86%,21.28221557,4.19%,507.73,11.01
+2026-02-18,Performance Max,sports footwear,Mobile,4210,247,3786.36,19,26191.4,5.87%,15.32939271,7.69%,199.28,11.01
+2026-02-18,Performance Max,running footwear,Mobile,3756,103,1518.54,5,5205.66,2.74%,14.7431068,4.85%,303.71,11.01
+2026-02-19,Search - Brand,brand shoes,Desktop,928,86,1000,10,9861.56,9.27%,11.62790698,11.63%,100.00,11.01
+2026-02-19,Search - Brand,company shoes,Mobile,670,64,652.25,8,7561.54,9.55%,10.19140625,12.50%,81.53,11.01
+2026-02-19,Search - Brand,buy brand shoes,Mobile,602,71,881.02,7,11040.11,11.79%,12.40873239,9.86%,125.86,11.01
+2026-02-19,Search - Non Brand,running shoes,Mobile,2120,132,2663.36,7,11929.65,6.23%,20.1769697,5.30%,380.48,11.01
+2026-02-19,Search - Non Brand,best running shoes,Desktop,1249,67,1740.7,4,4964.55,5.36%,25.98059701,5.97%,435.18,11.01
+2026-02-19,Search - Non Brand,sports shoes,Desktop,1187,59,1076.37,3,3440.84,4.97%,18.24355932,5.08%,358.79,11.01
+2026-02-19,Search - Generic,shoes online,Desktop,2229,77,960.28,2,1811.48,3.45%,12.47116883,2.60%,480.14,11.01
+2026-02-19,Search - Generic,buy shoes online,Tablet,2611,90,1332.61,2,3342.94,3.45%,14.80677778,2.22%,666.31,11.01
+2026-02-19,Search - Generic,affordable shoes,Desktop,2514,134,2251.54,6,6836.01,5.33%,16.80253731,4.48%,375.26,11.01
+2026-02-19,Display - Retargeting,retargeting shoes,Tablet,4038,100,633.79,5,6439.43,2.48%,6.3379,5.00%,126.76,11.01
+2026-02-19,Display - Retargeting,shoe visitors,Mobile,3340,37,346.29,1,1176.49,1.11%,9.359189189,2.70%,346.29,11.01
+2026-02-19,Performance Max,shoes shopping,Mobile,1829,95,1098.77,6,7788.16,5.19%,11.566,6.32%,183.13,11.01
+2026-02-19,Performance Max,sports footwear,Desktop,2816,138,1943.94,11,10418.67,4.90%,14.08652174,7.97%,176.72,11.01
+2026-02-19,Performance Max,running footwear,Mobile,3895,119,1523.88,4,6605.81,3.06%,12.80571429,3.36%,380.97,11.01
+2026-02-20,Search - Brand,brand shoes,Tablet,1002,96,956.09,9,8391.03,9.58%,9.959270833,9.38%,106.23,11.01
+2026-02-20,Search - Brand,company shoes,Tablet,1518,125,1502.21,12,11109.45,8.23%,12.01768,9.60%,125.18,11.01
+2026-02-20,Search - Brand,buy brand shoes,Mobile,761,96,978.81,9,13751.5,12.61%,10.1959375,9.38%,108.76,11.01
+2026-02-20,Search - Non Brand,running shoes,Mobile,1898,66,1043.1,4,5637.86,3.48%,15.80454545,6.06%,260.78,11.01
+2026-02-20,Search - Non Brand,best running shoes,Desktop,1602,77,1705.42,3,3850.53,4.81%,22.14831169,3.90%,568.47,11.01
+2026-02-20,Search - Non Brand,sports shoes,Desktop,916,39,746,2,1957.66,4.26%,19.12820513,5.13%,373.00,11.01
+2026-02-20,Search - Generic,shoes online,Mobile,2003,77,1235.81,3,2925.52,3.84%,16.04948052,3.90%,411.94,11.01
+2026-02-20,Search - Generic,buy shoes online,Mobile,2169,97,2177.42,4,6219.11,4.47%,22.44762887,4.12%,544.36,11.01
+2026-02-20,Search - Generic,affordable shoes,Mobile,2654,108,1505.13,4,6499.56,4.07%,13.93638889,3.70%,376.28,11.01
+2026-02-20,Display - Retargeting,retargeting shoes,Desktop,5559,96,973.18,4,5067.78,1.73%,10.13729167,4.17%,243.30,11.01
+2026-02-20,Display - Retargeting,shoe visitors,Mobile,5717,51,267.38,2,3054.89,0.89%,5.242745098,3.92%,133.69,11.01
+2026-02-20,Performance Max,shoes shopping,Mobile,2629,155,2191.36,8,9445.77,5.90%,14.13780645,5.16%,273.92,11.01
+2026-02-20,Performance Max,sports footwear,Mobile,4858,191,2461.3,14,23008.42,3.93%,12.88638743,7.33%,175.81,11.01
+2026-02-20,Performance Max,running footwear,Desktop,2187,62,653.7,4,5526.55,2.83%,10.54354839,6.45%,163.43,11.01
+2026-02-21,Search - Brand,brand shoes,Mobile,1488,207,1699.5,22,29791.46,13.91%,8.210144928,10.63%,77.25,11.01
+2026-02-21,Search - Brand,company shoes,Mobile,989,126,1589.61,14,23512.88,12.74%,12.61595238,11.11%,113.54,11.01
+2026-02-21,Search - Brand,buy brand shoes,Mobile,787,92,1000.81,9,10775.31,11.69%,10.87836957,9.78%,111.20,11.01
+2026-02-21,Search - Non Brand,running shoes,Mobile,1043,60,918.36,3,3453.13,5.75%,15.306,5.00%,306.12,11.01
+2026-02-21,Search - Non Brand,best running shoes,Mobile,1240,77,1171.22,5,4680.62,6.21%,15.21064935,6.49%,234.24,11.01
+2026-02-21,Search - Non Brand,sports shoes,Desktop,2271,94,2206.86,6,9673.9,4.14%,23.47723404,6.38%,367.81,11.01
+2026-02-21,Search - Generic,shoes online,Desktop,2995,84,1134.96,4,6025.82,2.80%,13.51142857,4.76%,283.74,11.01
+2026-02-21,Search - Generic,buy shoes online,Desktop,1211,35,793.62,1,1589.25,2.89%,22.67485714,2.86%,793.62,11.01
+2026-02-21,Search - Generic,affordable shoes,Mobile,1893,71,1087.09,3,3310.94,3.75%,15.31112676,4.23%,362.36,11.01
+2026-02-21,Display - Retargeting,retargeting shoes,Desktop,3307,44,423.63,2,2251.94,1.33%,9.627954545,4.55%,211.82,11.01
+2026-02-21,Display - Retargeting,shoe visitors,Desktop,3760,68,744.34,2,3121.47,1.81%,10.94617647,2.94%,372.17,11.01
+2026-02-21,Performance Max,shoes shopping,Mobile,3297,150,2240.47,6,5550.36,4.55%,14.93646667,4.00%,373.41,11.01
+2026-02-21,Performance Max,sports footwear,Desktop,4352,148,1529.47,10,12837.59,3.40%,10.33425676,6.76%,152.95,11.01
+2026-02-21,Performance Max,running footwear,Mobile,3837,135,2425.4,11,10399.13,3.52%,17.96592593,8.15%,220.49,11.01
+2026-02-22,Search - Brand,brand shoes,Desktop,624,50,526.96,5,8279.19,8.01%,10.5392,10.00%,105.39,11.01
+2026-02-22,Search - Brand,company shoes,Mobile,1173,158,1713.69,13,20062.21,13.47%,10.84613924,8.23%,131.82,11.01
+2026-02-22,Search - Brand,buy brand shoes,Mobile,705,89,1331.52,10,11770.98,12.62%,14.96089888,11.24%,133.15,11.01
+2026-02-22,Search - Non Brand,running shoes,Desktop,1047,71,1338.05,3,3434.28,6.78%,18.84577465,4.23%,446.02,11.01
+2026-02-22,Search - Non Brand,best running shoes,Mobile,2375,110,1832.72,6,5629.34,4.63%,16.66109091,5.45%,305.45,11.01
+2026-02-22,Search - Non Brand,sports shoes,Desktop,2260,131,2912.85,7,7147.83,5.80%,22.23549618,5.34%,416.12,11.01
+2026-02-22,Search - Generic,shoes online,Mobile,1880,72,1295.11,2,3409.68,3.83%,17.98763889,2.78%,647.56,11.01
+2026-02-22,Search - Generic,buy shoes online,Desktop,1967,95,1274.77,2,3081.85,4.83%,13.41863158,2.11%,637.39,11.01
+2026-02-22,Search - Generic,affordable shoes,Mobile,1282,37,484.89,1,1704.96,2.89%,13.10513514,2.70%,484.89,11.01
+2026-02-22,Display - Retargeting,retargeting shoes,Desktop,4168,69,386.08,3,3725.94,1.66%,5.595362319,4.35%,128.69,11.01
+2026-02-22,Display - Retargeting,shoe visitors,Desktop,3007,35,270.53,1,1024.21,1.16%,7.729428571,2.86%,270.53,11.01
+2026-02-22,Performance Max,shoes shopping,Mobile,3758,223,3418.42,14,23607.59,5.93%,15.32923767,6.28%,244.17,11.01
+2026-02-22,Performance Max,sports footwear,Tablet,3381,139,1923.81,8,9491.79,4.11%,13.84035971,5.76%,240.48,11.01
+2026-02-22,Performance Max,running footwear,Mobile,2651,129,1777.99,6,8814.94,4.87%,13.78286822,4.65%,296.33,11.01
+2026-02-23,Search - Brand,brand shoes,Mobile,711,86,1141.59,11,14849.59,12.10%,13.27430233,12.79%,103.78,11.01
+2026-02-23,Search - Brand,company shoes,Desktop,1184,150,1907.39,18,21181.98,12.67%,12.71593333,12.00%,105.97,11.01
+2026-02-23,Search - Brand,buy brand shoes,Mobile,1376,180,1687.27,15,26506.98,13.08%,9.373722222,8.33%,112.48,11.01
+2026-02-23,Search - Non Brand,running shoes,Mobile,1949,88,1637.85,6,8920.26,4.52%,18.61193182,6.82%,272.98,11.01
+2026-02-23,Search - Non Brand,best running shoes,Desktop,1334,74,1633.66,3,4421.99,5.55%,22.07648649,4.05%,544.55,11.01
+2026-02-23,Search - Non Brand,sports shoes,Desktop,1705,90,1667.99,5,7193.68,5.28%,18.53322222,5.56%,333.60,11.01
+2026-02-23,Search - Generic,shoes online,Desktop,2443,126,2736.61,5,7786,5.16%,21.71912698,3.97%,547.32,11.01
+2026-02-23,Search - Generic,buy shoes online,Mobile,1466,76,1820.87,3,4780.21,5.18%,23.95881579,3.95%,606.96,11.01
+2026-02-23,Search - Generic,affordable shoes,Mobile,2786,145,1776.43,4,3804.77,5.20%,12.25124138,2.76%,444.11,11.01
+2026-02-23,Display - Retargeting,retargeting shoes,Desktop,2617,34,400.04,1,1737.58,1.30%,11.76588235,2.94%,400.04,11.01
+2026-02-23,Display - Retargeting,shoe visitors,Desktop,4157,62,715.67,2,2016.81,1.49%,11.54306452,3.23%,357.84,11.01
+2026-02-23,Performance Max,shoes shopping,Mobile,4214,156,3087.12,9,8721.45,3.70%,19.78923077,5.77%,343.01,11.01
+2026-02-23,Performance Max,sports footwear,Mobile,2597,110,1240.37,5,8734.72,4.24%,11.27609091,4.55%,248.07,11.01
+2026-02-23,Performance Max,running footwear,Desktop,2421,135,2022.02,8,11949.77,5.58%,14.97792593,5.93%,252.75,11.01
+2026-02-24,Search - Brand,brand shoes,Mobile,743,77,861.45,8,12459.55,10.36%,11.18766234,10.39%,107.68,11.01
+2026-02-24,Search - Brand,company shoes,Mobile,1508,134,1519.82,15,21353.44,8.89%,11.3419403,11.19%,101.32,11.01
+2026-02-24,Search - Brand,buy brand shoes,Mobile,1319,129,1178.77,15,14014.17,9.78%,9.137751938,11.63%,78.58,11.01
+2026-02-24,Search - Non Brand,running shoes,Desktop,1401,51,1131.22,3,5054.17,3.64%,22.18078431,5.88%,377.07,11.01
+2026-02-24,Search - Non Brand,best running shoes,Mobile,1819,114,2510.69,5,7046.33,6.27%,22.02359649,4.39%,502.14,11.01
+2026-02-24,Search - Non Brand,sports shoes,Desktop,2079,94,1585.32,4,5157.98,4.52%,16.86510638,4.26%,396.33,11.01
+2026-02-24,Search - Generic,shoes online,Mobile,2752,112,1772.9,4,5408.97,4.07%,15.82946429,3.57%,443.23,11.01
+2026-02-24,Search - Generic,buy shoes online,Mobile,2501,98,1916.99,4,6420.49,3.92%,19.56112245,4.08%,479.25,11.01
+2026-02-24,Search - Generic,affordable shoes,Mobile,2678,121,1921.14,6,7158.7,4.52%,15.87719008,4.96%,320.19,11.01
+2026-02-24,Display - Retargeting,retargeting shoes,Mobile,5615,48,376.22,2,2845.16,0.85%,7.837916667,4.17%,188.11,11.01
+2026-02-24,Display - Retargeting,shoe visitors,Tablet,6332,147,888.47,9,13105.25,2.32%,6.044013605,6.12%,98.72,11.01
+2026-02-24,Performance Max,shoes shopping,Mobile,3069,85,1680.67,4,4075.85,2.77%,19.77258824,4.71%,420.17,11.01
+2026-02-24,Performance Max,sports footwear,Mobile,3515,90,1025.78,4,4281.42,2.56%,11.39755556,4.44%,256.45,11.01
+2026-02-24,Performance Max,running footwear,Mobile,2221,72,1102.39,3,4915.32,3.24%,15.31097222,4.17%,367.46,11.01
+2026-02-25,Search - Brand,brand shoes,Desktop,1221,117,1348.4,9,9867.21,9.58%,11.52478632,7.69%,149.82,11.01
+2026-02-25,Search - Brand,company shoes,Tablet,1548,165,1336.83,15,25194.95,10.66%,8.102,9.09%,89.12,11.01
+2026-02-25,Search - Brand,buy brand shoes,Mobile,723,67,829.43,7,7464.48,9.27%,12.37955224,10.45%,118.49,11.01
+2026-02-25,Search - Non Brand,running shoes,Mobile,1626,101,1887.06,7,9720.89,6.21%,18.68376238,6.93%,269.58,11.01
+2026-02-25,Search - Non Brand,best running shoes,Mobile,1824,64,1078.94,4,4478.98,3.51%,16.8584375,6.25%,269.74,11.01
+2026-02-25,Search - Non Brand,sports shoes,Mobile,2319,113,2446.7,6,7467.03,4.87%,21.65221239,5.31%,407.78,11.01
+2026-02-25,Search - Generic,shoes online,Desktop,1539,60,725.28,1,1397.96,3.90%,12.088,1.67%,725.28,11.01
+2026-02-25,Search - Generic,buy shoes online,Mobile,2418,124,2318.12,6,5662.95,5.13%,18.69451613,4.84%,386.35,11.01
+2026-02-25,Search - Generic,affordable shoes,Mobile,2837,140,3196.64,5,6530.37,4.93%,22.83314286,3.57%,639.33,11.01
+2026-02-25,Display - Retargeting,retargeting shoes,Mobile,3731,83,587.33,3,3158.7,2.22%,7.07626506,3.61%,195.78,11.01
+2026-02-25,Display - Retargeting,shoe visitors,Mobile,4189,87,849.46,3,2859.59,2.08%,9.763908046,3.45%,283.15,11.01
+2026-02-25,Performance Max,shoes shopping,Desktop,4812,280,3278.99,16,22388.14,5.82%,11.71067857,5.71%,204.94,11.01
+2026-02-25,Performance Max,sports footwear,Mobile,3142,152,2690.68,9,12066.12,4.84%,17.70184211,5.92%,298.96,11.01
+2026-02-25,Performance Max,running footwear,Mobile,2267,102,1047.2,9,8435.57,4.50%,10.26666667,8.82%,116.36,11.01
+2026-02-26,Search - Brand,brand shoes,Tablet,1105,120,1102.38,9,13101.99,10.86%,9.1865,7.50%,122.49,11.01
+2026-02-26,Search - Brand,company shoes,Mobile,1312,142,2052.9,11,12677.95,10.82%,14.45704225,7.75%,186.63,11.01
+2026-02-26,Search - Brand,buy brand shoes,Mobile,534,53,678.99,7,10900.53,9.93%,12.81113208,13.21%,97.00,11.01
+2026-02-26,Search - Non Brand,running shoes,Mobile,1604,79,2189.63,4,6476.97,4.93%,27.71683544,5.06%,547.41,11.01
+2026-02-26,Search - Non Brand,best running shoes,Mobile,1338,59,1446.11,3,4109.09,4.41%,24.51033898,5.08%,482.04,11.01
+2026-02-26,Search - Non Brand,sports shoes,Mobile,2049,75,1799.75,3,3822.71,3.66%,23.99666667,4.00%,599.92,11.01
+2026-02-26,Search - Generic,shoes online,Mobile,3068,133,2503.41,3,4408.57,4.34%,18.82263158,2.26%,834.47,11.01
+2026-02-26,Search - Generic,buy shoes online,Desktop,1884,54,750.86,2,3383.28,2.87%,13.90481481,3.70%,375.43,11.01
+2026-02-26,Search - Generic,affordable shoes,Desktop,3144,117,1901.55,3,4673.37,3.72%,16.2525641,2.56%,633.85,11.01
+2026-02-26,Display - Retargeting,retargeting shoes,Desktop,3875,54,494.45,2,2090.62,1.39%,9.156481481,3.70%,247.23,11.01
+2026-02-26,Display - Retargeting,shoe visitors,Mobile,3418,45,295.75,1,1644.75,1.32%,6.572222222,2.22%,295.75,11.01
+2026-02-26,Performance Max,shoes shopping,Mobile,2958,154,2582.07,8,12203.66,5.21%,16.76668831,5.19%,322.76,11.01
+2026-02-26,Performance Max,sports footwear,Mobile,4380,222,3845.33,14,14278.09,5.07%,17.32130631,6.31%,274.67,11.01
+2026-02-26,Performance Max,running footwear,Mobile,4476,121,2217.71,5,5935.7,2.70%,18.32818182,4.13%,443.54,11.01
+2026-02-27,Search - Brand,brand shoes,Mobile,748,70,604.74,6,5965.25,9.36%,8.639142857,8.57%,100.79,11.01
+2026-02-27,Search - Brand,company shoes,Mobile,645,79,831.99,6,6769.51,12.25%,10.53151899,7.59%,138.67,11.01
+2026-02-27,Search - Brand,buy brand shoes,Desktop,652,53,743.68,6,10209.56,8.13%,14.03169811,11.32%,123.95,11.01
+2026-02-27,Search - Non Brand,running shoes,Mobile,1622,91,1714.87,4,4778.72,5.61%,18.84472527,4.40%,428.72,11.01
+2026-02-27,Search - Non Brand,best running shoes,Mobile,1771,77,1461.72,4,5716.77,4.35%,18.98337662,5.19%,365.43,11.01
+2026-02-27,Search - Non Brand,sports shoes,Mobile,1772,67,1081.46,3,4098.81,3.78%,16.14119403,4.48%,360.49,11.01
+2026-02-27,Search - Generic,shoes online,Mobile,2155,54,881.52,2,2497.41,2.51%,16.32444444,3.70%,440.76,11.01
+2026-02-27,Search - Generic,buy shoes online,Desktop,1820,89,2064.18,2,2076.81,4.89%,23.19303371,2.25%,"1,032.09",11.01
+2026-02-27,Search - Generic,affordable shoes,Desktop,1446,64,1388.33,3,4903.41,4.43%,21.69265625,4.69%,462.78,11.01
+2026-02-27,Display - Retargeting,retargeting shoes,Mobile,6192,125,876.32,8,7554.39,2.02%,7.01056,6.40%,109.54,11.01
+2026-02-27,Display - Retargeting,shoe visitors,Mobile,3020,31,155.2,2,1844.31,1.03%,5.006451613,6.45%,77.60,11.01
+2026-02-27,Performance Max,shoes shopping,Mobile,2452,119,1531.39,9,14256.04,4.85%,12.86882353,7.56%,170.15,11.01
+2026-02-27,Performance Max,sports footwear,Mobile,2371,76,1650.62,5,8705.45,3.21%,21.71868421,6.58%,330.12,11.01
+2026-02-27,Performance Max,running footwear,Mobile,1978,110,1299.81,5,5978.51,5.56%,11.81645455,4.55%,259.96,11.01
+2026-02-28,Search - Brand,brand shoes,Mobile,992,119,1559.52,13,14119.77,12.00%,13.10521008,10.92%,119.96,11.01
+2026-02-28,Search - Brand,company shoes,Mobile,1197,106,1001.28,10,14724.62,8.86%,9.446037736,9.43%,100.13,11.01
+2026-02-28,Search - Brand,buy brand shoes,Mobile,1455,139,1305.27,17,29211.57,9.55%,9.390431655,12.23%,76.78,11.01
+2026-02-28,Search - Non Brand,running shoes,Mobile,1116,51,1272.32,2,2983.89,4.57%,24.94745098,3.92%,636.16,11.01
+2026-02-28,Search - Non Brand,best running shoes,Desktop,2465,115,1818.33,7,6986.79,4.67%,15.81156522,6.09%,259.76,11.01
+2026-02-28,Search - Non Brand,sports shoes,Mobile,2423,125,2762.13,9,15157.65,5.16%,22.09704,7.20%,306.90,11.01
+2026-02-28,Search - Generic,shoes online,Desktop,1747,51,1034.48,2,3028.57,2.92%,20.28392157,3.92%,517.24,11.01
+2026-02-28,Search - Generic,buy shoes online,Mobile,3072,138,2039,4,4701.77,4.49%,14.77536232,2.90%,509.75,11.01
+2026-02-28,Search - Generic,affordable shoes,Mobile,2298,116,1583.12,6,7175.64,5.05%,13.64758621,5.17%,263.85,11.01
+2026-02-28,Display - Retargeting,retargeting shoes,Desktop,5793,139,1542.73,6,9629.36,2.40%,11.09877698,4.32%,257.12,11.01
+2026-02-28,Display - Retargeting,shoe visitors,Desktop,4144,82,835.9,4,4508.33,1.98%,10.19390244,4.88%,208.98,11.01
+2026-02-28,Performance Max,shoes shopping,Desktop,4084,109,2028.44,6,9985.13,2.67%,18.60954128,5.50%,338.07,11.01
+2026-02-28,Performance Max,sports footwear,Mobile,2946,159,2637.32,7,10838.42,5.40%,16.58691824,4.40%,376.76,11.01
+2026-02-28,Performance Max,running footwear,Mobile,2182,90,1756.51,8,13913.92,4.12%,19.51677778,8.89%,219.56,11.01
+2026-03-01,Search - Brand,brand shoes,Tablet,1110,144,1828.38,17,20853.64,12.97%,12.69708333,11.81%,107.55,11.01
+2026-03-01,Search - Brand,company shoes,Desktop,1547,136,1670.63,13,15515.46,8.79%,12.28404412,9.56%,128.51,11.01
+2026-03-01,Search - Brand,buy brand shoes,Mobile,1550,187,2322.47,17,19106.51,12.06%,12.41962567,9.09%,136.62,11.01
+2026-03-01,Search - Non Brand,running shoes,Tablet,2284,90,2493.78,5,8979.63,3.94%,27.70866667,5.56%,498.76,11.01
+2026-03-01,Search - Non Brand,best running shoes,Desktop,1680,116,2296.66,6,7258.09,6.90%,19.7987931,5.17%,382.78,11.01
+2026-03-01,Search - Non Brand,sports shoes,Mobile,1401,71,1095.71,3,3822.83,5.07%,15.43253521,4.23%,365.24,11.01
+2026-03-01,Search - Generic,shoes online,Mobile,2570,83,1069.07,3,4307.49,3.23%,12.88036145,3.61%,356.36,11.01
+2026-03-01,Search - Generic,buy shoes online,Mobile,1796,67,1461.37,3,5003.75,3.73%,21.81149254,4.48%,487.12,11.01
+2026-03-01,Search - Generic,affordable shoes,Desktop,2138,82,1236.54,3,4084.76,3.84%,15.0797561,3.66%,412.18,11.01
+2026-03-01,Display - Retargeting,retargeting shoes,Mobile,5961,79,862.65,3,2704.44,1.33%,10.91962025,3.80%,287.55,11.01
+2026-03-01,Display - Retargeting,shoe visitors,Mobile,5736,65,515.51,2,1800.41,1.13%,7.930923077,3.08%,257.76,11.01
+2026-03-01,Performance Max,shoes shopping,Desktop,4679,163,3238.28,12,18714.88,3.48%,19.86674847,7.36%,269.86,11.01
+2026-03-01,Performance Max,sports footwear,Desktop,4174,240,3639.94,11,14972.69,5.75%,15.16641667,4.58%,330.90,11.01
+2026-03-01,Performance Max,running footwear,Mobile,3506,178,3298.7,9,14169.97,5.08%,18.53202247,5.06%,366.52,11.01
+2026-03-02,Search - Brand,brand shoes,Desktop,817,76,636.64,6,5610.37,9.30%,8.376842105,7.89%,106.11,11.01
+2026-03-02,Search - Brand,company shoes,Mobile,1541,165,2173.65,19,31037.73,10.71%,13.17363636,11.52%,114.40,11.01
+2026-03-02,Search - Brand,buy brand shoes,Desktop,1157,152,1226.54,19,24978.54,13.14%,8.069342105,12.50%,64.55,11.01
+2026-03-02,Search - Non Brand,running shoes,Tablet,1147,53,1182.51,2,3208.5,4.62%,22.31150943,3.77%,591.26,11.01
+2026-03-02,Search - Non Brand,best running shoes,Desktop,951,62,1145.26,3,5018.66,6.52%,18.47193548,4.84%,381.75,11.01
+2026-03-02,Search - Non Brand,sports shoes,Mobile,2221,95,2436.3,5,8223.86,4.28%,25.64526316,5.26%,487.26,11.01
+2026-03-02,Search - Generic,shoes online,Mobile,2288,122,1664.6,5,5332.14,5.33%,13.6442623,4.10%,332.92,11.01
+2026-03-02,Search - Generic,buy shoes online,Mobile,2920,98,1666.86,3,5064.94,3.36%,17.00877551,3.06%,555.62,11.01
+2026-03-02,Search - Generic,affordable shoes,Desktop,2636,124,2287.12,6,7232.34,4.70%,18.44451613,4.84%,381.19,11.01
+2026-03-02,Display - Retargeting,retargeting shoes,Desktop,2621,34,246.26,1,1604.85,1.30%,7.242941176,2.94%,246.26,11.01
+2026-03-02,Display - Retargeting,shoe visitors,Mobile,6139,78,568.15,2,3169.59,1.27%,7.283974359,2.56%,284.08,11.01
+2026-03-02,Performance Max,shoes shopping,Mobile,4700,207,2263.4,18,20200.77,4.40%,10.93429952,8.70%,125.74,11.01
+2026-03-02,Performance Max,sports footwear,Desktop,2291,92,1453.07,4,4016.01,4.02%,15.79423913,4.35%,363.27,11.01
+2026-03-02,Performance Max,running footwear,Desktop,3527,200,3967.1,16,17268.76,5.67%,19.8355,8.00%,247.94,11.01
+2026-03-03,Search - Brand,brand shoes,Mobile,1313,180,2390.72,19,27226.99,13.71%,13.28177778,10.56%,125.83,11.01
+2026-03-03,Search - Brand,company shoes,Desktop,933,92,1060.15,11,17220.75,9.86%,11.52336957,11.96%,96.38,11.01
+2026-03-03,Search - Brand,buy brand shoes,Desktop,937,81,875.65,10,10984.58,8.64%,10.81049383,12.35%,87.57,11.01
+2026-03-03,Search - Non Brand,running shoes,Mobile,1434,63,1727.68,4,4868.38,4.39%,27.42349206,6.35%,431.92,11.01
+2026-03-03,Search - Non Brand,best running shoes,Mobile,1520,98,1617.56,6,8119.92,6.45%,16.50571429,6.12%,269.59,11.01
+2026-03-03,Search - Non Brand,sports shoes,Desktop,1747,121,2415.28,8,9666.66,6.93%,19.96099174,6.61%,301.91,11.01
+2026-03-03,Search - Generic,shoes online,Desktop,3078,135,2349.46,5,7855.73,4.39%,17.40340741,3.70%,469.89,11.01
+2026-03-03,Search - Generic,buy shoes online,Desktop,1486,73,936.48,2,2364.67,4.91%,12.82849315,2.74%,468.24,11.01
+2026-03-03,Search - Generic,affordable shoes,Desktop,2326,101,2211.67,4,5586.97,4.34%,21.89772277,3.96%,552.92,11.01
+2026-03-03,Display - Retargeting,retargeting shoes,Mobile,5668,64,426.39,2,2957.03,1.13%,6.66234375,3.13%,213.20,11.01
+2026-03-03,Display - Retargeting,shoe visitors,Desktop,5100,86,887.11,5,5369.22,1.69%,10.31523256,5.81%,177.42,11.01
+2026-03-03,Performance Max,shoes shopping,Mobile,3265,102,1154.47,8,9669.09,3.12%,11.31833333,7.84%,144.31,11.01
+2026-03-03,Performance Max,sports footwear,Desktop,4294,193,3907.06,14,17140.96,4.49%,20.2438342,7.25%,279.08,11.01
+2026-03-03,Performance Max,running footwear,Mobile,1840,51,600.06,2,1961.57,2.77%,11.76588235,3.92%,300.03,11.01
+2026-03-04,Search - Brand,brand shoes,Desktop,1388,131,1792.9,13,13004.41,9.44%,13.68625954,9.92%,137.92,11.01
+2026-03-04,Search - Brand,company shoes,Mobile,667,81,784.2,8,9233.05,12.14%,9.681481481,9.88%,98.03,11.01
+2026-03-04,Search - Brand,buy brand shoes,Mobile,1412,129,1182.11,17,20315.92,9.14%,9.163643411,13.18%,69.54,11.01
+2026-03-04,Search - Non Brand,running shoes,Mobile,2356,91,1369.54,5,7124.08,3.86%,15.04989011,5.49%,273.91,11.01
+2026-03-04,Search - Non Brand,best running shoes,Mobile,1164,53,1138.95,2,3370.73,4.55%,21.48962264,3.77%,569.48,11.01
+2026-03-04,Search - Non Brand,sports shoes,Mobile,1437,71,1380.79,5,6501.84,4.94%,19.44774648,7.04%,276.16,11.01
+2026-03-04,Search - Generic,shoes online,Mobile,1649,86,1603.27,2,2575.54,5.22%,18.64267442,2.33%,801.64,11.01
+2026-03-04,Search - Generic,buy shoes online,Mobile,1842,70,1552.72,2,3229.08,3.80%,22.18171429,2.86%,776.36,11.01
+2026-03-04,Search - Generic,affordable shoes,Tablet,2998,105,1946.19,2,3140.69,3.50%,18.53514286,1.90%,973.10,11.01
+2026-03-04,Display - Retargeting,retargeting shoes,Mobile,6108,90,874.47,4,6296.27,1.47%,9.716333333,4.44%,218.62,11.01
+2026-03-04,Display - Retargeting,shoe visitors,Mobile,4435,71,683.87,3,3004.68,1.60%,9.631971831,4.23%,227.96,11.01
+2026-03-04,Performance Max,shoes shopping,Mobile,2337,60,873.95,2,2756.44,2.57%,14.56583333,3.33%,436.98,11.01
+2026-03-04,Performance Max,sports footwear,Mobile,3337,133,2088.26,11,15097.99,3.99%,15.70120301,8.27%,189.84,11.01
+2026-03-04,Performance Max,running footwear,Desktop,3551,173,3114.13,11,14144.77,4.87%,18.00075145,6.36%,283.10,11.01
+2026-03-05,Search - Brand,brand shoes,Mobile,1245,172,1667.79,20,33103.79,13.82%,9.696453488,11.63%,83.39,11.01
+2026-03-05,Search - Brand,company shoes,Mobile,1095,143,2083.65,15,22961.69,13.06%,14.57097902,10.49%,138.91,11.01
+2026-03-05,Search - Brand,buy brand shoes,Desktop,577,66,685.84,7,6731.18,11.44%,10.39151515,10.61%,97.98,11.01
+2026-03-05,Search - Non Brand,running shoes,Desktop,1177,45,1167.63,2,2386.48,3.82%,25.94733333,4.44%,583.82,11.01
+2026-03-05,Search - Non Brand,best running shoes,Mobile,1379,89,1728.39,6,5875.93,6.45%,19.42011236,6.74%,288.07,11.01
+2026-03-05,Search - Non Brand,sports shoes,Desktop,1342,78,1447.96,5,7829.41,5.81%,18.56358974,6.41%,289.59,11.01
+2026-03-05,Search - Generic,shoes online,Desktop,2232,98,1407.07,3,2812.04,4.39%,14.35785714,3.06%,469.02,11.01
+2026-03-05,Search - Generic,buy shoes online,Mobile,2490,114,2638.32,5,5878.21,4.58%,23.14315789,4.39%,527.66,11.01
+2026-03-05,Search - Generic,affordable shoes,Mobile,1977,104,1906.43,3,2842.63,5.26%,18.33105769,2.88%,635.48,11.01
+2026-03-05,Display - Retargeting,retargeting shoes,Desktop,4180,89,950.61,4,3806.32,2.13%,10.68101124,4.49%,237.65,11.01
+2026-03-05,Display - Retargeting,shoe visitors,Mobile,3365,48,447.38,3,4664.6,1.43%,9.320416667,6.25%,149.13,11.01
+2026-03-05,Performance Max,shoes shopping,Tablet,2904,145,1769.79,8,10707.93,4.99%,12.20544828,5.52%,221.22,11.01
+2026-03-05,Performance Max,sports footwear,Mobile,4499,189,3088.99,10,13673.81,4.20%,16.34386243,5.29%,308.90,11.01
+2026-03-05,Performance Max,running footwear,Mobile,4059,138,2662.44,8,10848.14,3.40%,19.29304348,5.80%,332.81,11.01
+2026-03-06,Search - Brand,brand shoes,Desktop,1480,189,1693.05,15,25560.96,12.77%,8.957936508,7.94%,112.87,11.01
+2026-03-06,Search - Brand,company shoes,Mobile,1404,139,1829.23,11,14600.21,9.90%,13.15992806,7.91%,166.29,11.01
+2026-03-06,Search - Brand,buy brand shoes,Mobile,877,72,890.25,6,7152.89,8.21%,12.36458333,8.33%,148.38,11.01
+2026-03-06,Search - Non Brand,running shoes,Desktop,2171,89,1660.52,5,6639.24,4.10%,18.65752809,5.62%,332.10,11.01
+2026-03-06,Search - Non Brand,best running shoes,Desktop,1631,63,1630.89,3,3226.39,3.86%,25.88714286,4.76%,543.63,11.01
+2026-03-06,Search - Non Brand,sports shoes,Mobile,2103,101,2803.29,6,9676.45,4.80%,27.75534653,5.94%,467.22,11.01
+2026-03-06,Search - Generic,shoes online,Mobile,1431,71,952.51,1,1294.11,4.96%,13.4156338,1.41%,952.51,11.01
+2026-03-06,Search - Generic,buy shoes online,Desktop,1729,48,802.52,2,3349.44,2.78%,16.71916667,4.17%,401.26,11.01
+2026-03-06,Search - Generic,affordable shoes,Mobile,1601,55,868.25,1,1230.12,3.44%,15.78636364,1.82%,868.25,11.01
+2026-03-06,Display - Retargeting,retargeting shoes,Mobile,2935,73,808.83,3,4094.89,2.49%,11.07986301,4.11%,269.61,11.01
+2026-03-06,Display - Retargeting,shoe visitors,Mobile,4124,52,489.6,2,2667.63,1.26%,9.415384615,3.85%,244.80,11.01
+2026-03-06,Performance Max,shoes shopping,Desktop,3543,128,2700.25,5,6685.35,3.61%,21.09570313,3.91%,540.05,11.01
+2026-03-06,Performance Max,sports footwear,Desktop,1804,55,592.16,3,3294.86,3.05%,10.76654545,5.45%,197.39,11.01
+2026-03-06,Performance Max,running footwear,Mobile,4545,195,2183.02,7,12371.22,4.29%,11.19497436,3.59%,311.86,11.01
+2026-03-07,Search - Brand,brand shoes,Mobile,1481,180,1453.29,18,29985.42,12.15%,8.073833333,10.00%,80.74,11.01
+2026-03-07,Search - Brand,company shoes,Mobile,1435,179,2436.95,16,22137.7,12.47%,13.61424581,8.94%,152.31,11.01
+2026-03-07,Search - Brand,buy brand shoes,Mobile,1344,129,1317.54,16,21259.04,9.60%,10.21348837,12.40%,82.35,11.01
+2026-03-07,Search - Non Brand,running shoes,Desktop,1823,106,2004.73,5,7904.03,5.81%,18.91254717,4.72%,400.95,11.01
+2026-03-07,Search - Non Brand,best running shoes,Mobile,910,54,1472.83,4,5221,5.93%,27.27462963,7.41%,368.21,11.01
+2026-03-07,Search - Non Brand,sports shoes,Mobile,1908,132,2338.81,6,6499.09,6.92%,17.71825758,4.55%,389.80,11.01
+2026-03-07,Search - Generic,shoes online,Desktop,1267,63,1367.28,2,1815.8,4.97%,21.70285714,3.17%,683.64,11.01
+2026-03-07,Search - Generic,buy shoes online,Mobile,1455,75,978.04,3,5165.72,5.15%,13.04053333,4.00%,326.01,11.01
+2026-03-07,Search - Generic,affordable shoes,Mobile,2535,72,1708.1,2,2601.49,2.84%,23.72361111,2.78%,854.05,11.01
+2026-03-07,Display - Retargeting,retargeting shoes,Mobile,3069,43,497.39,1,1198.96,1.40%,11.5672093,2.33%,497.39,11.01
+2026-03-07,Display - Retargeting,shoe visitors,Desktop,3723,88,1054.47,3,3336.09,2.36%,11.98261364,3.41%,351.49,11.01
+2026-03-07,Performance Max,shoes shopping,Mobile,2020,77,1031.28,4,7138.61,3.81%,13.39324675,5.19%,257.82,11.01
+2026-03-07,Performance Max,sports footwear,Desktop,2603,154,2237.07,12,15492.93,5.92%,14.52642857,7.79%,186.42,11.01
+2026-03-07,Performance Max,running footwear,Desktop,2457,125,2063.86,9,10319.31,5.09%,16.51088,7.20%,229.32,11.01
+2026-03-08,Search - Brand,brand shoes,Mobile,928,87,873.64,11,12180.83,9.38%,10.04183908,12.64%,79.42,11.01
+2026-03-08,Search - Brand,company shoes,Mobile,1363,138,1490.38,11,15674.74,10.12%,10.79985507,7.97%,135.49,11.01
+2026-03-08,Search - Brand,buy brand shoes,Desktop,1060,106,1438.38,8,9232.66,10.00%,13.56962264,7.55%,179.80,11.01
+2026-03-08,Search - Non Brand,running shoes,Mobile,1114,39,935.7,2,1869.12,3.50%,23.99230769,5.13%,467.85,11.01
+2026-03-08,Search - Non Brand,best running shoes,Mobile,2091,95,2060.39,7,9241.33,4.54%,21.68831579,7.37%,294.34,11.01
+2026-03-08,Search - Non Brand,sports shoes,Mobile,1596,100,2623.68,6,7965.59,6.27%,26.2368,6.00%,437.28,11.01
+2026-03-08,Search - Generic,shoes online,Mobile,2643,126,2553.95,6,10782.77,4.77%,20.26944444,4.76%,425.66,11.01
+2026-03-08,Search - Generic,buy shoes online,Mobile,1787,74,1258.44,3,3250.79,4.14%,17.00594595,4.05%,419.48,11.01
+2026-03-08,Search - Generic,affordable shoes,Desktop,3172,85,1859.16,2,2523.05,2.68%,21.87247059,2.35%,929.58,11.01
+2026-03-08,Display - Retargeting,retargeting shoes,Mobile,4584,103,734.84,4,4064.66,2.25%,7.134368932,3.88%,183.71,11.01
+2026-03-08,Display - Retargeting,shoe visitors,Mobile,5367,131,839.69,4,3871.09,2.44%,6.409847328,3.05%,209.92,11.01
+2026-03-08,Performance Max,shoes shopping,Mobile,3529,130,2841.47,8,8489.98,3.68%,21.85746154,6.15%,355.18,11.01
+2026-03-08,Performance Max,sports footwear,Desktop,4241,143,2033.83,10,13693.96,3.37%,14.22258741,6.99%,203.38,11.01
+2026-03-08,Performance Max,running footwear,Mobile,2680,93,1135.68,3,2758.99,3.47%,12.2116129,3.23%,378.56,11.01
+2026-03-09,Search - Brand,brand shoes,Desktop,1196,109,1188.19,14,18358.95,9.11%,10.90082569,12.84%,84.87,11.01
+2026-03-09,Search - Brand,company shoes,Mobile,1515,202,2228.04,22,29244.27,13.33%,11.02990099,10.89%,101.27,11.01
+2026-03-09,Search - Brand,buy brand shoes,Mobile,761,102,1376.63,11,19259.18,13.40%,13.49637255,10.78%,125.15,11.01
+2026-03-09,Search - Non Brand,running shoes,Mobile,2161,114,2381.09,6,10577.91,5.28%,20.88675439,5.26%,396.85,11.01
+2026-03-09,Search - Non Brand,best running shoes,Mobile,2453,113,3093.7,8,12304.81,4.61%,27.37787611,7.08%,386.71,11.01
+2026-03-09,Search - Non Brand,sports shoes,Mobile,2349,129,2073.47,6,7773.64,5.49%,16.07341085,4.65%,345.58,11.01
+2026-03-09,Search - Generic,shoes online,Mobile,1254,34,455.07,1,1325,2.71%,13.38441176,2.94%,455.07,11.01
+2026-03-09,Search - Generic,buy shoes online,Desktop,2421,84,1583.42,4,3622.26,3.47%,18.8502381,4.76%,395.86,11.01
+2026-03-09,Search - Generic,affordable shoes,Desktop,1410,64,1205.9,2,3496.27,4.54%,18.8421875,3.13%,602.95,11.01
+2026-03-09,Display - Retargeting,retargeting shoes,Desktop,2782,34,277.09,2,3119.69,1.22%,8.149705882,5.88%,138.55,11.01
+2026-03-09,Display - Retargeting,shoe visitors,Tablet,3896,94,625.76,6,5923.69,2.41%,6.657021277,6.38%,104.29,11.01
+2026-03-09,Performance Max,shoes shopping,Mobile,2003,109,1167.24,5,4966.9,5.44%,10.70862385,4.59%,233.45,11.01
+2026-03-09,Performance Max,sports footwear,Mobile,3761,224,3883.29,13,20734.18,5.96%,17.33611607,5.80%,298.71,11.01
+2026-03-09,Performance Max,running footwear,Mobile,2008,113,1169.25,5,4645.75,5.63%,10.34734513,4.42%,233.85,11.01
+2026-03-10,Search - Brand,brand shoes,Mobile,918,105,1091.42,13,14487.99,11.44%,10.39447619,12.38%,83.96,11.01
+2026-03-10,Search - Brand,company shoes,Mobile,1140,107,963.52,9,9574.71,9.39%,9.004859813,8.41%,107.06,11.01
+2026-03-10,Search - Brand,buy brand shoes,Mobile,1550,189,2377.7,25,27993.32,12.19%,12.58042328,13.23%,95.11,11.01
+2026-03-10,Search - Non Brand,running shoes,Mobile,2402,144,2856.47,6,7872.66,6.00%,19.83659722,4.17%,476.08,11.01
+2026-03-10,Search - Non Brand,best running shoes,Mobile,1612,70,1929.73,5,5614.34,4.34%,27.56757143,7.14%,385.95,11.01
+2026-03-10,Search - Non Brand,sports shoes,Mobile,1927,123,2361.46,9,9401.13,6.38%,19.19886179,7.32%,262.38,11.01
+2026-03-10,Search - Generic,shoes online,Mobile,2382,79,1646.18,2,1888.73,3.32%,20.83772152,2.53%,823.09,11.01
+2026-03-10,Search - Generic,buy shoes online,Mobile,1200,56,704.2,2,3080.09,4.67%,12.575,3.57%,352.10,11.01
+2026-03-10,Search - Generic,affordable shoes,Mobile,1579,85,1439.34,3,4256.67,5.38%,16.93341176,3.53%,479.78,11.01
+2026-03-10,Display - Retargeting,retargeting shoes,Tablet,3719,55,276.04,3,3728.4,1.48%,5.018909091,5.45%,92.01,11.01
+2026-03-10,Display - Retargeting,shoe visitors,Mobile,6245,56,513.69,3,3269.62,0.90%,9.173035714,5.36%,171.23,11.01
+2026-03-10,Performance Max,shoes shopping,Desktop,2901,155,2326.35,8,13952.35,5.34%,15.00870968,5.16%,290.79,11.01
+2026-03-10,Performance Max,sports footwear,Desktop,3402,93,1469.64,4,4514.35,2.73%,15.80258065,4.30%,367.41,11.01
+2026-03-10,Performance Max,running footwear,Desktop,4447,148,1859.25,8,12269.03,3.33%,12.5625,5.41%,232.41,11.01
+2026-03-11,Search - Brand,brand shoes,Mobile,1222,107,1504.8,14,17871.16,8.76%,14.0635514,13.08%,107.49,11.01
+2026-03-11,Search - Brand,company shoes,Mobile,1368,115,1175.11,11,14908.67,8.41%,10.21834783,9.57%,106.83,11.01
+2026-03-11,Search - Brand,buy brand shoes,Desktop,1313,171,1798.53,20,23631.02,13.02%,10.5177193,11.70%,89.93,11.01
+2026-03-11,Search - Non Brand,running shoes,Mobile,1669,58,1178.52,3,4572.12,3.48%,20.31931034,5.17%,392.84,11.01
+2026-03-11,Search - Non Brand,best running shoes,Desktop,2290,91,2385,6,10713.09,3.97%,26.20879121,6.59%,397.50,11.01
+2026-03-11,Search - Non Brand,sports shoes,Desktop,2474,91,1488.52,5,6891.66,3.68%,16.35736264,5.49%,297.70,11.01
+2026-03-11,Search - Generic,shoes online,Mobile,2280,108,2032.48,3,3980.97,4.74%,18.81925926,2.78%,677.49,11.01
+2026-03-11,Search - Generic,buy shoes online,Mobile,1722,80,1127.19,3,4629.04,4.65%,14.089875,3.75%,375.73,11.01
+2026-03-11,Search - Generic,affordable shoes,Mobile,1742,55,984.72,1,1063.59,3.16%,17.904,1.82%,984.72,11.01
+2026-03-11,Display - Retargeting,retargeting shoes,Mobile,4988,44,357.42,2,2336.32,0.88%,8.123181818,4.55%,178.71,11.01
+2026-03-11,Display - Retargeting,shoe visitors,Mobile,4873,97,557.12,6,9762.97,1.99%,5.743505155,6.19%,92.85,11.01
+2026-03-11,Performance Max,shoes shopping,Desktop,3587,94,1503.49,7,7973.01,2.62%,15.99457447,7.45%,214.78,11.01
+2026-03-11,Performance Max,sports footwear,Desktop,3980,104,1837.43,4,5166.05,2.61%,17.66759615,3.85%,459.36,11.01
+2026-03-11,Performance Max,running footwear,Mobile,4497,154,2338.36,13,14277.83,3.42%,15.18415584,8.44%,179.87,11.01
+2026-03-12,Search - Brand,brand shoes,Mobile,662,72,840.19,8,9123.44,10.88%,11.66930556,11.11%,105.02,11.01
+2026-03-12,Search - Brand,company shoes,Desktop,680,59,778.57,6,7105.01,8.68%,13.19610169,10.17%,129.76,11.01
+2026-03-12,Search - Brand,buy brand shoes,Desktop,627,66,943.53,5,6240.13,10.53%,14.29590909,7.58%,188.71,11.01
+2026-03-12,Search - Non Brand,running shoes,Desktop,2488,159,3853.3,7,10936.3,6.39%,24.23459119,4.40%,550.47,11.01
+2026-03-12,Search - Non Brand,best running shoes,Mobile,1536,62,1282.03,3,4830.56,4.04%,20.67790323,4.84%,427.34,11.01
+2026-03-12,Search - Non Brand,sports shoes,Desktop,2446,87,2092.96,6,9916.44,3.56%,24.05701149,6.90%,348.83,11.01
+2026-03-12,Search - Generic,shoes online,Tablet,2269,58,759.88,2,3382.78,2.56%,13.10137931,3.45%,379.94,11.01
+2026-03-12,Search - Generic,buy shoes online,Mobile,2514,111,2640.67,5,6476.09,4.42%,23.78981982,4.50%,528.13,11.01
+2026-03-12,Search - Generic,affordable shoes,Mobile,2274,63,804.56,2,3285.06,2.77%,12.77079365,3.17%,402.28,11.01
+2026-03-12,Display - Retargeting,retargeting shoes,Desktop,3711,79,918.62,3,3774.49,2.13%,11.62810127,3.80%,306.21,11.01
+2026-03-12,Display - Retargeting,shoe visitors,Tablet,6066,148,1113.02,7,8538.29,2.44%,7.520405405,4.73%,159.00,11.01
+2026-03-12,Performance Max,shoes shopping,Desktop,4852,240,3283.96,10,12087.47,4.95%,13.68316667,4.17%,328.40,11.01
+2026-03-12,Performance Max,sports footwear,Desktop,4503,118,2026.32,9,15315.74,2.62%,17.17220339,7.63%,225.15,11.01
+2026-03-12,Performance Max,running footwear,Mobile,4594,127,2292.25,10,11201.9,2.76%,18.0492126,7.87%,229.23,11.01
+2026-03-13,Search - Brand,brand shoes,Mobile,955,90,1066.86,8,7933.53,9.42%,11.854,8.89%,133.36,11.01
+2026-03-13,Search - Brand,company shoes,Desktop,1352,169,1409.69,22,28473.27,12.50%,8.341360947,13.02%,64.08,11.01
+2026-03-13,Search - Brand,buy brand shoes,Mobile,1001,91,847.9,8,7610.42,9.09%,9.317582418,8.79%,105.99,11.01
+2026-03-13,Search - Non Brand,running shoes,Mobile,2016,71,1110.23,4,6550.18,3.52%,15.63704225,5.63%,277.56,11.01
+2026-03-13,Search - Non Brand,best running shoes,Mobile,1996,89,2485.95,7,9076.66,4.46%,27.93202247,7.87%,355.14,11.01
+2026-03-13,Search - Non Brand,sports shoes,Mobile,1887,104,2562.76,7,7597.06,5.51%,24.64192308,6.73%,366.11,11.01
+2026-03-13,Search - Generic,shoes online,Mobile,1482,67,1049.87,3,4373.32,4.52%,15.66970149,4.48%,349.96,11.01
+2026-03-13,Search - Generic,buy shoes online,Mobile,2649,80,1061.42,3,4262.64,3.02%,13.26775,3.75%,353.81,11.01
+2026-03-13,Search - Generic,affordable shoes,Desktop,2801,75,1494.35,3,4516.65,2.68%,19.92466667,4.00%,498.12,11.01
+2026-03-13,Display - Retargeting,retargeting shoes,Mobile,3035,39,369.84,1,1762.17,1.29%,9.483076923,2.56%,369.84,11.01
+2026-03-13,Display - Retargeting,shoe visitors,Mobile,6049,69,726.05,4,4383.82,1.14%,10.52246377,5.80%,181.51,11.01
+2026-03-13,Performance Max,shoes shopping,Desktop,3636,207,2595.9,9,14247.71,5.69%,12.54057971,4.35%,288.43,11.01
+2026-03-13,Performance Max,sports footwear,Mobile,3863,198,2582.03,16,22664.58,5.13%,13.04055556,8.08%,161.38,11.01
+2026-03-13,Performance Max,running footwear,Mobile,4552,234,3208.97,14,17708.94,5.14%,13.71354701,5.98%,229.21,11.01
+2026-03-14,Search - Brand,brand shoes,Tablet,1477,205,2940.31,17,28045.42,13.88%,14.34297561,8.29%,172.96,11.01
+2026-03-14,Search - Brand,company shoes,Mobile,506,67,628.24,9,9765.53,13.24%,9.376716418,13.43%,69.80,11.01
+2026-03-14,Search - Brand,buy brand shoes,Desktop,775,83,1213.46,10,11714.28,10.71%,14.62,12.05%,121.35,11.01
+2026-03-14,Search - Non Brand,running shoes,Mobile,2035,129,2497.94,8,10906.45,6.34%,19.36387597,6.20%,312.24,11.01
+2026-03-14,Search - Non Brand,best running shoes,Mobile,2248,89,1485.78,6,6464.79,3.96%,16.6941573,6.74%,247.63,11.01
+2026-03-14,Search - Non Brand,sports shoes,Mobile,967,65,1669.14,3,4470.72,6.72%,25.67907692,4.62%,556.38,11.01
+2026-03-14,Search - Generic,shoes online,Mobile,2244,70,885.94,1,992.49,3.12%,12.65628571,1.43%,885.94,11.01
+2026-03-14,Search - Generic,buy shoes online,Mobile,1984,102,1921.06,5,8962.31,5.14%,18.83392157,4.90%,384.21,11.01
+2026-03-14,Search - Generic,affordable shoes,Mobile,2979,75,1320.32,3,3310.95,2.52%,17.60426667,4.00%,440.11,11.01
+2026-03-14,Display - Retargeting,retargeting shoes,Mobile,5494,118,678.41,7,12034.24,2.15%,5.749237288,5.93%,96.92,11.01
+2026-03-14,Display - Retargeting,shoe visitors,Mobile,2639,43,280.54,1,1416.09,1.63%,6.524186047,2.33%,280.54,11.01
+2026-03-14,Performance Max,shoes shopping,Mobile,3879,224,2709.81,18,28146.39,5.77%,12.09736607,8.04%,150.55,11.01
+2026-03-14,Performance Max,sports footwear,Mobile,1899,105,1392,4,4185.22,5.53%,13.25714286,3.81%,348.00,11.01
+2026-03-14,Performance Max,running footwear,Mobile,4237,212,2191.54,12,17568.94,5.00%,10.33745283,5.66%,182.63,11.01
+2026-03-15,Search - Brand,brand shoes,Mobile,1219,165,2451.67,21,22187.86,13.54%,14.85860606,12.73%,116.75,11.01
+2026-03-15,Search - Brand,company shoes,Mobile,1373,184,1819.28,23,41386.55,13.40%,9.887391304,12.50%,79.10,11.01
+2026-03-15,Search - Brand,buy brand shoes,Mobile,1207,126,1606.78,11,10731.23,10.44%,12.75222222,8.73%,146.07,11.01
+2026-03-15,Search - Non Brand,running shoes,Desktop,2297,159,3096.68,7,10926.41,6.92%,19.47597484,4.40%,442.38,11.01
+2026-03-15,Search - Non Brand,best running shoes,Mobile,1013,45,1152.33,2,1959.11,4.44%,25.60733333,4.44%,576.17,11.01
+2026-03-15,Search - Non Brand,sports shoes,Mobile,961,47,1019.4,3,5146.47,4.89%,21.6893617,6.38%,339.80,11.01
+2026-03-15,Search - Generic,shoes online,Mobile,1670,55,706.25,1,1008.34,3.29%,12.84090909,1.82%,706.25,11.01
+2026-03-15,Search - Generic,buy shoes online,Mobile,1329,42,658.17,1,956.86,3.16%,15.67071429,2.38%,658.17,11.01
+2026-03-15,Search - Generic,affordable shoes,Desktop,3047,92,1502.78,4,3854.51,3.02%,16.33456522,4.35%,375.70,11.01
+2026-03-15,Display - Retargeting,retargeting shoes,Mobile,6138,80,419.27,4,6692.16,1.30%,5.240875,5.00%,104.82,11.01
+2026-03-15,Display - Retargeting,shoe visitors,Mobile,4735,85,952.52,4,5775.5,1.80%,11.20611765,4.71%,238.13,11.01
+2026-03-15,Performance Max,shoes shopping,Desktop,4833,146,2558.1,6,8876.09,3.02%,17.52123288,4.11%,426.35,11.01
+2026-03-15,Performance Max,sports footwear,Mobile,3813,123,2316.39,6,8132.64,3.23%,18.83243902,4.88%,386.07,11.01
+2026-03-15,Performance Max,running footwear,Mobile,3152,100,1860.85,7,8463.28,3.17%,18.6085,7.00%,265.84,11.01
+2026-03-16,Search - Brand,brand shoes,Mobile,710,57,463.97,6,7859.13,8.03%,8.139824561,10.53%,77.33,11.01
+2026-03-16,Search - Brand,company shoes,Mobile,1181,147,1944.07,13,21972.35,12.45%,13.22496599,8.84%,149.54,11.01
+2026-03-16,Search - Brand,buy brand shoes,Mobile,1027,132,1599.71,12,13356.58,12.85%,12.11901515,9.09%,133.31,11.01
+2026-03-16,Search - Non Brand,running shoes,Desktop,1864,102,2322.46,7,6483.77,5.47%,22.76921569,6.86%,331.78,11.01
+2026-03-16,Search - Non Brand,best running shoes,Mobile,917,38,879.64,2,3592.16,4.14%,23.14842105,5.26%,439.82,11.01
+2026-03-16,Search - Non Brand,sports shoes,Mobile,1652,90,2422.6,6,7836.1,5.45%,26.91777778,6.67%,403.77,11.01
+2026-03-16,Search - Generic,shoes online,Desktop,3146,146,2836.04,4,4383.81,4.64%,19.42493151,2.74%,709.01,11.01
+2026-03-16,Search - Generic,buy shoes online,Mobile,3197,112,2623.84,4,5873.56,3.50%,23.42714286,3.57%,655.96,11.01
+2026-03-16,Search - Generic,affordable shoes,Mobile,2886,111,1531.05,5,6564.17,3.85%,13.79324324,4.50%,306.21,11.01
+2026-03-16,Display - Retargeting,retargeting shoes,Mobile,6266,73,449.09,3,5201.78,1.17%,6.151917808,4.11%,149.70,11.01
+2026-03-16,Display - Retargeting,shoe visitors,Desktop,3557,36,276.28,1,1669.65,1.01%,7.674444444,2.78%,276.28,11.01
+2026-03-16,Performance Max,shoes shopping,Mobile,2503,113,1278.46,9,9515.76,4.51%,11.31380531,7.96%,142.05,11.01
+2026-03-16,Performance Max,sports footwear,Desktop,4498,158,2489.37,14,12661.34,3.51%,15.75550633,8.86%,177.81,11.01
+2026-03-16,Performance Max,running footwear,Mobile,3347,92,1285.33,4,7156.85,2.75%,13.97097826,4.35%,321.33,11.01
+2026-03-17,Search - Brand,brand shoes,Mobile,855,119,1618.85,15,22076.08,13.92%,13.60378151,12.61%,107.92,11.01
+2026-03-17,Search - Brand,company shoes,Mobile,850,79,642.87,10,17690.49,9.29%,8.137594937,12.66%,64.29,11.01
+2026-03-17,Search - Brand,buy brand shoes,Mobile,1269,121,1813.29,15,19007.16,9.54%,14.98586777,12.40%,120.89,11.01
+2026-03-17,Search - Non Brand,running shoes,Tablet,1405,88,2025.04,4,5841.17,6.26%,23.01181818,4.55%,506.26,11.01
+2026-03-17,Search - Non Brand,best running shoes,Mobile,2316,131,2193.24,6,9958.6,5.66%,16.74229008,4.58%,365.54,11.01
+2026-03-17,Search - Non Brand,sports shoes,Mobile,1914,118,2512.27,9,15452.87,6.17%,21.29042373,7.63%,279.14,11.01
+2026-03-17,Search - Generic,shoes online,Mobile,2979,93,2024.1,2,2775.65,3.12%,21.76451613,2.15%,"1,012.05",11.01
+2026-03-17,Search - Generic,buy shoes online,Tablet,1268,42,983.94,1,1034.92,3.31%,23.42714286,2.38%,983.94,11.01
+2026-03-17,Search - Generic,affordable shoes,Mobile,1872,62,1041.35,3,4148.47,3.31%,16.79596774,4.84%,347.12,11.01
+2026-03-17,Display - Retargeting,retargeting shoes,Mobile,3900,32,286.98,2,2998.7,0.82%,8.968125,6.25%,143.49,11.01
+2026-03-17,Display - Retargeting,shoe visitors,Desktop,3912,94,1064.3,5,8181.66,2.40%,11.32234043,5.32%,212.86,11.01
+2026-03-17,Performance Max,shoes shopping,Desktop,3360,143,2743,9,9309.99,4.26%,19.18181818,6.29%,304.78,11.01
+2026-03-17,Performance Max,sports footwear,Desktop,2618,144,1808.13,10,9754.12,5.50%,12.55645833,6.94%,180.81,11.01
+2026-03-17,Performance Max,running footwear,Desktop,4108,186,2454.23,7,7052.53,4.53%,13.19478495,3.76%,350.60,11.01
+2026-03-18,Search - Brand,brand shoes,Desktop,967,106,1185.58,13,13249.91,10.96%,11.18471698,12.26%,91.20,11.01
+2026-03-18,Search - Brand,company shoes,Mobile,1007,129,1267.39,12,10806.78,12.81%,9.824728682,9.30%,105.62,11.01
+2026-03-18,Search - Brand,buy brand shoes,Tablet,755,64,629.69,8,8128.1,8.48%,9.83890625,12.50%,78.71,11.01
+2026-03-18,Search - Non Brand,running shoes,Desktop,2307,130,3573.8,9,13743.71,5.64%,27.49076923,6.92%,397.09,11.01
+2026-03-18,Search - Non Brand,best running shoes,Mobile,2248,97,2354.93,7,7098.85,4.31%,24.27762887,7.22%,336.42,11.01
+2026-03-18,Search - Non Brand,sports shoes,Desktop,2013,73,1369.39,4,4021.14,3.63%,18.75876712,5.48%,342.35,11.01
+2026-03-18,Search - Generic,shoes online,Mobile,1956,55,994.05,2,3485.09,2.81%,18.07363636,3.64%,497.03,11.01
+2026-03-18,Search - Generic,buy shoes online,Mobile,1385,56,936.9,2,2687.37,4.04%,16.73035714,3.57%,468.45,11.01
+2026-03-18,Search - Generic,affordable shoes,Mobile,2886,101,1279.18,4,5716.45,3.50%,12.66514851,3.96%,319.80,11.01
+2026-03-18,Display - Retargeting,retargeting shoes,Tablet,4473,79,526.8,4,5351.34,1.77%,6.66835443,5.06%,131.70,11.01
+2026-03-18,Display - Retargeting,shoe visitors,Mobile,6279,154,1603.47,5,8002.93,2.45%,10.41214286,3.25%,320.69,11.01
+2026-03-18,Performance Max,shoes shopping,Mobile,2021,72,750.38,4,5558.79,3.56%,10.42194444,5.56%,187.60,11.01
+2026-03-18,Performance Max,sports footwear,Mobile,2323,82,1481.6,4,4601.2,3.53%,18.06829268,4.88%,370.40,11.01
+2026-03-18,Performance Max,running footwear,Mobile,3106,160,1995.5,12,11028.42,5.15%,12.471875,7.50%,166.29,11.01
+2026-03-19,Search - Brand,brand shoes,Mobile,602,60,716.77,5,7838.98,9.97%,11.94616667,8.33%,143.35,11.01
+2026-03-19,Search - Brand,company shoes,Mobile,1549,199,2543.87,18,29498.89,12.85%,12.78326633,9.05%,141.33,11.01
+2026-03-19,Search - Brand,buy brand shoes,Mobile,1490,144,1421.67,16,17774.93,9.66%,9.872708333,11.11%,88.85,11.01
+2026-03-19,Search - Non Brand,running shoes,Mobile,1947,132,3655.66,7,12116.7,6.78%,27.69439394,5.30%,522.24,11.01
+2026-03-19,Search - Non Brand,best running shoes,Mobile,1960,116,2733.62,9,10246.88,5.92%,23.56568966,7.76%,303.74,11.01
+2026-03-19,Search - Non Brand,sports shoes,Desktop,2390,100,1643.1,5,8267.23,4.18%,16.431,5.00%,328.62,11.01
+2026-03-19,Search - Generic,shoes online,Desktop,2198,88,1372.87,2,2312.41,4.00%,15.60079545,2.27%,686.44,11.01
+2026-03-19,Search - Generic,buy shoes online,Mobile,1662,85,1218.9,2,2917,5.11%,14.34,2.35%,609.45,11.01
+2026-03-19,Search - Generic,affordable shoes,Desktop,1413,74,1454.01,3,3959.21,5.24%,19.64878378,4.05%,484.67,11.01
+2026-03-19,Display - Retargeting,retargeting shoes,Mobile,2622,53,308.78,3,2957.17,2.02%,5.826037736,5.66%,102.93,11.01
+2026-03-19,Display - Retargeting,shoe visitors,Mobile,4237,78,906.62,4,5544.78,1.84%,11.62333333,5.13%,226.66,11.01
+2026-03-19,Performance Max,shoes shopping,Mobile,2901,123,2233.64,6,9426.39,4.24%,18.1596748,4.88%,372.27,11.01
+2026-03-19,Performance Max,sports footwear,Tablet,2359,128,1517.75,7,7868.55,5.43%,11.85742188,5.47%,216.82,11.01
+2026-03-19,Performance Max,running footwear,Mobile,3083,83,1278.26,4,5639.47,2.69%,15.40072289,4.82%,319.57,11.01
+2026-03-20,Search - Brand,brand shoes,Desktop,1467,172,1441.63,22,29936.38,11.72%,8.381569767,12.79%,65.53,11.01
+2026-03-20,Search - Brand,company shoes,Mobile,566,75,900.13,7,10855.26,13.25%,12.00173333,9.33%,128.59,11.01
+2026-03-20,Search - Brand,buy brand shoes,Mobile,1146,99,1061.93,9,8227.14,8.64%,10.72656566,9.09%,117.99,11.01
+2026-03-20,Search - Non Brand,running shoes,Mobile,2267,90,1520.39,6,8871.16,3.97%,16.89322222,6.67%,253.40,11.01
+2026-03-20,Search - Non Brand,best running shoes,Desktop,1970,69,1607.89,3,5185.7,3.50%,23.30275362,4.35%,535.96,11.01
+2026-03-20,Search - Non Brand,sports shoes,Mobile,2286,85,2052.12,5,8640.18,3.72%,24.14258824,5.88%,410.42,11.01
+2026-03-20,Search - Generic,shoes online,Desktop,1874,89,2057.68,3,3551.99,4.75%,23.12,3.37%,685.89,11.01
+2026-03-20,Search - Generic,buy shoes online,Desktop,2871,114,1536.7,4,4862.56,3.97%,13.47982456,3.51%,384.18,11.01
+2026-03-20,Search - Generic,affordable shoes,Desktop,2528,83,1514.11,3,2741.34,3.28%,18.24228916,3.61%,504.70,11.01
+2026-03-20,Display - Retargeting,retargeting shoes,Desktop,5578,111,702.93,5,4976.12,1.99%,6.332702703,4.50%,140.59,11.01
+2026-03-20,Display - Retargeting,shoe visitors,Desktop,5301,128,703.08,6,8117.17,2.41%,5.4928125,4.69%,117.18,11.01
+2026-03-20,Performance Max,shoes shopping,Mobile,3020,134,1620.59,7,11611.81,4.44%,12.09395522,5.22%,231.51,11.01
+2026-03-20,Performance Max,sports footwear,Desktop,2671,147,3046.97,12,11824.37,5.50%,20.72768707,8.16%,253.91,11.01
+2026-03-20,Performance Max,running footwear,Mobile,3905,166,2486.99,8,8550.2,4.25%,14.98186747,4.82%,310.87,11.01
+2026-03-21,Search - Brand,brand shoes,Mobile,1292,139,1281.28,13,11911.55,10.76%,9.217841727,9.35%,98.56,11.01
+2026-03-21,Search - Brand,company shoes,Mobile,1510,124,1788.48,14,25083.43,8.21%,14.42322581,11.29%,127.75,11.01
+2026-03-21,Search - Brand,buy brand shoes,Desktop,838,109,991.5,15,24874.27,13.01%,9.096330275,13.76%,66.10,11.01
+2026-03-21,Search - Non Brand,running shoes,Mobile,1662,75,1747.27,4,6942.14,4.51%,23.29693333,5.33%,436.82,11.01
+2026-03-21,Search - Non Brand,best running shoes,Mobile,1124,72,1980.07,5,7298.72,6.41%,27.50097222,6.94%,396.01,11.01
+2026-03-21,Search - Non Brand,sports shoes,Desktop,1929,80,2059.94,5,7929.84,4.15%,25.74925,6.25%,411.99,11.01
+2026-03-21,Search - Generic,shoes online,Desktop,1488,57,780.87,1,1381.92,3.83%,13.69947368,1.75%,780.87,11.01
+2026-03-21,Search - Generic,buy shoes online,Mobile,1336,39,650.26,2,2375.5,2.92%,16.67333333,5.13%,325.13,11.01
+2026-03-21,Search - Generic,affordable shoes,Desktop,2504,84,1685.43,3,3703.66,3.35%,20.06464286,3.57%,561.81,11.01
+2026-03-21,Display - Retargeting,retargeting shoes,Mobile,4211,65,545.8,4,4976.51,1.54%,8.396923077,6.15%,136.45,11.01
+2026-03-21,Display - Retargeting,shoe visitors,Mobile,3742,30,226.2,1,1663.75,0.80%,7.54,3.33%,226.20,11.01
+2026-03-21,Performance Max,shoes shopping,Desktop,3701,179,2368.76,9,15660.65,4.84%,13.23329609,5.03%,263.20,11.01
+2026-03-21,Performance Max,sports footwear,Desktop,2204,79,869.98,5,7684.89,3.58%,11.01240506,6.33%,174.00,11.01
+2026-03-21,Performance Max,running footwear,Mobile,3099,116,1273.41,5,8778.35,3.74%,10.97767241,4.31%,254.68,11.01
+2026-03-22,Search - Brand,brand shoes,Mobile,1535,203,1961.47,28,34936.48,13.22%,9.662413793,13.79%,70.05,11.01
+2026-03-22,Search - Brand,company shoes,Mobile,552,52,687.09,4,4283.77,9.42%,13.21326923,7.69%,171.77,11.01
+2026-03-22,Search - Brand,buy brand shoes,Mobile,1297,155,1354.16,18,26493.93,11.95%,8.736516129,11.61%,75.23,11.01
+2026-03-22,Search - Non Brand,running shoes,Desktop,2003,130,2649.88,9,10272.83,6.49%,20.38369231,6.92%,294.43,11.01
+2026-03-22,Search - Non Brand,best running shoes,Tablet,2026,107,1657.2,6,10372.16,5.28%,15.48785047,5.61%,276.20,11.01
+2026-03-22,Search - Non Brand,sports shoes,Tablet,1131,77,2075.55,4,4352.61,6.81%,26.95519481,5.19%,518.89,11.01
+2026-03-22,Search - Generic,shoes online,Desktop,2651,85,1499.2,3,4271.79,3.21%,17.63764706,3.53%,499.73,11.01
+2026-03-22,Search - Generic,buy shoes online,Mobile,1422,57,725.11,2,2907.81,4.01%,12.72122807,3.51%,362.56,11.01
+2026-03-22,Search - Generic,affordable shoes,Mobile,2959,154,2234.88,4,6268.71,5.20%,14.51220779,2.60%,558.72,11.01
+2026-03-22,Display - Retargeting,retargeting shoes,Desktop,4787,42,241.24,1,1521.15,0.88%,5.743809524,2.38%,241.24,11.01
+2026-03-22,Display - Retargeting,shoe visitors,Desktop,4594,72,676.77,3,4705.12,1.57%,9.399583333,4.17%,225.59,11.01
+2026-03-22,Performance Max,shoes shopping,Mobile,4857,193,3432.47,14,20585.3,3.97%,17.78481865,7.25%,245.18,11.01
+2026-03-22,Performance Max,sports footwear,Mobile,3205,175,2681.66,15,19445.05,5.46%,15.32377143,8.57%,178.78,11.01
+2026-03-22,Performance Max,running footwear,Mobile,2053,65,1331.22,2,3399.48,3.17%,20.48030769,3.08%,665.61,11.01
+2026-03-23,Search - Brand,brand shoes,Mobile,665,69,696.54,8,8699.6,10.38%,10.09478261,11.59%,87.07,11.01
+2026-03-23,Search - Brand,company shoes,Mobile,1002,103,967.59,10,12469.97,10.28%,9.39407767,9.71%,96.76,11.01
+2026-03-23,Search - Brand,buy brand shoes,Desktop,901,115,1136.88,15,15353.6,12.76%,9.885913043,13.04%,75.79,11.01
+2026-03-23,Search - Non Brand,running shoes,Mobile,1081,41,1004.16,2,3211.93,3.79%,24.49170732,4.88%,502.08,11.01
+2026-03-23,Search - Non Brand,best running shoes,Mobile,1655,99,2696.43,7,9545.71,5.98%,27.23666667,7.07%,385.20,11.01
+2026-03-23,Search - Non Brand,sports shoes,Desktop,1032,49,1342.97,3,4611.44,4.75%,27.40755102,6.12%,447.66,11.01
+2026-03-23,Search - Generic,shoes online,Desktop,2743,128,1585.9,5,6926.37,4.67%,12.38984375,3.91%,317.18,11.01
+2026-03-23,Search - Generic,buy shoes online,Tablet,2327,88,1360.3,3,2833.9,3.78%,15.45795455,3.41%,453.43,11.01
+2026-03-23,Search - Generic,affordable shoes,Mobile,2213,76,1738.87,2,2907.77,3.43%,22.87986842,2.63%,869.44,11.01
+2026-03-23,Display - Retargeting,retargeting shoes,Mobile,5783,80,548.53,4,7015.65,1.38%,6.856625,5.00%,137.13,11.01
+2026-03-23,Display - Retargeting,shoe visitors,Mobile,5399,107,1173.12,5,5676.29,1.98%,10.96373832,4.67%,234.62,11.01
+2026-03-23,Performance Max,shoes shopping,Tablet,3526,169,3360.86,12,21264.6,4.79%,19.88674556,7.10%,280.07,11.01
+2026-03-23,Performance Max,sports footwear,Desktop,2795,120,1368.57,7,7099.3,4.29%,11.40475,5.83%,195.51,11.01
+2026-03-23,Performance Max,running footwear,Mobile,4441,166,2468.38,14,14016.06,3.74%,14.86975904,8.43%,176.31,11.01
+2026-03-24,Search - Brand,brand shoes,Mobile,1191,122,1338.41,14,20207.79,10.24%,10.97057377,11.48%,95.60,11.01
+2026-03-24,Search - Brand,company shoes,Mobile,1377,129,1382.97,13,22128.37,9.37%,10.72069767,10.08%,106.38,11.01
+2026-03-24,Search - Brand,buy brand shoes,Mobile,1138,126,1857.33,14,24990.68,11.07%,14.74071429,11.11%,132.67,11.01
+2026-03-24,Search - Non Brand,running shoes,Desktop,2252,85,2167.43,6,10341.75,3.77%,25.49917647,7.06%,361.24,11.01
+2026-03-24,Search - Non Brand,best running shoes,Desktop,1128,41,1032.26,3,4857.52,3.63%,25.17707317,7.32%,344.09,11.01
+2026-03-24,Search - Non Brand,sports shoes,Mobile,2051,117,2891.55,6,8300.25,5.70%,24.71410256,5.13%,481.93,11.01
+2026-03-24,Search - Generic,shoes online,Desktop,1395,43,924.95,1,959.99,3.08%,21.51046512,2.33%,924.95,11.01
+2026-03-24,Search - Generic,buy shoes online,Tablet,2139,100,1296.02,3,5017.6,4.68%,12.9602,3.00%,432.01,11.01
+2026-03-24,Search - Generic,affordable shoes,Mobile,1914,101,1223.03,2,2250.65,5.28%,12.10920792,1.98%,611.52,11.01
+2026-03-24,Display - Retargeting,retargeting shoes,Desktop,6240,56,560.11,3,5320.5,0.90%,10.00196429,5.36%,186.70,11.01
+2026-03-24,Display - Retargeting,shoe visitors,Mobile,4096,51,431.65,1,1403.22,1.25%,8.46372549,1.96%,431.65,11.01
+2026-03-24,Performance Max,shoes shopping,Mobile,4377,223,4237.73,12,16024.11,5.09%,19.00327354,5.38%,353.14,11.01
+2026-03-24,Performance Max,sports footwear,Mobile,4313,111,1489.9,7,6310.09,2.57%,13.42252252,6.31%,212.84,11.01
+2026-03-24,Performance Max,running footwear,Mobile,4769,159,2207.28,7,9934.7,3.33%,13.88226415,4.40%,315.33,11.01
+2026-03-25,Search - Brand,brand shoes,Mobile,1529,186,2217.27,19,24286.27,12.16%,11.92080645,10.22%,116.70,11.01
+2026-03-25,Search - Brand,company shoes,Mobile,967,103,946.15,12,21327.51,10.65%,9.18592233,11.65%,78.85,11.01
+2026-03-25,Search - Brand,buy brand shoes,Desktop,1131,108,1144.09,12,20322.46,9.55%,10.59342593,11.11%,95.34,11.01
+2026-03-25,Search - Non Brand,running shoes,Tablet,2002,131,2819.6,7,8440.06,6.54%,21.52366412,5.34%,402.80,11.01
+2026-03-25,Search - Non Brand,best running shoes,Desktop,1629,71,1393.82,3,4576.82,4.36%,19.63126761,4.23%,464.61,11.01
+2026-03-25,Search - Non Brand,sports shoes,Desktop,2292,140,2595.61,6,6760.79,6.11%,18.54007143,4.29%,432.60,11.01
+2026-03-25,Search - Generic,shoes online,Tablet,1600,61,1135.11,3,3273.15,3.81%,18.60836066,4.92%,378.37,11.01
+2026-03-25,Search - Generic,buy shoes online,Mobile,1937,55,745.18,2,3485.83,2.84%,13.54872727,3.64%,372.59,11.01
+2026-03-25,Search - Generic,affordable shoes,Mobile,1222,33,635.76,0,0,2.70%,19.26545455,0.00%,0.00,11.01
+2026-03-25,Display - Retargeting,retargeting shoes,Mobile,3372,38,288.76,1,1552.92,1.13%,7.598947368,2.63%,288.76,11.01
+2026-03-25,Display - Retargeting,shoe visitors,Mobile,2752,52,543.73,3,5326.26,1.89%,10.45634615,5.77%,181.24,11.01
+2026-03-25,Performance Max,shoes shopping,Mobile,4626,171,3235.24,10,16360.1,3.70%,18.91953216,5.85%,323.52,11.01
+2026-03-25,Performance Max,sports footwear,Mobile,2964,128,2262.08,7,12013.26,4.32%,17.6725,5.47%,323.15,11.01
+2026-03-25,Performance Max,running footwear,Mobile,4547,221,2811.3,15,22915.55,4.86%,12.72081448,6.79%,187.42,11.01
+2026-03-26,Search - Brand,brand shoes,Mobile,1127,139,1296.44,18,23181.25,12.33%,9.326906475,12.95%,72.02,11.01
+2026-03-26,Search - Brand,company shoes,Mobile,1093,108,998.82,10,12761.72,9.88%,9.248333333,9.26%,99.88,11.01
+2026-03-26,Search - Brand,buy brand shoes,Mobile,1105,97,977.1,11,14274.35,8.78%,10.07319588,11.34%,88.83,11.01
+2026-03-26,Search - Non Brand,running shoes,Mobile,2071,130,2466.73,6,10436.25,6.28%,18.97484615,4.62%,411.12,11.01
+2026-03-26,Search - Non Brand,best running shoes,Mobile,2209,98,2293.47,7,6562.36,4.44%,23.4027551,7.14%,327.64,11.01
+2026-03-26,Search - Non Brand,sports shoes,Desktop,1210,78,1812.66,4,5599.06,6.45%,23.23923077,5.13%,453.17,11.01
+2026-03-26,Search - Generic,shoes online,Mobile,2973,152,3196.28,3,4095.92,5.11%,21.02815789,1.97%,"1,065.43",11.01
+2026-03-26,Search - Generic,buy shoes online,Mobile,2789,100,1622.05,4,3861.85,3.59%,16.2205,4.00%,405.51,11.01
+2026-03-26,Search - Generic,affordable shoes,Desktop,2109,78,1201.4,2,2668.12,3.70%,15.4025641,2.56%,600.70,11.01
+2026-03-26,Display - Retargeting,retargeting shoes,Desktop,2884,40,426.48,1,1414.09,1.39%,10.662,2.50%,426.48,11.01
+2026-03-26,Display - Retargeting,shoe visitors,Desktop,2807,33,258.88,2,3237.27,1.18%,7.844848485,6.06%,129.44,11.01
+2026-03-26,Performance Max,shoes shopping,Mobile,2778,133,2771.62,5,5544.35,4.79%,20.83924812,3.76%,554.32,11.01
+2026-03-26,Performance Max,sports footwear,Desktop,4563,134,1360.23,6,9208.92,2.94%,10.15097015,4.48%,226.71,11.01
+2026-03-26,Performance Max,running footwear,Mobile,4311,151,2909.35,6,9868.94,3.50%,19.26721854,3.97%,484.89,11.01
+2026-03-27,Search - Brand,brand shoes,Mobile,691,58,600.97,4,7061.56,8.39%,10.36155172,6.90%,150.24,11.01
+2026-03-27,Search - Brand,company shoes,Desktop,1199,112,1627.83,11,11493.75,9.34%,14.53419643,9.82%,147.98,11.01
+2026-03-27,Search - Brand,buy brand shoes,Mobile,1264,119,1733.73,10,10019.19,9.41%,14.56915966,8.40%,173.37,11.01
+2026-03-27,Search - Non Brand,running shoes,Mobile,1916,124,3048.65,9,11614.49,6.47%,24.5858871,7.26%,338.74,11.01
+2026-03-27,Search - Non Brand,best running shoes,Desktop,1340,80,1318.75,5,7143.07,5.97%,16.484375,6.25%,263.75,11.01
+2026-03-27,Search - Non Brand,sports shoes,Mobile,1135,57,1475.12,3,5397.86,5.02%,25.87929825,5.26%,491.71,11.01
+2026-03-27,Search - Generic,shoes online,Mobile,3040,130,2498.85,3,5325.81,4.28%,19.22192308,2.31%,832.95,11.01
+2026-03-27,Search - Generic,buy shoes online,Mobile,2665,144,2129.4,7,8368.01,5.40%,14.7875,4.86%,304.20,11.01
+2026-03-27,Search - Generic,affordable shoes,Mobile,2251,110,1385.82,4,6504.4,4.89%,12.59836364,3.64%,346.46,11.01
+2026-03-27,Display - Retargeting,retargeting shoes,Mobile,3624,56,667.8,2,2439.03,1.55%,11.925,3.57%,333.90,11.01
+2026-03-27,Display - Retargeting,shoe visitors,Mobile,5636,102,705.93,4,6402.02,1.81%,6.920882353,3.92%,176.48,11.01
+2026-03-27,Performance Max,shoes shopping,Tablet,1909,104,1727.08,8,9385.23,5.45%,16.60653846,7.69%,215.89,11.01
+2026-03-27,Performance Max,sports footwear,Mobile,3336,163,2138.16,8,14387,4.89%,13.11754601,4.91%,267.27,11.01
+2026-03-27,Performance Max,running footwear,Mobile,4756,215,3769.89,12,16582.46,4.52%,17.53437209,5.58%,314.16,11.01
+2026-03-28,Search - Brand,brand shoes,Desktop,956,100,1033.59,9,14369.36,10.46%,10.3359,9.00%,114.84,11.01
+2026-03-28,Search - Brand,company shoes,Mobile,1543,198,2289.04,16,22110.78,12.83%,11.56080808,8.08%,143.07,11.01
+2026-03-28,Search - Brand,buy brand shoes,Tablet,764,98,1332.9,13,20711.68,12.83%,13.60102041,13.27%,102.53,11.01
+2026-03-28,Search - Non Brand,running shoes,Desktop,2053,76,1651.39,3,5297.93,3.70%,21.72881579,3.95%,550.46,11.01
+2026-03-28,Search - Non Brand,best running shoes,Mobile,2229,84,1818.59,6,10282.21,3.77%,21.64988095,7.14%,303.10,11.01
+2026-03-28,Search - Non Brand,sports shoes,Mobile,2089,118,2014.51,9,15509.47,5.65%,17.07211864,7.63%,223.83,11.01
+2026-03-28,Search - Generic,shoes online,Mobile,2041,96,1744.65,3,4961.12,4.70%,18.1734375,3.13%,581.55,11.01
+2026-03-28,Search - Generic,buy shoes online,Mobile,2668,114,1466.13,3,5215.02,4.27%,12.86078947,2.63%,488.71,11.01
+2026-03-28,Search - Generic,affordable shoes,Desktop,1708,73,969.95,2,3123.86,4.27%,13.2869863,2.74%,484.98,11.01
+2026-03-28,Display - Retargeting,retargeting shoes,Tablet,3598,67,368.72,4,7047.96,1.86%,5.503283582,5.97%,92.18,11.01
+2026-03-28,Display - Retargeting,shoe visitors,Mobile,3180,36,360.21,1,1175.76,1.13%,10.00583333,2.78%,360.21,11.01
+2026-03-28,Performance Max,shoes shopping,Mobile,3412,145,1594.27,10,12062.01,4.25%,10.99496552,6.90%,159.43,11.01
+2026-03-28,Performance Max,sports footwear,Desktop,2096,87,1058.58,5,7668.79,4.15%,12.16758621,5.75%,211.72,11.01
+2026-03-28,Performance Max,running footwear,Mobile,3528,113,1566.21,7,12242.13,3.20%,13.86026549,6.19%,223.74,11.01
+2026-03-29,Search - Brand,brand shoes,Tablet,895,90,814.12,9,11830.72,10.06%,9.045777778,10.00%,90.46,11.01
+2026-03-29,Search - Brand,company shoes,Desktop,519,53,606.43,7,11382.26,10.21%,11.44207547,13.21%,86.63,11.01
+2026-03-29,Search - Brand,buy brand shoes,Mobile,752,69,570.25,8,9090.07,9.18%,8.264492754,11.59%,71.28,11.01
+2026-03-29,Search - Non Brand,running shoes,Mobile,2388,106,2694,6,10278.01,4.44%,25.41509434,5.66%,449.00,11.01
+2026-03-29,Search - Non Brand,best running shoes,Mobile,2062,139,3256.76,8,12636.43,6.74%,23.42992806,5.76%,407.10,11.01
+2026-03-29,Search - Non Brand,sports shoes,Desktop,1583,89,1811.62,6,5661.71,5.62%,20.3552809,6.74%,301.94,11.01
+2026-03-29,Search - Generic,shoes online,Mobile,2051,105,1952.28,4,4976.05,5.12%,18.59314286,3.81%,488.07,11.01
+2026-03-29,Search - Generic,buy shoes online,Mobile,2015,88,1394.51,2,2568.8,4.37%,15.84670455,2.27%,697.26,11.01
+2026-03-29,Search - Generic,affordable shoes,Mobile,2946,113,1422.92,4,4977.83,3.84%,12.59221239,3.54%,355.73,11.01
+2026-03-29,Display - Retargeting,retargeting shoes,Desktop,5264,114,1261.99,6,5653.61,2.17%,11.07008772,5.26%,210.33,11.01
+2026-03-29,Display - Retargeting,shoe visitors,Mobile,5460,125,753.64,7,12432.21,2.29%,6.02912,5.60%,107.66,11.01
+2026-03-29,Performance Max,shoes shopping,Desktop,4568,189,2903.28,7,11462.21,4.14%,15.36126984,3.70%,414.75,11.01
+2026-03-29,Performance Max,sports footwear,Mobile,4930,240,4423.57,21,28942.33,4.87%,18.43154167,8.75%,210.65,11.01
+2026-03-29,Performance Max,running footwear,Mobile,4802,276,5643.66,16,24354.75,5.75%,20.44804348,5.80%,352.73,11.01
+2026-03-30,Search - Brand,brand shoes,Desktop,1329,139,1221.35,11,15612.93,10.46%,8.786690647,7.91%,111.03,11.01
+2026-03-30,Search - Brand,company shoes,Desktop,748,84,928.4,10,16451.32,11.23%,11.05238095,11.90%,92.84,11.01
+2026-03-30,Search - Brand,buy brand shoes,Desktop,1589,175,2283.38,17,20283.24,11.01%,13.04788571,9.71%,134.32,11.01
+2026-03-30,Search - Non Brand,running shoes,Mobile,2056,102,2154.16,5,4639.81,4.96%,21.11921569,4.90%,430.83,11.01
+2026-03-30,Search - Non Brand,best running shoes,Tablet,1604,69,1109.79,5,7108.82,4.30%,16.08391304,7.25%,221.96,11.01
+2026-03-30,Search - Non Brand,sports shoes,Desktop,1478,88,2259.04,4,5980.86,5.95%,25.67090909,4.55%,564.76,11.01
+2026-03-30,Search - Generic,shoes online,Mobile,1332,63,1021.09,2,2760.4,4.73%,16.20777778,3.17%,510.55,11.01
+2026-03-30,Search - Generic,buy shoes online,Mobile,1275,57,854.13,1,1050.09,4.47%,14.98473684,1.75%,854.13,11.01
+2026-03-30,Search - Generic,affordable shoes,Desktop,2246,90,2014.9,2,1941.37,4.01%,22.38777778,2.22%,"1,007.45",11.01
+2026-03-30,Display - Retargeting,retargeting shoes,Mobile,5623,66,671.89,3,5018.63,1.17%,10.18015152,4.55%,223.96,11.01
+2026-03-30,Display - Retargeting,shoe visitors,Desktop,6394,104,549.17,7,8715.93,1.63%,5.280480769,6.73%,78.45,11.01
+2026-03-30,Performance Max,shoes shopping,Mobile,3179,144,2453.93,8,13220.05,4.53%,17.04118056,5.56%,306.74,11.01
+2026-03-30,Performance Max,sports footwear,Mobile,3315,100,2035.56,5,7158.67,3.02%,20.3556,5.00%,407.11,11.01
+2026-03-30,Performance Max,running footwear,Mobile,1925,110,1203.39,8,12852.05,5.71%,10.93990909,7.27%,150.42,11.01
+2026-03-31,Search - Brand,brand shoes,Desktop,780,83,1145.9,8,10567.79,10.64%,13.8060241,9.64%,143.24,11.01
+2026-03-31,Search - Brand,company shoes,Mobile,933,124,1387.05,14,17690.1,13.29%,11.1858871,11.29%,99.08,11.01
+2026-03-31,Search - Brand,buy brand shoes,Mobile,1357,131,1448.35,15,19575.7,9.65%,11.05610687,11.45%,96.56,11.01
+2026-03-31,Search - Non Brand,running shoes,Mobile,971,50,850.65,2,2457.09,5.15%,17.013,4.00%,425.33,11.01
+2026-03-31,Search - Non Brand,best running shoes,Mobile,1479,102,1823.64,7,6667.13,6.90%,17.87882353,6.86%,260.52,11.01
+2026-03-31,Search - Non Brand,sports shoes,Tablet,1636,89,2189.21,5,7942.98,5.44%,24.59786517,5.62%,437.84,11.01
+2026-03-31,Search - Generic,shoes online,Mobile,2219,75,929.65,3,4115.22,3.38%,12.39533333,4.00%,309.88,11.01
+2026-03-31,Search - Generic,buy shoes online,Mobile,1977,54,706.93,2,3040.7,2.73%,13.0912963,3.70%,353.47,11.01
+2026-03-31,Search - Generic,affordable shoes,Mobile,2651,90,1425.72,4,5955.23,3.39%,15.84133333,4.44%,356.43,11.01
+2026-03-31,Display - Retargeting,retargeting shoes,Mobile,6153,50,320.49,3,4356.18,0.81%,6.4098,6.00%,106.83,11.01
+2026-03-31,Display - Retargeting,shoe visitors,Mobile,3554,57,549.98,3,5317.49,1.60%,9.64877193,5.26%,183.33,11.01
+2026-03-31,Performance Max,shoes shopping,Desktop,2348,134,1996.13,6,8192.44,5.71%,14.89649254,4.48%,332.69,11.01
+2026-03-31,Performance Max,sports footwear,Desktop,4683,170,1722.03,12,12023.31,3.63%,10.12958824,7.06%,143.50,11.01
+2026-03-31,Performance Max,running footwear,Desktop,3635,190,3231.35,8,12712.7,5.23%,17.00710526,4.21%,403.92,11.01
