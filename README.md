@@ -7,7 +7,8 @@ This project focuses on analysing digital marketing campaign performance using S
 The analysis uses shoe marketing campaign data covering January to March 2026.
 
 ## Power BI Dashboard
-<img width="692" height="368" alt="Dashboard" src="https://github.com/user-attachments/assets/fa0c0444-1a45-4e8b-9031-d5ca0892f03f" />
+<img width="2768" height="1472" alt="marketing_campaign_dashboard" src="https://github.com/user-attachments/assets/eb49b765-6ee1-417e-88c3-4cd429f3e68f" />
+
 
 
 ## Project Objectives
