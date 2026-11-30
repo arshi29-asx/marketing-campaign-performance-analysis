@@ -88,4 +88,3 @@ This project helped strengthen my practical skills in SQL, Power BI, data cleani
 
 **Created by:** Arshi Siddique
 
-**GitHub:** https://github.com/arshi29-asx
