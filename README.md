@@ -45,15 +45,16 @@ SQL was used to clean, transform, validate, and analyse the marketing campaign d
 
 The analysis covered:
 
-- Data Cleaning: Identifying duplicate records and creating a cleaned dataset.
-- Data Exploration: Examining campaign records, date ranges, and key columns.
-- KPI Analysis: Calculating CTR, CPC, Conversion Rate, CPA, and ROAS.
-- Campaign Analysis: Comparing campaign performance based on spend, clicks, conversions, revenue, and ROAS.
-- Device Analysis: Evaluating performance across mobile, desktop, and tablet.
-- Keyword Analysis: Identifying keywords with strong conversion and revenue performance.
-- Monthly Trends: Analysing monthly revenue, conversions, and ROAS.
-- Advanced SQL: Using CASE statements, subqueries, CTEs, JOINs, and window functions.
-- Data Validation: Checking missing values, negative values, duplicate records, and logical inconsistencies.
+- Data Cleaning- Identifying duplicate records and creating a cleaned dataset.
+- Data Exploration- Examining campaign records, date ranges, and key columns.
+- KPI Analysis- Calculating CTR, CPC, Conversion Rate, CPA, and ROAS.
+- Campaign Analysis- Comparing campaign performance based on spend, clicks, conversions, revenue, and ROAS.
+- Device Analysis- Evaluating performance across mobile, desktop, and tablet.
+- Keyword Analysis- Identifying keywords with strong conversion and revenue performance.
+- Monthly Trends- Analysing monthly revenue, conversions, and ROAS.
+- Advanced SQL- Using CASE statements, subqueries, CTEs, JOINs, and window functions.
+- Data Validation- Checking missing values, negative values, duplicate records, and logical inconsistencies.
+[View SQL Queries](sql/marketing_campaign_analysis.sql)
 
 ## Key Insights
 
